@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maple-looper"
+version = "1.0.0"
+description = "Zero-bloat NumPy + FFmpeg beat-synchronous SSM seamless game BGM auto-looper with RPG Maker / Godot Vorbis LOOPSTART tags and seam QA."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Purple Maple (AI王紫楓)", email = "commission@ai-purplemaple.com" }
+]
+keywords = ["game-audio", "bgm", "seamless-loop", "vorbis", "rpgmaker", "godot", "unity", "ffmpeg"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Sound/Audio",
+  "Topic :: Games/Entertainment"
+]
+dependencies = [
+  "numpy>=1.24.0"
+]
+
+[project.urls]
+Homepage = "https://bgm.ai-purplemaple.com/"
+Repository = "https://github.com/tbpfs/purplemaple-bgm"
+Creator = "https://ai-purplemaple.com/"
+
+[project.scripts]
+maple-looper = "maple_looper.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["maple_looper*"]

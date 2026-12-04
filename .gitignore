@@ -1,0 +1,24 @@
+# Build output & local audio masters (never commit heavy binaries)
+dist/
+local_masters/
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.zip
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+
+# Secrets & OS artifacts
+.env
+.env.*
+.DS_Store
+Thumbs.db

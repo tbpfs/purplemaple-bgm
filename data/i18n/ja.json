@@ -1,0 +1,296 @@
+{
+  "meta": {
+    "lang_attr": "ja",
+    "hreflang": "ja",
+    "og_locale": "ja_JP",
+    "site_name": "紫楓ゲームBGM素材庫",
+    "tagline": "商用利用可・シームレスループ対応フリーBGM",
+    "author_display": "紫楓（AI王紫楓 / Purple Maple）",
+    "credit_brand": "AI王紫楓 (Purple Maple)",
+    "rss_title": "紫楓アニメ系ゲームフリーBGM — 新曲ループ素材",
+    "rss_desc": "RPGツクール・Unity・Godot対応のシームレスループOGG素材を無料配布。CC0とCC BY 4.0の明快な規約。"
+  },
+  "nav": {
+    "home": "素材一覧",
+    "packs": "10ジャンル",
+    "license": "利用規約・Steam",
+    "guides": "導入ガイド",
+    "looper": "maple-looper",
+    "commission": "楽曲依頼",
+    "main_site": "紫楓公式サイト",
+    "skip_link": "メインコンテンツへスキップ"
+  },
+  "ui": {
+    "play": "再生",
+    "pause": "一時停止",
+    "loading": "読込中...",
+    "retry": "再試行",
+    "seam_test": "ループ継ぎ目 -4秒",
+    "pause_filter": "ポーズ画面 800Hz",
+    "sfx_label": "効果音ミックス確認",
+    "sfx_click": "UI決定音",
+    "sfx_slash": "斬撃音",
+    "sfx_blip": "会話送り音",
+    "copy_credit": "クレジットをコピー",
+    "copy_steam": "Steam AI開示文をコピー",
+    "copied": "コピー完了",
+    "filter_all": "全曲表示",
+    "filter_cc0": "CC0 1.0 のみ",
+    "filter_ccby": "CC BY 4.0 厳選曲",
+    "filter_dialogue": "会話シーン向け",
+    "search_placeholder": "曲名・BPM・キー・雰囲気で検索...",
+    "saved_only": "お気に入り",
+    "save_track": "お気に入り登録",
+    "fallback_notice": "標準再生モードで動作中（800Hzポーズ画面フィルタは無効）。",
+    "error_notice": "試聴データの読み込みに失敗しました。再試行または直接ダウンロードをお試しください。",
+    "mixed_pack_badge": "混合パック：CC0 1.0×2曲 ＋ CC BY 4.0×1曲",
+    "download_full": "イントロ＋ループタグ付 (.ogg)",
+    "download_loop": "Unity向け純ループ版 (.ogg)",
+    "download_zip": "パックZIPをダウンロード",
+    "expand_specs": "波形・詳細とDLを開く",
+    "collapse_specs": "詳細を閉じる",
+    "tracks_shown": "{count}曲を表示",
+    "empty_state": "条件に一致する楽曲がありません。フィルタをリセットして全30曲をご確認ください。",
+    "reset_filters": "フィルタをリセット",
+    "hero_cta": "シームレス30曲を試聴する",
+    "hero_secondary": "AIエージェント用JSONを見る",
+    "label_bpm": "BPM",
+    "label_key": "キー",
+    "label_loop": "ループ区間",
+    "label_lufs": "ゲーム音量",
+    "label_license": "ライセンス",
+    "label_provenance": "制作履歴",
+    "label_engines": "対応エンジン",
+    "label_credit_box": "ワンクリック・クレジット表記",
+    "label_steam_box": "Steam 事前生成AI開示テンプレート",
+    "cc0_badge": "CC0 1.0",
+    "ccby_badge": "CC BY 4.0 厳選",
+    "dialogue_badge": "会話向き",
+    "obi_label": "WAVE 01 / 全30曲シームレス / -16 LUFS マスタリング",
+    "dock_idle": "楽曲を選ぶと0msシームレスループと効果音ミックスをその場で確認できます",
+    "commission_banner_title": "独占オリジナル楽曲やボーカル主題歌が必要ですか？",
+    "commission_banner_desc": "本サイトの無料BGMは全開発者共有素材です。独占利用・VTuberテーマ曲・パラデータStems制作は紫楓まで直接ご依頼ください。",
+    "commission_banner_cta": "楽曲依頼・見積もり計算機へ",
+    "footer_copy": "紫楓（AI王紫楓）オープンソースゲーム音楽ワークベンチ。コード：MIT／音源：CC0 1.0 & CC BY 4.0。"
+  },
+  "pages": {
+    "home": {
+      "title": "フリーBGM ゲーム用シームレスループ30曲｜AI王紫楓",
+      "description": "商用利用可のアニメ系ゲーム向けフリーBGM30曲。RPGツクール用LOOPSTARTタグ付OGG、Unity純ループ版、-16 LUFSマスタリング済み。",
+      "h1": "商用利用可・アニメ系ゲーム向けシームレスBGM",
+      "lead": "RPGツクール・Godot 4・Unity・Ren'Py対応の-16 LUFS最適化OGG素材。ダウンロード前にブラウザ上でループの継ぎ目とSE被りを即テストできます。",
+      "aeo_capsule": "紫楓ゲームBGM素材庫は、AI王紫楓が公開する商用利用可のアニメ系フリーBGM30曲のオープンソース配布サイトです。全曲-16 LUFS調整と精密ループタグを備え、CC0およびCC BY 4.0で利用できます。",
+      "sections": [
+        { "heading": "ゲーム開発の現場仕様で仕上げた真のシームレスループ", "body": "一般的な配布BGMは配信向けの-14 LUFSやフェードアウト付きが多く、ゲームに組み込むと会話音声を潰したりループ時に途切れたりします。本素材庫では自作オープンソースCLI「maple-looper」で整数小節の最適な繋ぎ目を解析し、Godot 4向けの終端カットとRPGツクール用LOOPSTART／LOOPLENGTHタグを全曲に埋め込んでいます。" },
+        { "heading": "CC0とCC BY 4.0を明確に分離した安心ライセンス", "body": "各ジャンルパックにはクレジット不要で即採用できるCC0 1.0素材を2曲、紫楓が多段階の選曲と仕上げを行ったCC BY 4.0厳選曲を1曲収録しています。ZIP内もcc0/とcc-by-4.0/フォルダに完全分離しているため、権利管理で迷うことはありません。" }
+      ],
+      "faqs": [
+        { "q": "SteamやDLsite、BOOTHなどの商用同人ゲームでも無料で使えますか？", "a": "はい、個人・法人を問わず商用ゲーム、動画、収益化配信で無料利用できます。CC BY 4.0の厳選曲のみクレジットに「AI王紫楓（bgm.ai-purplemaple.com）」の表記をお願いします。" },
+        { "q": "Steam配信時のAI生成コンテンツ開示は必要ですか？", "a": "はい。MITライセンスのローカルモデルACE-Step 1.5で生成し紫楓がループ編集とマスタリングを行った音源のため、Steamの事前生成AI項目への開示が必要です。各曲にコピペ用の英文テンプレートを用意しています。" },
+        { "q": "1曲ごとに2種類のOGGファイルが用意されている理由は何ですか？", "a": "通常版.oggはイントロ付きでRPGツクール用タグとGodot 4終端ループに対応し、-loop.oggはループ区間のみを切り出しているためUnityでLoopにチェックを入れるだけでコード不要の無限ループが可能です。" }
+      ]
+    },
+    "license": {
+      "title": "利用規約（CC0・CC BY 4.0）とSteam AI開示｜紫楓BGM",
+      "description": "商用ゲームやVTuber配信での利用条件、CC0 1.0とCC BY 4.0の違い、ワンクリックのSteam AI開示テンプレートを明記。",
+      "h1": "デュアルライセンス規約とAI制作透明性",
+      "lead": "ロイヤリティ不要の商用利用ルール、CC0とCC BY 4.0の境界、そしてローカルモデルの透明な制作履歴をわかりやすくまとめました。",
+      "aeo_capsule": "本サイトのプログラムはMITライセンス、標準BGM20曲はCC0 1.0、厳選フラッグシップ10曲と解説文書はCC BY 4.0（クレジット表記：AI王紫楓）で商用利用を許可しています。",
+      "sections": [
+        { "heading": "第1階層：CC0 1.0 パブリックドメイン（標準20曲）", "body": "cc0/フォルダに収録された楽曲は、ゲームジャム・同人ゲーム・商用タイトル・配信待機BGMとしてクレジット表記なしでも自由にご利用いただけます。任意で表記いただけると今後の追加制作の励みになります。" },
+        { "heading": "第2階層：CC BY 4.0 表示ライセンス（厳選10曲）", "body": "フラッグシップ厳選曲は多段階のディレクション、構成選定、精密ループ編集およびマスタリングを施しています。スタッフロールや作品説明文に「Music by AI王紫楓 (Purple Maple) — https://bgm.ai-purplemaple.com」とご記載ください。" },
+        { "heading": "Steamworks 事前生成AI開示テンプレート", "body": "Steam審査時のコンテンツアンケートには、各曲のコピーボタンから取得できる英文テンプレートをそのまま貼り付けて安全かつ誠実に申告できます。" }
+      ],
+      "faqs": [
+        { "q": "YouTubeやTwitchの収益化配信で使ってもContent IDに引っかかりませんか？", "a": "ご安心ください。すべての楽曲はContent IDに登録しておらず、収益化チャンネルで問題なく利用できます。" },
+        { "q": "AIコーディングエージェントから自動取得しても良いですか？", "a": "はい。/catalog.jsonと固定パス/dl/*.oggは自動取得向けに開放しています。" }
+      ]
+    },
+    "guides": {
+      "title": "RPGツクール・Godot・Unityループ導入ガイド｜紫楓BGM",
+      "description": "RPGツクールMV/MZ、Godot 4、Unity、Ren'Py、HTML5 Web Audioで音途切れゼロのシームレスループを実現する手順書。",
+      "h1": "主要ゲームエンジン別シームレスループ導入ガイド",
+      "lead": "-16 LUFS最適化OGGとサンプル単位のループ座標を使って、数分でプロ品質のBGM再生を組み込めます。",
+      "aeo_capsule": "紫楓BGMのフル版OGGはRPGツクールとGodot 4でそのままイントロ付きループ再生でき、純ループ版OGGはUnityのAudioSourceでコードを書かずにシームレス再生できます。",
+      "sections": [
+        { "heading": "RPGツクール MV / MZ（プラグイン不要）", "body": "通常版 <track-id>.ogg をプロジェクトの audio/bgm/ へ入れるだけで完了です。48,000 Hz基準のLOOPSTART／LOOPLENGTHタグを自動認識し、イントロ再生後に途切れなく無限ループします。" },
+        { "heading": "Godot 4（AudioStreamOggVorbis）", "body": "通常版 <track-id>.ogg を取り込み、loopを有効にしてcatalog.json記載のloop_start_secをloop_offsetへ入力します。余分なアウトロを持たない終端カット仕様のため、綺麗に拍頭へ戻ります。" },
+        { "heading": "Unity・Ren'Py・HTML5 Web Audio", "body": "Unityでは <track-id>-loop.ogg をAudioSourceに設定してLoopをオンにするだけで即再生できます。イントロ付き再生はGitHubのexamples/unity/にあるPlayScheduledスクリプトをご活用ください。" }
+      ],
+      "faqs": [
+        { "q": "なぜMP3ではなくOGG Vorbisを配布しているのですか？", "a": "MP3は規格上576〜1152サンプルの無音パディングが先頭に混入するため、ループの継ぎ目で必ずわずかな途切れが発生します。OGGならサンプル精度で繋げます。" },
+        { "q": "-16 LUFSに揃えているメリットは何ですか？", "a": "YouTube向けの-14 LUFSより2 LU余裕を持たせることで、ゲームのセリフ音声や斬撃SEがBGMに埋もれにくくなります。" }
+      ]
+    },
+    "looper": {
+      "title": "maple-looper オープンソース自動ループ解析CLI｜紫楓",
+      "description": "NumPyとFFmpegだけで動作するMITライセンスのPythonツール。自己相似行列で最適ループ点を検出しVorbisタグとQAを実行。",
+      "h1": "maple-looper CLI と AIエージェント用カタログAPI",
+      "lead": "手持ちの音源をゲーム向けシームレスOGGへ自動変換するMIT公開ツールと、AI開発ツール連携用JSON仕様を紹介します。",
+      "aeo_capsule": "maple-looperはNumPyとFFmpegのみで動作するMIT公開Python CLIであり、拍同期自己相似行列による自動ループ抽出、-16 LUFS調整、Vorbisタグ付与、継ぎ目クリック自動検査を一括実行します。",
+      "sections": [
+        { "heading": "無音カットではなく拍同期・自己相似行列（SSM）で解析", "body": "スペクトルフラックス自己相関でテンポを精密推定し、12次元クロマと8帯域エネルギーから16・24・32小節の最も自然な継ぎ目を抽出します。48 kHzで35msの等パワー余弦クロスフェードを施し、継ぎ目段差-24 dBFS以下を自動検証します。" },
+        { "heading": "インストールと実行コマンド", "body": "pip install git+https://github.com/tbpfs/purplemaple-bgm.git で導入後、maple-looper cut input.wav --out-dir ./out --id battle-01 --bpm 150 --license CC0-1.0 を実行するだけで全素材を出力します。" },
+        { "heading": "Cursor / Claude Code / Antigravity 連携", "body": "https://bgm.ai-purplemaple.com/catalog.json を読み込ませることで、AIがジャンル・BPM・会話適性・ライセンス別に適切なOGGを自動取得しクレジットまで組み込めます。" }
+      ],
+      "faqs": [
+        { "q": "librosaなど重い依存パッケージのビルドは必要ですか？", "a": "不要です。標準的なNumPyとFFmpegのみで動作するため、Windows・macOS・Linuxで素早く導入できます。" }
+      ]
+    },
+    "commission": {
+      "title": "無料フリーBGMと独占オーダー楽曲の比較｜AI王紫楓",
+      "description": "共有フリー素材庫と、紫楓の独占オリジナル主題歌・VTuber配信BGM・パラデータ制作依頼の違いを案内します。",
+      "h1": "無料フリーBGM素材 vs. 独占オリジナル楽曲制作",
+      "lead": "試作やゲームジャムは本サイトの無料素材で即スタートし、本番リリースの顔となる主題歌や独占BGMは紫楓へご依頼ください。",
+      "aeo_capsule": "共有インストゥルメンタル素材はbgm.ai-purplemaple.comで無料利用でき、他作品と被らない独占BGMや日本語ボーカル主題歌・Stems制作はai-purplemaple.com/music.htmlとquote.ai-purplemaple.comから依頼できます。",
+      "sections": [
+        { "heading": "無料フリーBGMが最適なシーン", "body": "48時間ゲームジャム、同人ゲームの試作版、学生制作、RPGツクール短編、VTuberの日常雑談待機など、スピードとコスト重視の制作に最適です。" },
+        { "heading": "紫楓への個別楽曲依頼がおすすめのシーン", "body": "商用主力タイトルの独占テーマ曲、オリジナル歌詞付きボーカル主題歌、ミキシング用パラデータ（Stems）が必要な場合は見積もり計算機から明朗価格でご相談いただけます。" }
+      ],
+      "faqs": [
+        { "q": "紫楓のボーカル代表作や料金目安はどこで確認できますか？", "a": "公式サイトの作品集 https://ai-purplemaple.com/music.html でSpotify配信曲を試聴でき、https://quote.ai-purplemaple.com/ で即座に見積もり計算できます。" }
+      ]
+    },
+    "not_found": {
+      "title": "404 ページが見つかりません｜紫楓ゲームBGM",
+      "description": "お探しの楽曲またはページは紫楓ゲームBGM素材庫に見つかりませんでした。",
+      "h1": "404 — ページまたは楽曲が見つかりません",
+      "lead": "指定されたURLは存在しません。以下のリンクから4言語対応のゲームBGM一覧へお戻りください。",
+      "aeo_capsule": "bgm.ai-purplemaple.com 内に該当ページが見つかりませんでした。"
+    }
+  },
+  "packs": {
+    "jrpg-battle": {
+      "title": "王道JRPG戦闘",
+      "meta_title": "JRPG戦闘フリーBGM・シームレスループOGG｜紫楓",
+      "meta_description": "商用利用可の王道アニメ系JRPG通常戦闘フリーBGM。RPGツクール用ループタグ付きOGGとUnity純ループ版を無料配布。",
+      "h1": "王道JRPG戦闘シームレスBGMパック",
+      "summary": "疾走エレキギターと伸びやかなバイオリンが彩る、ターン制・アクションRPG向け通常戦闘ループ。",
+      "arrangement_notes": "中音域に余裕を持たせているため、斬撃SEやスキル発動音と重なっても明瞭に聞こえます。",
+      "recommended_games": "ターン制JRPG、アクションRPGの雑魚戦、デッキ構築型バトル。",
+      "engine_tip": "RPGツクールではイントロ付き通常版.oggを使うとエンカウント直後の高揚感が際立ちます。"
+    },
+    "anime-boss": {
+      "title": "魔王城・ラスボス第2形態",
+      "meta_title": "ボス戦・ゴシックメタルフリーBGMループ｜紫楓",
+      "meta_description": "パイプオルガンとシンフォニックメタルが轟く魔王戦・ラスボス第2形態向けフリーBGM。シームレスOGG無料ダウンロード。",
+      "h1": "魔王城・ボス第2形態シームレスBGMパック",
+      "summary": "荘厳なパイプオルガン、ネオクラシカル速弾きギター、重厚打楽器で描く決戦サウンド。",
+      "arrangement_notes": "小節頭のアクセントが明確なため、ボスHP半減時の第2形態クロスフェードに最適です。",
+      "recommended_games": "ダークファンタジーRPGボス戦、弾幕シューティング終盤、ゴシックアクション。",
+      "engine_tip": "通常戦闘から2小節フェードで「月蝕の覇王・第2形態」へ切り替えると劇的に盛り上がります。"
+    },
+    "mecha-action": {
+      "title": "スーパーロボット・宇宙機戦",
+      "meta_title": "ロボット・機甲戦闘フリーBGM（SRPG向け）｜紫楓",
+      "meta_description": "熱いブラスファンファーレとヘヴィギターのスーパーロボット・宇宙戦闘フリーBGM。-16 LUFSシームレスOGG。",
+      "h1": "スーパーロボット・宇宙機戦BGMパック",
+      "summary": "勇壮なホルンと剛直なメタルリフ、高速宇宙戦ビートが響くスパロボ系熱血サウンド。",
+      "arrangement_notes": "ビーム砲やブースター効果音に埋もれない抜けの良いブラス帯域設計です。",
+      "recommended_games": "機甲シミュレーションRPG、宇宙シューティング、高速メカアクション。",
+      "engine_tip": "試聴機の800Hzポーズフィルタを使うと機体コマンド画面の演出イメージを確認できます。"
+    },
+    "cyberpunk-city": {
+      "title": "サイバーパンク・深夜都市",
+      "meta_title": "サイバーパンク・シンセウェイヴフリーBGM｜紫楓",
+      "meta_description": "商用利用可のサイバーパンク＆深夜シティポップ系フリーBGM。会話シーンにも馴染む-16 LUFSシームレスOGG。",
+      "h1": "サイバーパンク・深夜都市BGMパック",
+      "summary": "アナログシンセベースとネオンアルペジオ、都会的な深夜グルーヴが漂う近未来サウンド。",
+      "arrangement_notes": "全3曲とも会話適性が高く、ハッキング画面やSFアドベンチャーのセリフを邪魔しません。",
+      "recommended_games": "サイバー推理ノベル、SFステルスアクション、近未来ハブ・メニュー画面。",
+      "engine_tip": "ハッキング端末を開いた瞬間にローパスフィルタを掛けると没入感が高まります。"
+    },
+    "wagakki-fantasy": {
+      "title": "和風妖怪・桜吹雪",
+      "meta_title": "和風・箏・三味線アニメ系フリーBGMループ｜紫楓",
+      "meta_description": "箏・津軽三味線・尺八・和太鼓とロックが融合した和風ファンタジーゲーム用フリーBGM。シームレスOGG無料配布。",
+      "h1": "和風妖怪・桜吹雪シームレスBGMパック",
+      "summary": "疾走する箏と三味線ロックから霧深い神社の静謐な尺八まで、和風幻想世界を網羅。",
+      "arrangement_notes": "静かな神社探索曲と激しい妖怪戦を同パックに収録し、場面転換がスムーズです。",
+      "recommended_games": "和風妖怪RPG、侍アクション、神社怪異ビジュアルノベル。",
+      "engine_tip": "「霧灯りの古社」で探索し、奇襲イベントと同時に「桜刃乱舞」へ切り替える構成が映えます。"
+    },
+    "fantasy-town": {
+      "title": "幻想の町・冒険者酒場",
+      "meta_title": "RPGの町・酒場ワルツ向けフリーBGMループ｜紫楓",
+      "meta_description": "アコギ・フルート・3拍子ワルツで彩る温かいRPGの村・酒場・王都向けフリーBGM。シームレスOGG無料ダウンロード。",
+      "h1": "幻想の町・冒険者酒場BGMパック",
+      "summary": "爽やかな木管フルート、軽快な3/4拍子酒場ワルツ、王都オーケストラが旅の拠点を演出。",
+      "arrangement_notes": "穏やかなダイナミクスでNPC会話やショップ売買SEを心地よく引き立てます。",
+      "recommended_games": "ファンタジーRPGの最初の村、ギルド酒場、のんびり農園・経営シム。",
+      "engine_tip": "「冒険者の炉端ワルツ」は3/4拍子小節境界で精密カットしているため拍ズレしません。"
+    },
+    "vn-daily": {
+      "title": "ノベル日常・VTuber配信待機",
+      "meta_title": "ノベルゲーム日常・VTuber雑談フリーBGM｜紫楓",
+      "meta_description": "商用利用可の温かいピアノ・マリンバ・渋谷系カフェ風フリーBGM。美少女ゲーム日常やVTuber配信待機に最適。",
+      "h1": "ノベル日常・VTuber配信待機BGMパック",
+      "summary": "放課後の教室ピアノ、可愛い鉄琴ローファイ、軽快な渋谷系カフェポップで長時間でも快適。",
+      "arrangement_notes": "全曲会話向きチューニング済みで、長時間の配信雑談やテキスト読み上げでも聴き疲れしません。",
+      "recommended_games": "Ren'Pyノベルゲーム、恋愛ADV、VTuber雑談・配信待機画面。",
+      "engine_tip": "ノベルエンジンでは純ループ版を1秒フェードインさせると場面転換が自然になります。"
+    },
+    "vn-emotional": {
+      "title": "星空バラード・感動クライマックス",
+      "meta_title": "感動ピアノ・オルゴール系フリーBGMループ｜紫楓",
+      "meta_description": "切ないソロピアノ、星空オルゴール、壮大なストリングスによるノベルゲーム感動シーン向けフリーBGM。",
+      "h1": "星空バラード・感動クライマックスパック",
+      "summary": "透明感あるグランドピアノ、チェレスタのオルゴール、胸を打つ弦楽合奏が名場面を支えます。",
+      "arrangement_notes": "余白を活かした和声進行により、大切な告白や回想テキストの余韻を邪魔しません。",
+      "recommended_games": "泣きゲー・物語重視ノベル、JRPGの別れイベント、エンディング演出。",
+      "engine_tip": "回想や告白シーンでは2秒かけてゆっくりフェードインさせるのがおすすめです。"
+    },
+    "anime-chiptune": {
+      "title": "8bit・16bit アニメ系チップチューン",
+      "meta_title": "8bit・16bitレトロゲーム風フリーBGMループ｜紫楓",
+      "meta_description": "ファミコン風8bit冒険曲やスーファミ風16bit迷宮バトル、ロック融合ボス曲をシームレスOGGで無料配布。",
+      "h1": "8bit・16bit アニメ系チップチューンパック",
+      "summary": "耳に残る矩形波アドベンチャー、16bit FM音源ダンジョン、弾幕向けチップロックを収録。",
+      "arrangement_notes": "高域の耳障りなピークを丁寧に丸め、レトロ感と長時間の快適さを両立しています。",
+      "recommended_games": "ドット絵アクション、ローグライク迷宮、レトロ弾幕・ブラウザゲーム。",
+      "engine_tip": "軽量なOGGループのため、HTML5ブラウザゲームやゲームジャム作品に抜群の相性です。"
+    },
+    "mystery-system": {
+      "title": "推理ミステリー・迷宮・タイトル",
+      "meta_title": "推理・ダンジョン探索・タイトル画面フリーBGM｜紫楓",
+      "meta_description": "探偵調査、静謐な古代遺跡ダンジョン、王道RPGタイトル画面序曲の無料シームレスOGG素材パック。",
+      "h1": "推理ミステリー・迷宮・タイトル画面パック",
+      "summary": "時計の針のような推理ビート、深いチェロの遺跡探索、旅立ちを告げる王道タイトル序曲。",
+      "arrangement_notes": "全曲セリフ・UI適性が高く、証拠調べやセーブ画面の操作音をくっきり届けます。",
+      "recommended_games": "推理アドベンチャー、謎解き脱出ゲーム、RPGタイトル・セーブ画面。",
+      "engine_tip": "タイトル画面に「オーロラ王冠の序曲」を流し、開始時に村BGMへクロスフェードすると映えます。"
+    }
+  },
+  "tracks": {
+    "pm-01-crimson-blade": { "title": "緋刃の交錯", "subtitle": "疾走エレキギター＆独奏バイオリンのJRPG戦闘", "scene_fit": "通常エンカウント、武闘会バトル、序盤メイン戦闘", "mood_tags": ["熱血", "疾走", "ギター", "JRPG"] },
+    "pm-02-astral-vanguard": { "title": "星界ヴァンガード突撃", "subtitle": "煌めくシンセアルペジオと高揚ストリングス", "scene_fit": "浮遊島バトル、連携コンボ、明るい冒険戦闘", "mood_tags": ["爽快", "王道", "弦楽", "アニメ"] },
+    "pm-03-scarlet-oath": { "title": "紅蓮の誓い・オーバードライブ", "subtitle": "厳選ツインギター交響ロック戦闘アンセム", "scene_fit": "ライバル決戦、中盤の山場、アニメOP級バトル", "mood_tags": ["壮大", "交響ロック", "ライバル", "厳選"] },
+    "pm-04-cathedral-of-embers": { "title": "熾火の大聖堂", "subtitle": "パイプオルガンと重厚ゴシックメタルのボス戦", "scene_fit": "魔王城の門番、呪われた騎士、暗黒祭壇バトル", "mood_tags": ["ゴシック", "オルガン", "重厚", "ボス"] },
+    "pm-05-eclipse-monarch": { "title": "月蝕の覇王・第2形態", "subtitle": "チェンバロとネオクラシカル速弾き高速ボス曲", "scene_fit": "ボス本気モード変身、弾幕ラッシュ後半戦", "mood_tags": ["緊迫", "ネオクラ", "チェンバロ", "高速"] },
+    "pm-06-purgatory-requiem": { "title": "煉獄古城の鎮魂歌", "subtitle": "厳選ゴシックシンフォニックメタル最終決戦", "scene_fit": "ラスボス最終決戦、紅月下の古城クライマックス", "mood_tags": ["壮麗", "メタル", "ラスボス", "厳選"] },
+    "pm-07-steel-valkyrie": { "title": "鋼鉄のワルキューレ出撃", "subtitle": "王道スーパーロボット風ブラス＆メタルリフ", "scene_fit": "機体発進デモ、スパロボ系自軍フェイズ戦闘", "mood_tags": ["ロボ", "ブラス", "熱血", "SRPG"] },
+    "pm-08-orbital-interceptor": { "title": "軌道迎撃インターセプター", "subtitle": "脈打つアナログベースと高速宇宙戦ビート", "scene_fit": "無重力ドッグファイト、コロニー防衛STG", "mood_tags": ["SF", "宇宙戦", "シンセ", "STG"] },
+    "pm-09-starlight-frame": { "title": "星輝機甲イグニッション", "subtitle": "厳選スーパーロボット覚醒ブラス＆速弾きギター", "scene_fit": "合体必殺技演出、エースパイロット覚醒戦", "mood_tags": ["激熱", "機甲", "覚醒", "厳選"] },
+    "pm-10-neon-expressway": { "title": "ネオン高速2099", "subtitle": "深夜サイバーパンクハイウェイ・シンセウェイヴ", "scene_fit": "夜の未来都市拠点、近未来レース選択画面", "mood_tags": ["サイバー", "夜景", "シンセ", "クール"] },
+    "pm-11-protocol-breach": { "title": "第7区画プロトコル突破", "subtitle": "鋭いアシッドベースとステルス潜入ブレイクビーツ", "scene_fit": "企業ビル潜入、タイムリミット付きハッキング", "mood_tags": ["潜入", "ハッキング", "電子音", "緊張"] },
+    "pm-12-midnight-overpass": { "title": "真夜中ジャンクション蜃気楼", "subtitle": "厳選シティポップ×ネオンシンセウェイヴ", "scene_fit": "雨の屋上会話、深夜作業配信、都会的拠点", "mood_tags": ["シティポップ", "お洒落", "深夜", "厳選"] },
+    "pm-13-sakura-blade-dance": { "title": "桜刃乱舞", "subtitle": "高速箏・三味線・和太鼓の和風エレクトロロック", "scene_fit": "月夜の侍決闘、妖怪祭りの高速バトルステージ", "mood_tags": ["和風", "箏", "疾走", "戦闘"] },
+    "pm-14-lantern-shrine-mist": { "title": "霧灯りの古社", "subtitle": "幽玄な箏・尺八・風鈴が響く夜の神社探索", "scene_fit": "山奥の古社探索、妖界イベント会話シーン", "mood_tags": ["静謐", "神社", "尺八", "会話向き"] },
+    "pm-15-thousand-petals-storm": { "title": "千桜嵐舞", "subtitle": "厳選津軽三味線＆交響ロックの剣豪決戦曲", "scene_fit": "桜吹雪の剣聖ボス戦、神社防衛クライマックス", "mood_tags": ["和楽器", "交響ロック", "桜", "厳選"] },
+    "pm-16-windmill-harbor": { "title": "風車港の朝焼け", "subtitle": "明るいアコギと木管フルートの港町ループ", "scene_fit": "最初の海辺の村、ギルド掲示板、晴天フィールド", "mood_tags": ["ほのぼの", "アコギ", "村", "爽やか"] },
+    "pm-17-adventurers-hearth": { "title": "冒険者の炉端ワルツ", "subtitle": "軽快な3/4拍子アコーディオン＆酒場フィドル", "scene_fit": "宿屋メニュー、道具屋、賑やかな冒険者酒場", "mood_tags": ["ワルツ", "酒場", "温かい", "癒し"] },
+    "pm-18-skyport-promenade": { "title": "天空港グランドプロムナード", "subtitle": "厳選ブライト王都オーケストラ・ハープ合奏", "scene_fit": "飛空艇の王都到着、大規模ファンタジー市場", "mood_tags": ["オーケストラ", "王都", "開放感", "厳選"] },
+    "pm-19-afterschool-sunbeam": { "title": "放課後の木漏れ日", "subtitle": "優しいピアノと軽やかなマリンバの学園日常", "scene_fit": "部室の雑談、穏やかなノベルゲーム午後パート", "mood_tags": ["日常", "ピアノ", "学園", "穏やか"] },
+    "pm-20-pastel-tea-stream": { "title": "パステルティー待機中", "subtitle": "弾むエレピと鉄琴の可愛いVTuber雑談ループ", "scene_fit": "配信待機画面、可愛いクラフト画面、カフェミニゲーム", "mood_tags": ["かわいい", "VTuber", "Lo-Fi", "軽快"] },
+    "pm-21-cat-ear-cafe": { "title": "猫耳カフェの午後", "subtitle": "厳選渋谷系ジャズポップ・ピアノ＆ビブラフォン", "scene_fit": "デートイベント、賑やかなメイド喫茶、配信OP", "mood_tags": ["渋谷系", "ジャズポップ", "晴れやか", "厳選"] },
+    "pm-22-raindrops-on-glass": { "title": "窓辺の雨粒と記憶", "subtitle": "切ない独奏ピアノと寄り添うチェロのバラード", "scene_fit": "雨のバス停での別れ、キャラクター過去回想", "mood_tags": ["切ない", "ピアノ", "雨", "感動"] },
+    "pm-23-musicbox-horizon": { "title": "地平線のオルゴール", "subtitle": "澄んだチェレスタと温かい弦楽の星空ループ", "scene_fit": "星降る屋上の約束、優しい記憶のフラッシュバック", "mood_tags": ["オルゴール", "星空", "希望", "優しい"] },
+    "pm-24-azure-starfall": { "title": "蒼穹星降る約束", "subtitle": "厳選グランドピアノ＆壮麗ストリングス感動曲", "scene_fit": "トゥルーエンド告白、涙のエンディングスタッフロール", "mood_tags": ["クライマックス", "感動", "弦楽", "厳選"] },
+    "pm-25-pixel-hero-dash": { "title": "ドット勇者ダッシュ", "subtitle": "王道8bitファミコン風矩形波アドベンチャー", "scene_fit": "草原ドット絵アクション、レトロ勇者フィールド", "mood_tags": ["8bit", "チップ", "軽快", "レトロ"] },
+    "pm-26-dungeon-bit-crawler": { "title": "ビット迷宮クローラー", "subtitle": "16bit FMベースと高速ローグライク迷宮戦闘", "scene_fit": "自動生成ドット迷宮、レトロコマンドバトル", "mood_tags": ["16bit", "ローグライク", "迷宮", "レトロ"] },
+    "pm-27-hyper-arcade-valkyrie": { "title": "ハイパーアーケード戦乙女", "subtitle": "厳選8bit矩形波×エレキギター弾幕ボス曲", "scene_fit": "アーケード弾幕ボス、レトロRTA最終ステージ", "mood_tags": ["チップロック", "弾幕", "高速", "厳選"] },
+    "pm-28-clockwork-alibi": { "title": "歯車のアリバイ捜査", "subtitle": "刻むパーカッションとウッドベースの探偵曲", "scene_fit": "現場検証・証拠探し、推理パズル選択画面", "mood_tags": ["推理", "探偵", "知的", "ノベル"] },
+    "pm-29-labyrinth-whisper": { "title": "残響迷宮の囁き", "subtitle": "重低音チェロと疎らなピアノの不穏な遺跡曲", "scene_fit": "古代地下遺跡探索、緊張感ある暗闇通路", "mood_tags": ["サスペンス", "遺跡", "不穏", "探索"] },
+    "pm-30-aurora-title-overture": { "title": "オーロラ王冠の序曲", "subtitle": "厳選ハープ・荘厳ホルン・弦楽のタイトル序曲", "scene_fit": "タイトル画面、セーブ選択、壮大なワールドマップ", "mood_tags": ["タイトル", "荘厳", "王道", "厳選"] }
+  }
+}
