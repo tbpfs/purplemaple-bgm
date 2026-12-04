@@ -1,0 +1,296 @@
+{
+  "meta": {
+    "lang_attr": "zh-TW",
+    "hreflang": "zh-Hant",
+    "og_locale": "zh_TW",
+    "site_name": "紫楓遊戲 BGM 音效庫",
+    "tagline": "開源二次元免費遊戲無縫循環 BGM",
+    "author_display": "紫楓（AI王紫楓）",
+    "credit_brand": "AI王紫楓 (Purple Maple)",
+    "rss_title": "紫楓二次元免費遊戲 BGM 庫 — 無縫循環新曲上架",
+    "rss_desc": "專為獨立遊戲、Game Jam 與 VTuber 打造的開源免費二次元無縫循環 BGM，支援 Unity、Godot 與 RPG Maker。"
+  },
+  "nav": {
+    "home": "曲庫工作台",
+    "packs": "10 大場景",
+    "license": "授權與 Steam",
+    "guides": "引擎循環教學",
+    "looper": "maple-looper",
+    "commission": "專屬客製",
+    "main_site": "紫楓主站",
+    "skip_link": "跳至主要內容"
+  },
+  "ui": {
+    "play": "播放",
+    "pause": "暫停",
+    "loading": "載入中...",
+    "retry": "重試",
+    "seam_test": "接縫前 4 秒",
+    "pause_filter": "暫停選單 800Hz",
+    "sfx_label": "疊加 SFX 實測",
+    "sfx_click": "介面點擊",
+    "sfx_slash": "劍擊揮砍",
+    "sfx_blip": "對話打字",
+    "copy_credit": "複製署名",
+    "copy_steam": "複製 Steam AI 揭露",
+    "copied": "已複製",
+    "filter_all": "全部曲目",
+    "filter_cc0": "僅 CC0 1.0",
+    "filter_ccby": "CC BY 4.0 旗艦",
+    "filter_dialogue": "適合對話框",
+    "search_placeholder": "搜尋曲名、BPM、調性或氛圍...",
+    "saved_only": "已收藏",
+    "save_track": "收藏曲目",
+    "fallback_notice": "已切換原生音訊降級模式（800Hz 暫停濾波暫不支援）。",
+    "error_notice": "試聽串流載入失敗，請重試或直接下載檔案。",
+    "mixed_pack_badge": "混合授權包：2 首 CC0 1.0 ＋ 1 首 CC BY 4.0",
+    "download_full": "完整版含循環標籤 (.ogg)",
+    "download_loop": "Unity 純循環版 (.ogg)",
+    "download_zip": "下載整包 ZIP",
+    "expand_specs": "展開波形與下載",
+    "collapse_specs": "收合檢視",
+    "tracks_shown": "共 {count} 首",
+    "empty_state": "目前篩選條件無符合曲目，請重設篩選以瀏覽全部 30 首二次元遊戲配樂。",
+    "reset_filters": "重設篩選",
+    "hero_cta": "立即試聽 30 首無縫循環曲",
+    "hero_secondary": "檢視 AI Agent 目錄 JSON",
+    "label_bpm": "BPM",
+    "label_key": "調性",
+    "label_loop": "循環區間",
+    "label_lufs": "遊戲響度",
+    "label_license": "授權條款",
+    "label_provenance": "生成履歷",
+    "label_engines": "支援引擎",
+    "label_credit_box": "一鍵複製署名格式",
+    "label_steam_box": "Steam AI 資產揭露範本",
+    "cc0_badge": "CC0 1.0",
+    "ccby_badge": "CC BY 4.0 旗艦",
+    "dialogue_badge": "對話安全",
+    "obi_label": "WAVE 01 / 30 首無縫循環 / -16 LUFS 遊戲母帶",
+    "dock_idle": "點擊任意曲目即可實測 0ms 無縫循環與遊戲 SFX 混音",
+    "commission_banner_title": "需要專屬不撞曲配樂或原創人聲主題曲？",
+    "commission_banner_desc": "本站曲庫免費開放全體開發者共用；若商業專案或 VTuber 出道需要獨享版權、專屬歌詞與分軌 Stems，歡迎聯繫紫楓客製。",
+    "commission_banner_cta": "前往音樂客製與報價試算",
+    "footer_copy": "紫楓（AI王紫楓）開源遊戲音效工作台。程式碼採 MIT；音檔採 CC0 1.0 與 CC BY 4.0。"
+  },
+  "pages": {
+    "home": {
+      "title": "免費商用二次元遊戲 BGM 無縫循環庫｜AI王紫楓",
+      "description": "30 首開源免費二次元遊戲 BGM（-16 LUFS OGG），內建 RPG Maker 循環標籤與 Unity 純循環檔，提供 CC0 與 CC BY 4.0 雙層授權。",
+      "h1": "免費商用二次元遊戲無縫循環 BGM",
+      "lead": "專為 Unity、Godot 4、RPG Maker、Ren'Py 與 HTML5 打造的 -16 LUFS 無縫 OGG 配樂。下載前即可在網頁實測接縫與音效融合度。",
+      "aeo_capsule": "紫楓遊戲 BGM 庫是由 AI王紫楓維護的開源免費二次元遊戲配樂平台，提供 30 首 -16 LUFS 真無縫循環 OGG、CC0 1.0 與 CC BY 4.0 雙層授權，以及透明 Steam AI 揭露範本。",
+      "sections": [
+        { "heading": "以遊戲音訊工程標準打造，而非一般串流曲庫", "body": "一般免費音樂以 -14 LUFS 輸出並保留結尾淡出，放進遊戲不僅壓過配音還會換圈斷拍。本站每首曲目皆以開源工具 maple-looper 對齊整數小節切點、於循環終點乾淨截斷相容 Godot 4，並寫入 RPG Maker MV/MZ 原生 LOOPSTART 與 LOOPLENGTH 串流標籤。" },
+        { "heading": "雙層授權清楚分流，商用與法務零模糊", "body": "每個二次元場景皆配置 2 首 CC0 1.0 無條件公領域素材（適合 Game Jam 與快速原型）及 1 首 CC BY 4.0 旗艦精修曲。整包 ZIP 內更強制分裝為 cc0/ 與 cc-by-4.0/ 資料夾，確保團隊導入絕不誤踩署名規則。" }
+      ],
+      "faqs": [
+        { "q": "這些遊戲 BGM 可以用在 Steam、itch.io 或手機商用遊戲嗎？", "a": "可以。CC0 1.0 與 CC BY 4.0 旗艦曲皆免費開放個人與商業遊戲、影片及實況收益化使用；CC BY 4.0 曲目請於片尾或說明欄標註 AI王紫楓（bgm.ai-purplemaple.com）。" },
+        { "q": "使用本站配樂上架 Steam 需要填寫 AI 資產揭露嗎？", "a": "需要。曲目使用地端 MIT 開源模型 ACE-Step 1.5 生成並由紫楓親自企劃、切循環與母帶調校，依 Steam 規範屬於預先生成 AI 資產；每首曲目抽屜皆附一鍵複製的 Steam 英文揭露範本。" },
+        { "q": "為什麼每首歌都同時提供兩種 OGG 檔案？", "a": "完整版 .ogg 保留自然前奏、截斷於循環終點相容 Godot 4，並內嵌 RPG Maker 循環標籤；純循環版 -loop.ogg 僅含循環主體，讓 Unity 開發者勾選 Loop 即可零程式碼播放。" }
+      ]
+    },
+    "license": {
+      "title": "CC0 與 CC BY 4.0 授權＋Steam 揭露｜紫楓",
+      "description": "完整說明本站 CC0 1.0 與 CC BY 4.0 雙層商用授權規則、一鍵複製署名格式與 Steam AI 資產揭露範本。",
+      "h1": "雙層商用授權條款與 Steam AI 透明履歷",
+      "lead": "無隱藏版權抽成、清楚區分 CC0 公領域與 CC BY 4.0 旗艦精修曲，並完整公開地端開源模型來源。",
+      "aeo_capsule": "紫楓遊戲 BGM 網站與工具源碼採 MIT 授權，標準曲目採 CC0 1.0 免署名商用，旗艦精修曲與文件採 CC BY 4.0 署名 AI王紫楓，並附完整 ACE-Step 1.5 來源履歷。",
+      "sections": [
+        { "heading": "第一層：CC0 1.0 無條件公領域（20 首標準曲）", "body": "標示 CC0 1.0 的曲目存放於 ZIP 包內 cc0/ 資料夾，可無限次用於商業遊戲、畢製、Game Jam、YouTube 與直播收益化，法律上不強制要求署名；若願意附上 AI王紫楓 署名將是我們持續加開曲庫的最大動力。" },
+        { "heading": "第二層：CC BY 4.0 姓名標示（10 首旗艦精修曲）", "body": "標示 CC BY 4.0 的旗艦曲經過紫楓多輪企劃篩選、結構後製、無縫循環工程與母帶精修，涵蓋策展與編輯成果。商業與非商業皆免費使用，請於作品片尾或說明頁標註：Music by AI王紫楓 (Purple Maple) — https://bgm.ai-purplemaple.com。" },
+        { "heading": "Steamworks 預先生成 AI 內容揭露範本", "body": "上架 Steam 填寫內容調查表時，可直接複製每首抽屜內的英文揭露文字，誠實交代採用開源 MIT 授權 ACE-Step 1.5 與紫楓母帶工程，避免誤報風險。" }
+      ],
+      "faqs": [
+        { "q": "實況主或 YouTuber 使用這些 BGM 會吃版權黃標嗎？", "a": "不會。本站所有曲目均未送交 Content ID 版權宣告系統，收益化頻道可安心使用。" },
+        { "q": "可以讓 Cursor、Claude Code 等 AI 工具自動抓曲嗎？", "a": "歡迎。公開 /catalog.json 與穩定 /dl/*.ogg 路徑皆支援跨網域與自動化原型整合。" }
+      ]
+    },
+    "guides": {
+      "title": "Unity・Godot・RPG Maker 循環教學｜紫楓",
+      "description": "一分鐘將無縫循環 OGG 導入 Unity、Godot 4、RPG Maker MV/MZ、Ren'Py 與 HTML5 Web Audio 的實戰範例。",
+      "h1": "主流遊戲引擎無縫循環導入實戰教學",
+      "lead": "善用 -16 LUFS 母帶與取樣級 Vorbis 循環座標，讓你的遊戲配樂從第一秒就零斷拍。",
+      "aeo_capsule": "每首紫楓遊戲 BGM 均提供截斷於循環終點且內嵌 LOOPSTART/LOOPLENGTH 標籤的完整 OGG，以及 Unity 零程式碼專用的純循環 OGG，五分鐘完成全引擎無縫串接。",
+      "sections": [
+        { "heading": "RPG Maker MV / MZ（免插件直接生效）", "body": "將完整版 <track-id>.ogg 放入專案 audio/bgm/ 資料夾即可。檔案串流層已寫入 48,000 Hz 精確 LOOPSTART 與 LOOPLENGTH 標籤，進戰鬥自動播完前奏並無限無縫循環。" },
+        { "heading": "Godot 4（AudioStreamOggVorbis）", "body": "匯入完整版 <track-id>.ogg、開啟 loop = true，並將 catalog.json 中的 loop_start_sec 填入 loop_offset。因檔案已精準截斷於循環終點無尾奏，Godot 播至結尾折返時完全對拍。" },
+        { "heading": "Unity 與 HTML5 Web Audio", "body": "Unity 開發者直接拖入 <track-id>-loop.ogg 並勾選 AudioSource.loop 即可零程式碼循環，或參考開源庫 examples/unity/ 使用 PlayScheduled 接軌前奏。HTML5 則透過 AudioContext.decodeAudioData 設定 source.loopStart。" }
+      ],
+      "faqs": [
+        { "q": "為什麼遊戲循環 BGM 不要用 MP3？", "a": "MP3 編碼規格會在開頭補上 576 至 1152 個靜音取樣點，導致換圈必有咔嗒頓點；Ogg Vorbis 才能實現真正無縫循環。" },
+        { "q": "為什麼本站母帶統一採用 -16 LUFS？", "a": "相較串流音樂常見的 -14 LUFS，保留 2 LU 動態空間能避免背景音樂把角色配音、打擊音效與介面點擊聲全部淹沒。" }
+      ]
+    },
+    "looper": {
+      "title": "maple-looper 開源無縫循環工具與 AI 目錄｜紫楓 BGM",
+      "description": "僅需 NumPy 與 FFmpeg 的 MIT 開源 Python CLI：自動找小節自相似切點、寫入 Vorbis 循環標籤並執行接縫爆音 QA。",
+      "h1": "maple-looper 開源 CLI 與 AI Agent 目錄接口",
+      "lead": "MIT 授權純 NumPy ＋ FFmpeg 音訊引擎，將任意原曲自動轉成通過數學 QA 的遊戲無縫 OGG，並開放 /catalog.json 供 AI 代理自動取曲。",
+      "aeo_capsule": "maple-looper 是紫楓開源的輕量 Python 無縫循環工具，僅相依 NumPy 與 FFmpeg，透過拍同步自相似矩陣尋找整數小節切點、寫入 RPG Maker 標籤並自動檢測接縫爆音。",
+      "sections": [
+        { "heading": "拍同步自相似矩陣（SSM）取代脆弱靜音裁切", "body": "AI 生成音樂的尾段常自然淡出且無嚴格小節線。maple-looper 先以頻譜通量自相關校準拍速，於 12 維色度與 8 頻段能量矩陣搜尋最佳 16/24/32 小節視窗，於 48 kHz 進行 35ms 等功率餘弦跨接，並以數學閘門驗證接縫跳變低於 -24 dBFS。" },
+        { "heading": "一行指令安裝與使用", "body": "直接透過 pip install git+https://github.com/tbpfs/purplemaple-bgm.git 安裝，執行 maple-looper cut input.wav --out-dir ./out --id battle-01 --bpm 150 --license CC0-1.0 即可一次產出全套遊戲檔與審計串燒。" },
+        { "heading": "讓 AI Coding Agent 自動替你的遊戲配樂", "body": "把 https://bgm.ai-purplemaple.com/catalog.json 貼給 Cursor、Claude Code 或 Antigravity，AI 即可依場景、BPM、對話安全旗標與授權自動挑選並抓取 /dl/<id>-loop.ogg 寫入專案。" }
+      ],
+      "faqs": [
+        { "q": "安裝 maple-looper 需要編譯 librosa 或 numba 嗎？", "a": "完全不需要。全套件僅依賴標準 NumPy 與系統 FFmpeg/FFprobe，在 Windows、macOS 與 Linux 皆可數秒完成安裝。" }
+      ]
+    },
+    "commission": {
+      "title": "免費公用 BGM 與專屬客製音樂比較｜AI王紫楓",
+      "description": "比較免費共享二次元遊戲 BGM 素材庫與紫楓專屬客製人聲主題曲、分軌 Stems 與獨享委託方案。",
+      "h1": "免費開源 BGM 素材 vs. 專屬客製音樂委託",
+      "lead": "原型與 Game Jam 直接免費取用本站素材；當商業大作或個人勢 VTuber 出道需要不撞曲招牌主題曲時，無縫銜接紫楓客製服務。",
+      "aeo_capsule": "免費共用純器樂循環 BGM 請使用 bgm.ai-purplemaple.com；若需專屬獨享原創配樂、中日文人聲主題曲與分軌 Stems，請前往 ai-purplemaple.com/music.html 與 quote.ai-purplemaple.com 試算。",
+      "sections": [
+        { "heading": "何時最適合直接用本站免費素材？", "body": "適合 48 小時 Game Jam、獨立遊戲試玩版、學生專題、RPG Maker 同人作、網頁小遊戲與實況雜談待機畫面，零預算五分鐘即可上線。" },
+        { "heading": "何時建議升級紫楓專屬音樂委託？", "body": "當你的作品進入正式商業宣傳期、需要獨一無二的角色原創人聲曲、客製劇情歌詞或供混音師後製的分軌 Stems 時，可直接在報價計算機試算透明方案。" }
+      ],
+      "faqs": [
+        { "q": "要去哪裡聽紫楓的人聲原創作品與查看委託報價？", "a": "歡迎前往主站作品集 https://ai-purplemaple.com/music.html 試聽 Spotify 發行曲目，並透過 https://quote.ai-purplemaple.com/ 即時試算委託費用。" }
+      ]
+    },
+    "not_found": {
+      "title": "404 找不到頁面｜紫楓遊戲 BGM 庫",
+      "description": "您造訪的曲目或頁面不存在於紫楓遊戲 BGM 庫。",
+      "h1": "404 — 找不到對應曲目或路徑",
+      "lead": "這個網址目前沒有對應的音訊或說明頁，請從下方返回四語遊戲 BGM 工作台。",
+      "aeo_capsule": "bgm.ai-purplemaple.com 上找不到所請求的頁面。"
+    }
+  },
+  "packs": {
+    "jrpg-battle": {
+      "title": "王道 JRPG 戰鬥",
+      "meta_title": "免費 JRPG 戰鬥無縫循環 BGM 下載｜AI王紫楓",
+      "meta_description": "下載免費商用王道日系 RPG 戰鬥無縫循環 OGG 配樂，-16 LUFS 母帶並內嵌 RPG Maker 循環標籤與 Unity 純循環檔。",
+      "h1": "王道 JRPG 戰鬥無縫 BGM 合輯",
+      "summary": "疾走電吉他、熱血小提琴與緊實搖滾鼓組，專為回合制與動作 RPG 戰鬥循環調校。",
+      "arrangement_notes": "中頻保留清楚空間，即便高速雙踏連段也不會壓過揮砍與命中音效。",
+      "recommended_games": "回合制 JRPG、動作 RPG 遇敵戰、卡牌構築戰鬥關卡。",
+      "engine_tip": "在 RPG Maker 建議使用完整版 .ogg，開戰瞬間自帶熱血前奏再無縫鎖進主戰鬥循環。"
+    },
+    "anime-boss": {
+      "title": "魔王城與 Boss 二階段",
+      "meta_title": "免費動漫 Boss 戰哥德金屬 BGM 循環下載｜AI王紫楓",
+      "meta_description": "免費下載管風琴與暗黑哥德交響金屬魔王戰無縫循環 OGG 配樂，適用 RPG 最終決戰與彈幕高潮。",
+      "h1": "魔王城與 Boss 二階段無縫 BGM 合輯",
+      "summary": "教堂管風琴、新古典速彈吉他與磅礴定音鼓，構築紅月魔王城與多階段決戰壓迫感。",
+      "arrangement_notes": "強拍重音清晰對齊小節線，方便在 Boss 血量過半時觸發二階段無縫轉場。",
+      "recommended_games": "暗黑奇幻魔王戰、彈幕射擊尾王、哥德動作平台遊戲。",
+      "engine_tip": "建議於 Boss 血量 50% 時以 2 小節淡入切換至〈月蝕君王：二階段〉拉滿張力。"
+    },
+    "mecha-action": {
+      "title": "超機人與星際機戰",
+      "meta_title": "免費機戰與超機人熱血動漫 BGM 下載｜AI王紫楓",
+      "meta_description": "下載免費商用熱血銅管進行曲與重金屬機甲戰鬥無縫循環 OGG，適用戰棋 SRPG 與宇宙射擊遊戲。",
+      "h1": "超機人與星際機戰無縫 BGM 合輯",
+      "summary": "高昂法國號、剛猛金屬吉他 Riff 與高速太空推進節奏，重現經典機人動畫出擊魂。",
+      "arrangement_notes": "銅管主旋律穿透力強，能與光束砲、推進器與警報音效共存不混濁。",
+      "recommended_games": "機甲戰棋 SRPG、軌道彈幕射擊、高速機器人競技動作遊戲。",
+      "engine_tip": "可在本頁實測開啟 800Hz 暫停濾波，感受戰棋進入機體指令選單時的沉穩聽感。"
+    },
+    "cyberpunk-city": {
+      "title": "賽博霓虹與近未來都市",
+      "meta_title": "免費賽博龐克與 Synthwave 遊戲 BGM 循環｜AI王紫楓",
+      "meta_description": "下載免費賽博龐克合成器與都會深夜 City Pop 無縫循環 OGG 配樂，全數通過對話安全頻段校準。",
+      "h1": "賽博霓虹與近未來都市 BGM 合輯",
+      "summary": "復古類比貝斯、霓虹合成器琶音與深夜都會節拍，適合未來都市探索與駭客潛行。",
+      "arrangement_notes": "三首皆為對話安全混音，能清晰襯托角色語音、終端提示音與駭客介面回饋。",
+      "recommended_games": "賽博偵探視覺小說、科幻潛行動作、未來都市主選單與待機畫面。",
+      "engine_tip": "開啟駭客終端介面時將音軌掛上低通濾波，能瞬間營造沉浸式科技感。"
+    },
+    "wagakki-fantasy": {
+      "title": "和風妖怪與櫻吹雪",
+      "meta_title": "免費和風古箏三味線動漫遊戲 BGM 下載｜AI王紫楓",
+      "meta_description": "免費下載古箏、津輕三味線、尺八與太鼓搖滾和風奇幻無縫循環 OGG 配樂，商用免費透明授權。",
+      "h1": "和風妖怪與櫻吹雪無縫 BGM 合輯",
+      "summary": "古箏、三味線、尺八與大太鼓交織電吉他與神社靜謐聲景，橫跨高速劍戟與幽玄探索。",
+      "arrangement_notes": "同時收錄高燃妖怪戰鬥曲與適合劇情對話的霧夜神社探索曲，方便同一作無縫串接。",
+      "recommended_games": "和風妖怪 RPG、武士動作遊戲、神社怪談視覺小說。",
+      "engine_tip": "神社探索期播〈霧燈古社〉，觸發伏擊事件立即切進〈櫻刃狂舞〉。"
+    },
+    "fantasy-town": {
+      "title": "奇幻王國城鎮與公會酒館",
+      "meta_title": "免費奇幻城鎮與酒館圓舞曲 RPG BGM 下載｜AI王紫楓",
+      "meta_description": "下載溫馨木吉他、長笛與 3/4 拍酒館圓舞曲 JRPG 城鎮無縫循環 OGG，-16 LUFS 不壓過對話與商店音效。",
+      "h1": "奇幻王國城鎮與公會酒館 BGM 合輯",
+      "summary": "明亮木吉他、清脆長笛、3/4 拍熱鬧酒館圓舞曲與陽光王都管弦樂，描繪冒險起點。",
+      "arrangement_notes": "動態平順溫潤，讓 NPC 對話、金幣交易與背包翻頁聲清晰悅耳。",
+      "recommended_games": "奇幻 RPG 初始村落、冒險者公會酒館、休閒農場與商店經營遊戲。",
+      "engine_tip": "〈冒險者爐火圓舞曲〉已依 3/4 拍整數小節精確切點，循環絕不搶拍。"
+    },
+    "vn-daily": {
+      "title": "視覺小說：校園日常與實況待機",
+      "meta_title": "免費視覺小說日常與 VTuber 待機 BGM 下載｜AI王紫楓",
+      "meta_description": "免費商用溫馨鋼琴、馬林巴與澀谷系咖啡廳無縫循環 OGG，專為 Galgame 對話與 VTuber 雜談待機打造。",
+      "h1": "視覺小說日常與 VTuber 待機 BGM 合輯",
+      "summary": "午後教室鋼琴、俏皮鐵琴輕電音與澀谷系咖啡廳爵士流行，長時間聆聽依然輕鬆零疲勞。",
+      "arrangement_notes": "全數符合對話安全標準，刻意柔化高頻齒音區段，完美搭配語音與打字音效。",
+      "recommended_games": "Ren'Py 視覺小說、戀愛養成遊戲、VTuber 雜談與開播待機畫面。",
+      "engine_tip": "Ren'Py 專案直接使用純循環版並搭配 fadein 1.0，轉場柔和自然。"
+    },
+    "vn-emotional": {
+      "title": "視覺小說：星空抒情與催淚高潮",
+      "meta_title": "免費感人鋼琴與星空動漫催淚 BGM 循環｜AI王紫楓",
+      "meta_description": "下載免費商用獨奏鋼琴、八音盒與電影弦樂視覺小說情感高潮無縫循環 OGG，適合告白與結局演出。",
+      "h1": "視覺小說星空抒情與情感高潮合輯",
+      "summary": "清澈平台鋼琴、晶透八音盒與漸進大編制弦樂，為回憶殺、道別與真結局注入深層感動。",
+      "arrangement_notes": "留白呼吸感充足，不搶走慢節奏獨白與情緒爆發的戲劇張力。",
+      "recommended_games": "劇情向 AVG、JRPG 離別動畫、獨立敘事遊戲結局。",
+      "engine_tip": "重要回憶或告白橋段建議用 2 秒緩慢淡入，情緒鋪陳效果最佳。"
+    },
+    "anime-chiptune": {
+      "title": "8-bit / 16-bit 復古二次元像素",
+      "meta_title": "免費 8-bit 像素風二次元遊戲 BGM 循環下載｜AI王紫楓",
+      "meta_description": "免費下載紅白機 8-bit 與超任 16-bit 動漫旋律復古晶片音樂無縫循環 OGG，適用像素動作與地城遊戲。",
+      "h1": "8-bit / 16-bit 復古二次元像素合輯",
+      "summary": "洗腦方波冒險關卡、16-bit FM 地城戰鬥與晶片混合電吉他彈幕 Boss 曲，熱血懷舊一次收齊。",
+      "arrangement_notes": "適度柔化高頻方波刺耳峰點，兼顧復古晶片靈魂與現代長時間遊玩舒適度。",
+      "recommended_games": "像素橫向動作、Roguelike 地城探險、復古彈幕與 Game Jam 網頁小遊戲。",
+      "engine_tip": "檔案輕巧加上零誤差循環，特別適合 HTML5 網頁即開即玩像素遊戲。"
+    },
+    "mystery-system": {
+      "title": "懸疑推理、迷宮探索與標題畫面",
+      "meta_title": "免費懸疑推理、地下迷宮與 RPG 標題 BGM｜AI王紫楓",
+      "meta_description": "下載免費商用偵探搜查、幽暗地城探索與壯闊王道 RPG 標題畫面無縫循環 OGG 配樂。",
+      "h1": "懸疑推理、迷宮探索與標題畫面合輯",
+      "summary": "鐘擺節拍偵探搜查、幽遠大提琴古遺跡氛圍，以及氣勢溫潤的幻想 RPG 標題序曲。",
+      "arrangement_notes": "三首皆為對話與介面安全混音，讓線索檢視、腳步聲與主選單點擊清楚立體。",
+      "recommended_games": "推理視覺小說、微恐解謎密室、RPG 主標題與存檔選單。",
+      "engine_tip": "標題畫面播放〈極光王冠序曲〉，點擊開始遊戲後平滑淡入〈風車港晨曦〉。"
+    }
+  },
+  "tracks": {
+    "pm-01-crimson-blade": { "title": "緋刃交鋒", "subtitle": "疾走電吉他與獨奏小提琴 JRPG 戰鬥曲", "scene_fit": "一般遇敵戰鬥、武道會對決、初期關卡主戰", "mood_tags": ["熱血", "疾走", "電吉他", "JRPG"] },
+    "pm-02-astral-vanguard": { "title": "星界先鋒突進", "subtitle": "閃耀合成器琶音與高昂動漫弦樂", "scene_fit": "浮空島遭遇戰、連擊追擊、明亮冒險戰鬥", "mood_tags": ["明亮", "輕快", "弦樂", "二次元"] },
+    "pm-03-scarlet-oath": { "title": "緋紅誓約・超載", "subtitle": "旗艦雙吉他交響搖滾戰鬥聖歌", "scene_fit": "中盤宿敵決戰、劇情高潮戰、動畫 OP 級燃曲", "mood_tags": ["史詩", "交響搖滾", "宿敵", "旗艦"] },
+    "pm-04-cathedral-of-embers": { "title": "餘燼大聖堂", "subtitle": "教堂管風琴與重型哥德交響金屬 Boss 曲", "scene_fit": "魔王城守門將、詛咒騎士戰、暗黑祭壇", "mood_tags": ["哥德", "管風琴", "暗黑", "Boss"] },
+    "pm-05-eclipse-monarch": { "title": "月蝕君王：二階段", "subtitle": "大鍵琴與新古典速彈金屬高速決戰", "scene_fit": "魔王狂暴二階段變身、彈幕連戰高潮", "mood_tags": ["緊繃", "新古典", "大鍵琴", "高速"] },
+    "pm-06-purgatory-requiem": { "title": "煉獄古城鎮魂曲", "subtitle": "旗艦暗黑哥德金屬與巴洛克小提琴終戰", "scene_fit": "最終魔王決戰、紅月古城大結局", "mood_tags": ["磅礴", "哥德金屬", "終戰", "旗艦"] },
+    "pm-07-steel-valkyrie": { "title": "鋼鐵女武神出擊", "subtitle": "王道超機人銅管號角與重金屬 Riff", "scene_fit": "機體出擊演出、戰棋 SRPG 我方回合", "mood_tags": ["機戰", "銅管", "熱血", "SRPG"] },
+    "pm-08-orbital-interceptor": { "title": "軌道攔截者", "subtitle": "脈動類比合成貝斯與宇宙空戰節拍", "scene_fit": "無重力空戰、殖民地防衛射擊關卡", "mood_tags": ["科幻", "宇宙", "合成器", "動作"] },
+    "pm-09-starlight-frame": { "title": "星輝機甲・點火", "subtitle": "旗艦超機人高潮銅管與速彈電吉他", "scene_fit": "合體必殺技發動、王牌機師覺醒戰", "mood_tags": ["高燃", "超機人", "覺醒", "旗艦"] },
+    "pm-10-neon-expressway": { "title": "霓虹高架 2099", "subtitle": "深夜賽博龐克公路 Synthwave 循環", "scene_fit": "夜城主城、未來競速選單、霓虹街頭巡邏", "mood_tags": ["賽博龐克", "Synthwave", "深夜", "律動"] },
+    "pm-11-protocol-breach": { "title": "第七區協議入侵", "subtitle": "緊湊酸性合成貝斯與潛行駭客碎拍", "scene_fit": "企業高塔潛入、終端解謎倒數計時", "mood_tags": ["潛行", "駭客", "電音", "張力"] },
+    "pm-12-midnight-overpass": { "title": "午夜高架蜃景", "subtitle": "旗艦日系 City Pop 融合霓虹合成器", "scene_fit": "雨夜天台對話、深夜寫碼實況、都會據點", "mood_tags": ["CityPop", "時髦", "午夜", "旗艦"] },
+    "pm-13-sakura-blade-dance": { "title": "櫻刃狂舞", "subtitle": "高速古箏、三味線與太鼓電音搖滾", "scene_fit": "月下劍客對決、百鬼祭典高速戰鬥", "mood_tags": ["和風", "古箏", "疾走", "戰鬥"] },
+    "pm-14-lantern-shrine-mist": { "title": "霧燈古社", "subtitle": "靜謐古箏、尺八笛聲與夜晚風鈴", "scene_fit": "山間神社探索、妖界對話與解謎", "mood_tags": ["幽玄", "神社", "尺八", "對話安全"] },
+    "pm-15-thousand-petals-storm": { "title": "千瓣櫻嵐", "subtitle": "旗艦津輕三味線與交響搖滾狂風", "scene_fit": "櫻吹雪劍聖 Boss 戰、神社防衛終局", "mood_tags": ["和風", "交響搖滾", "櫻花", "旗艦"] },
+    "pm-16-windmill-harbor": { "title": "風車港晨曦", "subtitle": "明亮木吉他與木管長笛村落循環", "scene_fit": "初始海港村莊、公會接任務、晴朗大地圖", "mood_tags": ["溫馨", "木吉他", "村莊", "明亮"] },
+    "pm-17-adventurers-hearth": { "title": "冒險者爐火圓舞曲", "subtitle": "輕快 3/4 拍手風琴、小提琴與魯特琴酒館", "scene_fit": "奇幻旅店休息、藥水商店、熱鬧公會大廳", "mood_tags": ["圓舞曲", "酒館", "溫暖", "治癒"] },
+    "pm-18-skyport-promenade": { "title": "天空港大道", "subtitle": "旗艦明亮管弦王都大道原聲帶", "scene_fit": "飛空艇王都抵達、盛大奇幻市集探索", "mood_tags": ["管弦樂", "王都", "開闊", "旗艦"] },
+    "pm-19-afterschool-sunbeam": { "title": "放學後的斜陽", "subtitle": "溫潤鋼琴與輕快馬林巴校園日常", "scene_fit": "社團教室閒聊、輕鬆視覺小說午後劇情", "mood_tags": ["日常", "鋼琴", "溫馨", "校園"] },
+    "pm-20-pastel-tea-stream": { "title": "粉彩午茶待機中", "subtitle": "彈跳電鋼琴與可愛鐵琴輕流行", "scene_fit": "VTuber 開播雜談待機、可愛製作選單", "mood_tags": ["可愛", "VTuber", "Lo-Fi", "輕快"] },
+    "pm-21-cat-ear-cafe": { "title": "貓耳咖啡廳午後", "subtitle": "旗艦澀谷系爵士流行鋼琴與顫音琴", "scene_fit": "約會路線亮點、女僕咖啡廳、時尚實況開場", "mood_tags": ["澀谷系", "爵士流行", "陽光", "旗艦"] },
+    "pm-22-raindrops-on-glass": { "title": "教室窗上的雨滴", "subtitle": "酸澀獨奏鋼琴與輕柔大提琴抒情曲", "scene_fit": "雨中公車站道別、角色過往回憶獨白", "mood_tags": ["微酸", "鋼琴", "雨天", "抒情"] },
+    "pm-23-musicbox-horizon": { "title": "地平線上的八音盒", "subtitle": "晶透鋼片琴八音盒與溫厚弦樂合奏", "scene_fit": "星空天台約定、溫柔回憶片段", "mood_tags": ["八音盒", "星空", "希望", "溫柔"] },
+    "pm-24-azure-starfall": { "title": "蒼穹星墜的約定", "subtitle": "旗艦動漫劇情高潮鋼琴與大編制弦樂", "scene_fit": "真結局告白、催淚片尾製作名單", "mood_tags": ["高潮", "管弦樂", "感動", "旗艦"] },
+    "pm-25-pixel-hero-dash": { "title": "像素勇者衝刺", "subtitle": "洗腦 8-bit 紅白機方波冒險關卡", "scene_fit": "草原像素平台跳躍、復古勇者大地圖", "mood_tags": ["8-bit", "晶片音樂", "歡快", "復古"] },
+    "pm-26-dungeon-bit-crawler": { "title": "位元地城探索者", "subtitle": "16-bit 超任 FM 貝斯與高速地城戰鬥", "scene_fit": "隨機像素地城、復古回合遭遇戰", "mood_tags": ["16-bit", "Roguelike", "地城", "復古"] },
+    "pm-27-hyper-arcade-valkyrie": { "title": "超街機女武神", "subtitle": "旗艦 8-bit 方波融合電吉他街機 Boss", "scene_fit": "復古彈幕尾王、速通最終關卡", "mood_tags": ["晶片搖滾", "街機", "高速", "旗艦"] },
+    "pm-28-clockwork-alibi": { "title": "發條不在場證明", "subtitle": "滴答節拍、低音大提琴與偵探電鋼琴", "scene_fit": "案發現場搜查、線索拼湊與推理選單", "mood_tags": ["懸疑", "偵探", "好奇", "AVG"] },
+    "pm-29-labyrinth-whisper": { "title": "回聲迷宮低語", "subtitle": "深沉大提琴長音、稀疏鋼琴與幽微鐘聲", "scene_fit": "古老地下遺跡、緊張走廊探索", "mood_tags": ["緊張", "迷宮", "氛圍", "幽暗"] },
+    "pm-30-aurora-title-overture": { "title": "極光王冠序曲", "subtitle": "旗艦豎琴琶音、莊嚴法國號與弦樂序曲", "scene_fit": "主標題畫面、讀檔選單、壯闊世界地圖", "mood_tags": ["標題畫面", "莊嚴", "奇幻", "旗艦"] }
+  }
+}

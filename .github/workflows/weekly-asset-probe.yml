@@ -1,0 +1,58 @@
+name: Weekly Anonymous Asset Availability Probe
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Low-rate anonymous HEAD probe on Releases & HF mirror
+        id: probe
+        run: |
+          python3 - <<'PY'
+          import json, sys, time, urllib.request, urllib.error
+          from pathlib import Path
+
+          lock = json.loads(Path("data/catalog.lock.json").read_text(encoding="utf-8"))
+          be = lock["download_backend"]
+          tracks = lock["tracks"]
+          sample = [tracks[0], tracks[len(tracks)//2], tracks[-1]]
+          urls = [f"{lock['site_origin']}/catalog.json"]
+          for tr in sample:
+              urls.append(f"{lock['site_origin']}/dl/{tr['id']}.ogg")
+              urls.append(f"{be['hf_resolve_base']}/audio/{tr['pack_id']}/{tr['files']['full_ogg_filename']}")
+
+          failures = []
+          for u in urls:
+              req = urllib.request.Request(u, method="HEAD", headers={"User-Agent": "PurpleMaple-Asset-Probe/1.0"})
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as resp:
+                      if resp.status not in (200, 302):
+                          failures.append(f"{u} -> HTTP {resp.status}")
+              except Exception as exc:
+                  failures.append(f"{u} -> {exc}")
+              time.sleep(1.1)
+
+          if failures:
+              print("PROBE FAILURES:", *failures, sep="\n")
+              sys.exit(1)
+          print(f"All {len(urls)} sampled asset endpoints healthy.")
+          PY
