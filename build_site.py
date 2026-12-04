@@ -227,6 +227,10 @@ def render_header(lang: str, route: str, i18n: dict[str, dict[str, Any]]) -> str
         cur = ' aria-current="true"' if al == lang else ""
         lang_links.append(f'<a href="{esc(lang_url(al, route))}" hreflang="{esc(i18n[al]["meta"]["hreflang"])}"{cur}>{esc(LANG_LABELS[al])}</a>')
 
+    brand_sub = meta["site_name"]
+    if brand_sub.startswith("Purple Maple "):
+        brand_sub = brand_sub[len("Purple Maple "):]
+
     return f"""<body>
   <a class="skip-link" href="#main-content">{esc(nav["skip_link"])}</a>
   <header class="site-header">
@@ -234,7 +238,7 @@ def render_header(lang: str, route: str, i18n: dict[str, dict[str, Any]]) -> str
       <a class="brand-mark" href="{esc(lang_url(lang, "/"))}">
         <span class="dual-bar" aria-hidden="true"><span></span><span></span></span>
         <span translate="no">Purple Maple</span>
-        <span>{esc(meta["site_name"])}</span>
+        <span class="brand-sub">{esc(brand_sub)}</span>
       </a>
       <nav class="main-nav" aria-label="Primary">
         {_nav_link("/", nav["home"])}
@@ -334,7 +338,14 @@ def render_track_row(lang: str, tr: dict[str, Any], i18n: dict[str, dict[str, An
     )
     pack_route = f"/packs/{tr['pack_id']}/"
     pack_href = f"{lang_url(lang, pack_route)}#track-{tid}"
-    engines_str = ", ".join(e.upper() if e == "html5" else e.capitalize() for e in tr.get("engines", []))
+    engine_display = {
+        "unity": "Unity",
+        "godot": "Godot 4",
+        "rpgmaker": "RPG Maker",
+        "renpy": "Ren'Py",
+        "html5": "HTML5",
+    }
+    engines_str = ", ".join(engine_display.get(e, e.capitalize()) for e in tr.get("engines", []))
 
     return f"""    <article class="track-row" id="track-{esc(tid)}"
       data-track-id="{esc(tid)}"

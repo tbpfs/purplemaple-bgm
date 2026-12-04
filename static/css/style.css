@@ -201,13 +201,20 @@ p {
 .brand-mark {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.55rem;
   color: var(--ink-primary);
   text-decoration: none;
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 1rem;
   letter-spacing: -0.01em;
+}
+
+.brand-sub {
+  color: var(--ink-secondary);
+  font-weight: 500;
+  padding-left: 0.5rem;
+  border-left: 1px solid var(--line-hairline);
 }
 
 .dual-bar {
@@ -896,6 +903,8 @@ pre.code-block {
   font-family: var(--font-body);
   font-size: 0.82rem;
   font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
   touch-action: manipulation;
 }
@@ -907,6 +916,7 @@ pre.code-block {
 }
 
 .dock-btn-play {
+  min-width: 64px;
   background: var(--ch-left);
   border-color: var(--ch-left);
 }
@@ -972,6 +982,37 @@ pre.code-block {
 
 /* Mobile Layout (375px Zero Horizontal Overflow) */
 @media (max-width: 767px) {
+  body {
+    padding-bottom: calc(136px + env(safe-area-inset-bottom, 0px));
+  }
+  .header-inner {
+    gap: 0.35rem 0.5rem;
+    padding: 0.35rem 0;
+  }
+  .brand-mark {
+    font-size: 0.92rem;
+  }
+  .main-nav {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 0.15rem;
+  }
+  .main-nav a {
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 0 0.55rem;
+    font-size: 0.86rem;
+  }
+  .main-nav::-webkit-scrollbar,
+  .dock-controls::-webkit-scrollbar {
+    display: none;
+  }
+  .hero-section {
+    padding: 1.5rem 0 1.4rem;
+  }
   .track-summary-bar {
     grid-template-columns: 44px 30px 1fr;
     gap: 0.5rem;
@@ -983,8 +1024,15 @@ pre.code-block {
   .sfx-pad-group {
     margin-left: 0;
   }
+  .dock-inner {
+    gap: 0.45rem;
+  }
   .dock-controls {
     width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
     justify-content: flex-start;
   }
 }
