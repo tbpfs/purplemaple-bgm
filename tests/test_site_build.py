@@ -34,7 +34,12 @@ class TestSiteBuildContract(unittest.TestCase):
 
     def test_lockfile_invariants(self) -> None:
         tracks = self.lock["tracks"]
-        self.assertGreaterEqual(len(tracks), 30)
+        self.assertGreaterEqual(len(tracks), 60)
+        cc0_n = sum(1 for tr in tracks if tr["license"] == "CC0-1.0")
+        ccby_n = sum(1 for tr in tracks if tr["license"] == "CC-BY-4.0")
+        self.assertEqual(cc0_n, 40)
+        self.assertEqual(ccby_n, 20)
+        self.assertGreaterEqual(len(self.lock.get("preview_bundles") or []), 2)
         for tr in tracks:
             self.assertIn(tr["license"], ("CC0-1.0", "CC-BY-4.0"))
             self.assertEqual(tr["tier"], "flagship" if tr["license"] == "CC-BY-4.0" else "standard")
