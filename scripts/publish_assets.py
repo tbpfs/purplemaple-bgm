@@ -210,7 +210,7 @@ pretty_name: Purple Maple Anime Game BGM (Seamless Loop Dataset)
 
 Curated by **Purple Maple (AI王紫楓)** — Interactive web audition workbench & 1-click game engine guides at **[https://bgm.ai-purplemaple.com/](https://bgm.ai-purplemaple.com/)**.
 
-- **Total Tracks (Wave 1)**: {len(tracks)} anime-focused seamless-loop game BGM tracks across {len(packs)} genres (`{cc0_n}` CC0 1.0 + `{ccby_n}` CC BY 4.0 Flagship).
+- **Total Tracks**: {len(tracks)} anime-focused seamless-loop game BGM tracks across {len(packs)} genres (`{cc0_n}` CC0 1.0 + `{ccby_n}` CC BY 4.0 Flagship).
 - **Audio Spec**: 48 kHz Stereo OGG Vorbis, `-16.0 LUFS / <= -1.0 dBTP` game-ready loudness, strict EOF truncation (Godot 4 compatible), and stream-level `LOOPSTART` / `LOOPLENGTH` Vorbis tags (RPG Maker MV/MZ compatible).
 - **Open-Source Auto-Looper**: [github.com/tbpfs/purplemaple-bgm](https://github.com/tbpfs/purplemaple-bgm) (`maple-looper` NumPy + FFmpeg CLI).
 - **Creator Hub & Custom Commissions**: [ai-purplemaple.com](https://ai-purplemaple.com/) | [music.html](https://ai-purplemaple.com/music.html)
@@ -312,13 +312,30 @@ def main() -> int:
         return 1
 
     packs = build_genre_zips(specs["packs"], tracks, work_dir, zips_dir, args.release_tag)
-    preview_bundle = build_preview_bundle(tracks, work_dir, zips_dir, args.release_tag)
+
+    lock_path = REPO_ROOT / "data" / "catalog.lock.json"
+    prior_bundles: list[dict[str, Any]] = []
+    if lock_path.is_file():
+        try:
+            old_lock = json.loads(lock_path.read_text(encoding="utf-8"))
+            prior_bundles = [
+                b for b in (old_lock.get("preview_bundles") or [])
+                if b.get("release_tag") != args.release_tag
+            ]
+        except Exception:
+            prior_bundles = []
+
+    wave_tracks = [t for t in tracks if t.get("release_tag") == args.release_tag]
+    bundle_tracks = wave_tracks if (prior_bundles and wave_tracks) else tracks
+    preview_bundle = build_preview_bundle(bundle_tracks, work_dir, zips_dir, args.release_tag)
+    all_preview_bundles = [*prior_bundles, preview_bundle]
 
     targets = {t.strip().lower() for t in args.target.split(",") if t.strip()}
 
     if "github" in targets:
         assets: list[Path] = []
-        for t in tracks:
+        upload_tracks = wave_tracks if wave_tracks else tracks
+        for t in upload_tracks:
             assets.append(work_dir / "tracks" / t["files"]["full_ogg_filename"])
             assets.append(work_dir / "tracks" / t["files"]["loop_ogg_filename"])
         for pk in packs:
@@ -329,7 +346,7 @@ def main() -> int:
     if "hf" in targets:
         sync_hf_dataset(args.hf_repo, tracks, packs, work_dir, dry_run=args.dry_run)
 
-    # Sync lightweight peaks JSON (< 30 KB total) into static/peaks/
+    # Sync lightweight peaks JSON into static/peaks/
     peaks_dest = REPO_ROOT / "static" / "peaks"
     peaks_dest.mkdir(parents=True, exist_ok=True)
     for t in tracks:
@@ -349,12 +366,11 @@ def main() -> int:
             "hf_resolve_base": f"https://huggingface.co/datasets/{args.hf_repo}/resolve/main",
             "r2_backup_base": None,
         },
-        "preview_bundles": [preview_bundle],
+        "preview_bundles": all_preview_bundles,
         "packs": packs,
         "tracks": tracks,
     }
 
-    lock_path = REPO_ROOT / "data" / "catalog.lock.json"
     tmp_lock = lock_path.with_suffix(".tmp")
     tmp_lock.write_text(json.dumps(lock_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     tmp_lock.replace(lock_path)

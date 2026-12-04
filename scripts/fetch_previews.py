@@ -11,11 +11,21 @@ import argparse
 import hashlib
 import json
 import shutil
+import ssl
 import sys
 import tempfile
 import urllib.request
 import zipfile
 from pathlib import Path
+
+
+def _ssl_context() -> ssl.SSLContext:
+    try:
+        import certifi  # type: ignore
+
+        return ssl.create_default_context(cafile=certifi.where())
+    except Exception:
+        return ssl.create_default_context()
 
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -91,7 +101,7 @@ def main() -> int:
             zip_tmp = Path(tmpd) / b["zip_filename"]
             print(f"[fetch_previews] Downloading {url} ...", flush=True)
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-            with urllib.request.urlopen(req, timeout=180) as resp, open(zip_tmp, "wb") as f:
+            with urllib.request.urlopen(req, timeout=180, context=_ssl_context()) as resp, open(zip_tmp, "wb") as f:
                 shutil.copyfileobj(resp, f)
             got_sha = sha256_file(zip_tmp)
             if got_sha != b["zip_sha256"]:

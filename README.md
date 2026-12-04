@@ -5,7 +5,7 @@
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-1f232c)](./LICENSE)
 [![Audio License](https://img.shields.io/badge/Audio-CC0%201.0%20%26%20CC%20BY%204.0-2b8a3e)](./LICENSES-AUDIO.md)
 
-**Open-source, royalty-free anime game BGM library (Wave 1: 30 seamless-loop OGG tracks across 10 genres) + zero-bloat Python auto-looper CLI (`maple-looper`) by [Purple Maple (AI王紫楓)](https://ai-purplemaple.com/).**
+**Open-source, royalty-free anime game BGM library (Waves 1–2: 60 seamless-loop OGG tracks across 10 genres) + zero-bloat Python auto-looper CLI (`maple-looper`) by [Purple Maple (AI王紫楓)](https://ai-purplemaple.com/).**
 
 繁體中文・日本語・English・한국어 四語系免費商用二次元遊戲無縫循環 BGM 開源素材庫與自動切循環引擎。
 
@@ -21,8 +21,8 @@ Most free game BGM portals distribute streaming-loudness (`-14 LUFS`) MP3s with 
    - `<id>-loop.ogg`: Pure loop body (zero-code `AudioSource.loop = true` in **Unity** and **Ren'Py**).
 3. **Game-Mix Mastered**: Calibrated to **`-16.0 LUFS / <= -1.0 dBTP`** so combat SFX and character dialogue stay clear.
 4. **Dual-Tier Transparent Licensing & Steam AI Disclosure**:
-   - **20 Standard Tracks (`CC0 1.0`)**: Public domain commercial use with zero attribution required.
-   - **10 Flagship Tracks (`CC BY 4.0`)**: Curated centerpiece tracks requiring credit: `Music by AI王紫楓 (Purple Maple) — https://bgm.ai-purplemaple.com`.
+   - **40 Standard Tracks (`CC0 1.0`)**: Public domain commercial use with zero attribution required.
+   - **20 Flagship Tracks (`CC BY 4.0`)**: Curated centerpiece tracks requiring credit: `Music by AI王紫楓 (Purple Maple) — https://bgm.ai-purplemaple.com`.
    - Every track discloses local MIT-licensed **ACE-Step 1.5** provenance and provides a 1-click **Steam Pre-Generated AI Content** disclosure template.
 
 ---
@@ -59,7 +59,7 @@ Download Genre ZIP Pack:           https://bgm.ai-purplemaple.com/packs/<pack-id
 
 ---
 
-## 10 Anime Game Genre Packs (Wave 1: 30 Tracks)
+## 10 Anime Game Genre Packs (60 Tracks: 6 per Pack)
 
 | # | Pack | URL | Licenses |
 | :-: | :--- | :--- | :--- |

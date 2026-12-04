@@ -1,17 +1,47 @@
 {
   "schema_version": "1.0.0",
-  "wave": 1,
+  "wave": 2,
   "packs": [
-    { "pack_id": "jrpg-battle", "order": 1 },
-    { "pack_id": "anime-boss", "order": 2 },
-    { "pack_id": "mecha-action", "order": 3 },
-    { "pack_id": "cyberpunk-city", "order": 4 },
-    { "pack_id": "wagakki-fantasy", "order": 5 },
-    { "pack_id": "fantasy-town", "order": 6 },
-    { "pack_id": "vn-daily", "order": 7 },
-    { "pack_id": "vn-emotional", "order": 8 },
-    { "pack_id": "anime-chiptune", "order": 9 },
-    { "pack_id": "mystery-system", "order": 10 }
+    {
+      "pack_id": "jrpg-battle",
+      "order": 1
+    },
+    {
+      "pack_id": "anime-boss",
+      "order": 2
+    },
+    {
+      "pack_id": "mecha-action",
+      "order": 3
+    },
+    {
+      "pack_id": "cyberpunk-city",
+      "order": 4
+    },
+    {
+      "pack_id": "wagakki-fantasy",
+      "order": 5
+    },
+    {
+      "pack_id": "fantasy-town",
+      "order": 6
+    },
+    {
+      "pack_id": "vn-daily",
+      "order": 7
+    },
+    {
+      "pack_id": "vn-emotional",
+      "order": 8
+    },
+    {
+      "pack_id": "anime-chiptune",
+      "order": 9
+    },
+    {
+      "pack_id": "mystery-system",
+      "order": 10
+    }
   ],
   "tracks": [
     {
@@ -30,7 +60,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": false,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-02-astral-vanguard",
@@ -48,7 +84,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": false,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-03-scarlet-oath",
@@ -66,7 +108,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": false,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-04-cathedral-of-embers",
@@ -84,7 +132,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": false,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-05-eclipse-monarch",
@@ -102,7 +156,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": false,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-06-purgatory-requiem",
@@ -120,7 +180,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": false,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-07-steel-valkyrie",
@@ -138,7 +204,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": false,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-08-orbital-interceptor",
@@ -156,7 +228,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": false,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-09-starlight-frame",
@@ -174,7 +252,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": false,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-10-neon-expressway",
@@ -192,7 +276,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-11-protocol-breach",
@@ -210,7 +300,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-12-midnight-overpass",
@@ -228,7 +324,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-13-sakura-blade-dance",
@@ -246,7 +348,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": false,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-14-lantern-shrine-mist",
@@ -264,7 +372,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-15-thousand-petals-storm",
@@ -282,7 +396,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": false,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-16-windmill-harbor",
@@ -300,7 +420,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-17-adventurers-hearth",
@@ -318,7 +444,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-18-skyport-promenade",
@@ -336,7 +468,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-19-afterschool-sunbeam",
@@ -354,7 +492,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-20-pastel-tea-stream",
@@ -372,7 +516,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-21-cat-ear-cafe",
@@ -390,7 +540,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-22-raindrops-on-glass",
@@ -408,7 +564,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-23-musicbox-horizon",
@@ -426,7 +588,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-24-azure-starfall",
@@ -444,7 +612,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-25-pixel-hero-dash",
@@ -462,7 +636,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": false,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-26-dungeon-bit-crawler",
@@ -480,7 +660,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": false,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-27-hyper-arcade-valkyrie",
@@ -498,7 +684,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": false,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-28-clockwork-alibi",
@@ -516,7 +708,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-29-labyrinth-whisper",
@@ -534,7 +732,13 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     },
     {
       "id": "pm-30-aurora-title-overture",
@@ -552,7 +756,733 @@
       "batch_size": 1,
       "seed": -1,
       "dialogue_friendly": true,
-      "engines": ["unity", "godot", "rpgmaker", "renpy", "html5"]
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-31-silver-horizon-charge",
+      "number": 31,
+      "pack_id": "jrpg-battle",
+      "title_en": "Silver Horizon Charge",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "energetic Japanese anime JRPG field ambush battle BGM, bright acoustic and electric guitar interplay, Celtic-tinged anime solo violin melody, crisp rock snare groove, tight bassline, heroic studio mix",
+      "bpm": 156,
+      "musical_key": "A Minor",
+      "time_signature": "4",
+      "target_duration_sec": 78.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": false,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-32-lightning-combo-rush",
+      "number": 32,
+      "pack_id": "jrpg-battle",
+      "title_en": "Lightning Combo Rush",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "stylish Japanese anime action RPG combo battle soundtrack, funky slap bass, razor-sharp electric guitar lead, shimmering synth brass stabs, fast energetic rock drums, vibrant game audio mix",
+      "bpm": 164,
+      "musical_key": "G Minor",
+      "time_signature": "4",
+      "target_duration_sec": 78.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": false,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-33-valkyrie-blade-anthem",
+      "number": 33,
+      "pack_id": "jrpg-battle",
+      "title_en": "Valkyrie Blade Anthem",
+      "license": "CC-BY-4.0",
+      "tier": "flagship",
+      "prompt": "grand symphonic anime JRPG mid-boss battle theme, soaring dual violins, triumphant orchestral brass fanfare, rapid neoclassical rock guitar arpeggios, thunderous double-kick drums, crisp anime OST mix",
+      "bpm": 160,
+      "musical_key": "F# Minor",
+      "time_signature": "4",
+      "target_duration_sec": 82.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": false,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-34-obsidian-throne-duel",
+      "number": 34,
+      "pack_id": "anime-boss",
+      "title_en": "Obsidian Throne Duel",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "ominous dark gothic anime castle guardian boss BGM, dramatic pipe organ stabs, heavy chugging metal guitar riffs, relentless martial snare and double bass drums, brooding string ostinato",
+      "bpm": 148,
+      "musical_key": "C Minor",
+      "time_signature": "4",
+      "target_duration_sec": 80.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": false,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-35-crimson-moon-judgment",
+      "number": 35,
+      "pack_id": "anime-boss",
+      "title_en": "Crimson Moon Judgment",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "frantic anime demon lord phase-two boss battle soundtrack, rapid baroque harpsichord runs, blazing neoclassical metal guitar lead, pounding double-kick drums, urgent sweeping orchestral strings",
+      "bpm": 162,
+      "musical_key": "E Minor",
+      "time_signature": "4",
+      "target_duration_sec": 78.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": false,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-36-seraphim-apocalypse",
+      "number": 36,
+      "pack_id": "anime-boss",
+      "title_en": "Seraphim Apocalypse",
+      "license": "CC-BY-4.0",
+      "tier": "flagship",
+      "prompt": "monumental Japanese anime true final boss theme, cataclysmic full symphony orchestra with cathedral organ, virtuosic shred electric guitar and solo violin duel, thunderous timpani and majestic brass climax",
+      "bpm": 154,
+      "musical_key": "B Minor",
+      "time_signature": "4",
+      "target_duration_sec": 84.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": false,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-37-aegis-hangar-launch",
+      "number": 37,
+      "pack_id": "mecha-action",
+      "title_en": "Aegis Hangar Launch",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "tactical Japanese super robot SRPG sortie launch battle BGM, bold heroic brass horn section, crunchy electric guitar riff, pulsing analog synth sequence, military rock snare drive",
+      "bpm": 146,
+      "musical_key": "D Minor",
+      "time_signature": "4",
+      "target_duration_sec": 78.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": false,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-38-hyperion-boost-raid",
+      "number": 38,
+      "pack_id": "mecha-action",
+      "title_en": "Hyperion Boost Raid",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "supersonic sci-fi anime mecha orbital dogfight BGM, rapid arpeggiated analog synth, piercing electric guitar lead, sharp futuristic brass hits, crisp high-speed breakbeat drums",
+      "bpm": 162,
+      "musical_key": "F Minor",
+      "time_signature": "4",
+      "target_duration_sec": 78.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": false,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-39-crimson-giga-breaker",
+      "number": 39,
+      "pack_id": "mecha-action",
+      "title_en": "Crimson Giga Breaker",
+      "license": "CC-BY-4.0",
+      "tier": "flagship",
+      "prompt": "hot-blooded super robot anime finishing-move climax theme, triumphant trumpet and French horn fanfare, blazing twin heavy metal guitars, sweeping heroic cinema strings, explosive double bass drums",
+      "bpm": 158,
+      "musical_key": "E Minor",
+      "time_signature": "4",
+      "target_duration_sec": 82.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": false,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-40-holo-district-drift",
+      "number": 40,
+      "pack_id": "cyberpunk-city",
+      "title_en": "Holo District Drift",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "sleek neon downtown cyberpunk anime game hub BGM, warm analog synthwave bassline, glassy electric piano chords, shimmering arpeggios, crisp mid-tempo electronic drum machine",
+      "bpm": 120,
+      "musical_key": "C Minor",
+      "time_signature": "4",
+      "target_duration_sec": 80.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-41-firewall-infiltration",
+      "number": 41,
+      "pack_id": "cyberpunk-city",
+      "title_en": "Firewall Infiltration",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "tense cyberpunk sci-fi stealth hacking game BGM, tight pulsing acid synth bassline, syncopated electronic glitch percussion, cold crystalline synth motif, cybernetic infiltration mood",
+      "bpm": 134,
+      "musical_key": "D Minor",
+      "time_signature": "4",
+      "target_duration_sec": 78.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-42-tokyo-skyline-velvet",
+      "number": 42,
+      "pack_id": "cyberpunk-city",
+      "title_en": "Tokyo Skyline Velvet",
+      "license": "CC-BY-4.0",
+      "tier": "flagship",
+      "prompt": "lush Japanese anime city-pop meets midnight cyberpunk synthwave soundtrack, funky slap bass, silky FM Rhodes electric piano, shimmering retro synth brass, nostalgic neon four-on-the-floor groove",
+      "bpm": 118,
+      "musical_key": "Ab Major",
+      "time_signature": "4",
+      "target_duration_sec": 84.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-43-moonlit-bamboo-duel",
+      "number": 43,
+      "pack_id": "wagakki-fantasy",
+      "title_en": "Moonlit Bamboo Duel",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "swift samurai swordfight anime game BGM, crisp tsugaru shamisen riffs, piercing shakuhachi bamboo flute accents, driving taiko drum percussion, taut electric bass, moonlit dojo duel",
+      "bpm": 148,
+      "musical_key": "G Minor",
+      "time_signature": "4",
+      "target_duration_sec": 78.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": false,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-44-maple-hot-spring-dusk",
+      "number": 44,
+      "pack_id": "wagakki-fantasy",
+      "title_en": "Maple Hot Spring Dusk",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "tranquil traditional Japanese autumn inn and shrine garden game BGM, warm koto arpeggios, gentle shinobue flute melody, soft wind chimes, peaceful ambient strings, relaxing dusk atmosphere",
+      "bpm": 92,
+      "musical_key": "C Major",
+      "time_signature": "4",
+      "target_duration_sec": 84.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-45-kitsune-festival-overdrive",
+      "number": 45,
+      "pack_id": "wagakki-fantasy",
+      "title_en": "Kitsune Festival Overdrive",
+      "license": "CC-BY-4.0",
+      "tier": "flagship",
+      "prompt": "dazzling Japanese wagakki electronic rock boss and shrine festival climax BGM, virtuosic koto and shamisen duet, soaring shinobue flute, thundering taiko drums, crisp rock guitars and orchestral strings",
+      "bpm": 156,
+      "musical_key": "D Minor",
+      "time_signature": "4",
+      "target_duration_sec": 82.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": false,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-46-cobblestone-bazaar",
+      "number": 46,
+      "pack_id": "fantasy-town",
+      "title_en": "Cobblestone Bazaar",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "lively JRPG fantasy marketplace and item shop BGM, bouncy acoustic guitar strumming, playful mandolin and wooden recorder melody, light hand percussion, cheerful bustling village market",
+      "bpm": 122,
+      "musical_key": "F Major",
+      "time_signature": "4",
+      "target_duration_sec": 80.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-47-lantern-guild-evening",
+      "number": 47,
+      "pack_id": "fantasy-town",
+      "title_en": "Lantern Guild Evening",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "cozy fantasy guild tavern twilight waltz BGM in three-four time, warm accordion chords, expressive Celtic fiddle melody, plucked acoustic harp, gentle brushed snare, welcoming RPG inn",
+      "bpm": 108,
+      "musical_key": "A Major",
+      "time_signature": "3",
+      "target_duration_sec": 80.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-48-emerald-citadel-march",
+      "number": 48,
+      "pack_id": "fantasy-town",
+      "title_en": "Emerald Citadel March",
+      "license": "CC-BY-4.0",
+      "tier": "flagship",
+      "prompt": "grand sunlit Japanese RPG royal kingdom plaza soundtrack, sparkling concert harp glissandos, bright flute and oboe counter-melodies, buoyant orchestral strings, crisp light marching snare",
+      "bpm": 124,
+      "musical_key": "Eb Major",
+      "time_signature": "4",
+      "target_duration_sec": 82.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-49-rooftop-bento-breeze",
+      "number": 49,
+      "pack_id": "vn-daily",
+      "title_en": "Rooftop Bento Breeze",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "sunny Japanese anime high-school lunchbreak visual novel BGM, bright upright piano melody, gentle acoustic guitar strumming, soft shaker and brushed snare, carefree warm afternoon",
+      "bpm": 112,
+      "musical_key": "C Major",
+      "time_signature": "4",
+      "target_duration_sec": 80.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-50-berry-soda-loading",
+      "number": 50,
+      "pack_id": "vn-daily",
+      "title_en": "Berry Soda Loading",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "bubbly kawaii anime VTuber chat and mini-game standby BGM, bouncy electric piano, sparkling marimba and celesta bells, tight lo-fi pop drumbeat, cheerful pastel synthesizer plucks",
+      "bpm": 120,
+      "musical_key": "G Major",
+      "time_signature": "4",
+      "target_duration_sec": 78.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-51-ribbon-boutique-swing",
+      "number": 51,
+      "pack_id": "vn-daily",
+      "title_en": "Ribbon Boutique Swing",
+      "license": "CC-BY-4.0",
+      "tier": "flagship",
+      "prompt": "chic Japanese Shibuya-kei anime boutique shop and visual novel theme, jazzy acoustic piano chords, playful pizzicato strings, walking upright bass, crisp jazz-pop brush groove, charming upbeat bounce",
+      "bpm": 126,
+      "musical_key": "F Major",
+      "time_signature": "4",
+      "target_duration_sec": 82.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-52-sunset-station-goodbye",
+      "number": 52,
+      "pack_id": "vn-emotional",
+      "title_en": "Sunset Station Goodbye",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "nostalgic twilight Japanese anime visual novel farewell piano ballad BGM, tender expressive solo grand piano, warm melancholic cello accompaniment, delicate acoustic harmonics, heartfelt quiet emotion",
+      "bpm": 82,
+      "musical_key": "E Minor",
+      "time_signature": "4",
+      "target_duration_sec": 84.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-53-snowfall-letterbox",
+      "number": 53,
+      "pack_id": "vn-emotional",
+      "title_en": "Snowfall Letterbox",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "serene winter anime visual novel confession and memory scene BGM, sparkling celesta music-box motif, soft felt piano chords, gentle legato string swell, tender snowy evening glow",
+      "bpm": 86,
+      "musical_key": "Bb Major",
+      "time_signature": "4",
+      "target_duration_sec": 84.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-54-crimson-petals-epilogue",
+      "number": 54,
+      "pack_id": "vn-emotional",
+      "title_en": "Crimson Petals Epilogue",
+      "license": "CC-BY-4.0",
+      "tier": "flagship",
+      "prompt": "unforgettable anime visual novel true-ending orchestral ballad theme, luminous grand piano arpeggios, emotional solo violin melody, sweeping lush cinema strings, gentle concert harp, deeply moving finale",
+      "bpm": 90,
+      "musical_key": "G Major",
+      "time_signature": "4",
+      "target_duration_sec": 86.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-55-sky-island-8bit",
+      "number": 55,
+      "pack_id": "anime-chiptune",
+      "title_en": "Sky Island 8-Bit",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "cheerful 8-bit Famicom NES anime platformer sky stage BGM, crisp square-wave lead harmony, bouncy triangle wave bassline, punchy noise-channel snare beat, sunny nostalgic retro adventure",
+      "bpm": 148,
+      "musical_key": "G Major",
+      "time_signature": "4",
+      "target_duration_sec": 76.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": false,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-56-cyber-castle-16bit",
+      "number": 56,
+      "pack_id": "anime-chiptune",
+      "title_en": "Cyber Castle 16-Bit",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "driving 16-bit SNES and MegaDrive sci-fi fortress stage BGM, punchy FM synth slap bass, dramatic retro synth brass lead, rapid chiptune arpeggios, crisp arcade action drums",
+      "bpm": 154,
+      "musical_key": "C Minor",
+      "time_signature": "4",
+      "target_duration_sec": 78.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": false,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-57-starlight-bullet-hell",
+      "number": 57,
+      "pack_id": "anime-chiptune",
+      "title_en": "Starlight Bullet Hell",
+      "license": "CC-BY-4.0",
+      "tier": "flagship",
+      "prompt": "blistering anime bullet-hell shmup boss chiptune-rock hybrid OST, blazing dual 8-bit square-wave and rapid piano harmony leads, shredding electric guitar, turbo synth arpeggios, furious arcade drums",
+      "bpm": 170,
+      "musical_key": "D Minor",
+      "time_signature": "4",
+      "target_duration_sec": 80.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": false,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-58-velvet-clue-deduction",
+      "number": 58,
+      "pack_id": "mystery-system",
+      "title_en": "Velvet Clue Deduction",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "sharp Japanese anime detective courtroom and logic reasoning BGM, rhythmic muted upright bass, crisp pizzicato strings, inquisitive Rhodes electric piano chords, steady ticking hi-hat pulse",
+      "bpm": 114,
+      "musical_key": "A Minor",
+      "time_signature": "4",
+      "target_duration_sec": 80.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-59-sunken-catacomb-pulse",
+      "number": 59,
+      "pack_id": "mystery-system",
+      "title_en": "Sunken Catacomb Pulse",
+      "license": "CC0-1.0",
+      "tier": "standard",
+      "prompt": "eerie ancient fantasy RPG sunken ruin dungeon exploration BGM, deep resonant contrabass drone, distant glassy synth chimes, sparse echoing piano notes, subtle pulsing suspense atmosphere",
+      "bpm": 92,
+      "musical_key": "D Minor",
+      "time_signature": "4",
+      "target_duration_sec": 82.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
+    },
+    {
+      "id": "pm-60-celestial-save-sanctuary",
+      "number": 60,
+      "pack_id": "mystery-system",
+      "title_en": "Celestial Save Sanctuary",
+      "license": "CC-BY-4.0",
+      "tier": "flagship",
+      "prompt": "radiant Japanese fantasy RPG title screen and astral save-sanctuary theme, shimmering concert harp arpeggios, warm French horn and celesta melody, uplifting cinema strings, timeless wonder",
+      "bpm": 98,
+      "musical_key": "F Major",
+      "time_signature": "4",
+      "target_duration_sec": 82.0,
+      "steps": 8,
+      "batch_size": 1,
+      "seed": -1,
+      "dialogue_friendly": true,
+      "engines": [
+        "unity",
+        "godot",
+        "rpgmaker",
+        "renpy",
+        "html5"
+      ]
     }
   ]
 }

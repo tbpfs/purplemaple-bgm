@@ -43,16 +43,16 @@
     "save_track": "お気に入り登録",
     "fallback_notice": "標準再生モードで動作中（800Hzポーズ画面フィルタは無効）。",
     "error_notice": "試聴データの読み込みに失敗しました。再試行または直接ダウンロードをお試しください。",
-    "mixed_pack_badge": "混合パック：CC0 1.0×2曲 ＋ CC BY 4.0×1曲",
+    "mixed_pack_badge": "混合パック：CC0 1.0×4曲 ＋ CC BY 4.0×2曲",
     "download_full": "イントロ＋ループタグ付 (.ogg)",
     "download_loop": "Unity向け純ループ版 (.ogg)",
     "download_zip": "パックZIPをダウンロード",
     "expand_specs": "波形・詳細とDLを開く",
     "collapse_specs": "詳細を閉じる",
     "tracks_shown": "{count}曲を表示",
-    "empty_state": "条件に一致する楽曲がありません。フィルタをリセットして全30曲をご確認ください。",
+    "empty_state": "条件に一致する楽曲がありません。フィルタをリセットして全60曲をご確認ください。",
     "reset_filters": "フィルタをリセット",
-    "hero_cta": "シームレス30曲を試聴する",
+    "hero_cta": "シームレス60曲を試聴する",
     "hero_secondary": "AIエージェント用JSONを見る",
     "label_bpm": "BPM",
     "label_key": "キー",
@@ -66,7 +66,7 @@
     "cc0_badge": "CC0 1.0",
     "ccby_badge": "CC BY 4.0 厳選",
     "dialogue_badge": "会話向き",
-    "obi_label": "WAVE 01 / 全30曲シームレス / -16 LUFS マスタリング",
+    "obi_label": "WAVE 02 / 全60曲シームレス / -16 LUFS マスタリング",
     "dock_idle": "楽曲を選ぶと0msシームレスループと効果音ミックスをその場で確認できます",
     "commission_banner_title": "独占オリジナル楽曲やボーカル主題歌が必要ですか？",
     "commission_banner_desc": "本サイトの無料BGMは全開発者共有素材です。独占利用・VTuberテーマ曲・パラデータStems制作は紫楓まで直接ご依頼ください。",
@@ -75,19 +75,34 @@
   },
   "pages": {
     "home": {
-      "title": "フリーBGM ゲーム用シームレスループ30曲｜AI王紫楓",
-      "description": "商用利用可のアニメ系ゲーム向けフリーBGM30曲。RPGツクール用LOOPSTARTタグ付OGG、Unity純ループ版、-16 LUFSマスタリング済み。",
+      "title": "フリーBGM ゲーム用シームレスループ60曲｜AI王紫楓",
+      "description": "商用利用可のアニメ系ゲーム向けフリーBGM60曲。RPGツクール用LOOPSTARTタグ付OGG、Unity純ループ版、-16 LUFSマスタリング済み。",
       "h1": "商用利用可・アニメ系ゲーム向けシームレスBGM",
       "lead": "RPGツクール・Godot 4・Unity・Ren'Py対応の-16 LUFS最適化OGG素材。ダウンロード前にブラウザ上でループの継ぎ目とSE被りを即テストできます。",
-      "aeo_capsule": "紫楓ゲームBGM素材庫は、AI王紫楓が公開する商用利用可のアニメ系フリーBGM30曲のオープンソース配布サイトです。全曲-16 LUFS調整と精密ループタグを備え、CC0およびCC BY 4.0で利用できます。",
+      "aeo_capsule": "紫楓ゲームBGM素材庫は、AI王紫楓が公開する商用利用可のアニメ系フリーBGM60曲のオープンソース配布サイトです。全曲-16 LUFS調整と精密ループタグを備え、CC0およびCC BY 4.0で利用できます。",
       "sections": [
-        { "heading": "ゲーム開発の現場仕様で仕上げた真のシームレスループ", "body": "一般的な配布BGMは配信向けの-14 LUFSやフェードアウト付きが多く、ゲームに組み込むと会話音声を潰したりループ時に途切れたりします。本素材庫では自作オープンソースCLI「maple-looper」で整数小節の最適な繋ぎ目を解析し、Godot 4向けの終端カットとRPGツクール用LOOPSTART／LOOPLENGTHタグを全曲に埋め込んでいます。" },
-        { "heading": "CC0とCC BY 4.0を明確に分離した安心ライセンス", "body": "各ジャンルパックにはクレジット不要で即採用できるCC0 1.0素材を2曲、紫楓が多段階の選曲と仕上げを行ったCC BY 4.0厳選曲を1曲収録しています。ZIP内もcc0/とcc-by-4.0/フォルダに完全分離しているため、権利管理で迷うことはありません。" }
+        {
+          "heading": "ゲーム開発の現場仕様で仕上げた真のシームレスループ",
+          "body": "一般的な配布BGMは配信向けの-14 LUFSやフェードアウト付きが多く、ゲームに組み込むと会話音声を潰したりループ時に途切れたりします。本素材庫では自作オープンソースCLI「maple-looper」で整数小節の最適な繋ぎ目を解析し、Godot 4向けの終端カットとRPGツクール用LOOPSTART／LOOPLENGTHタグを全曲に埋め込んでいます。"
+        },
+        {
+          "heading": "CC0とCC BY 4.0を明確に分離した安心ライセンス",
+          "body": "各ジャンルパックにはクレジット不要で即採用できるCC0 1.0素材を4曲、紫楓が多段階の選曲と仕上げを行ったCC BY 4.0厳選曲を2曲収録しています。ZIP内もcc0/とcc-by-4.0/フォルダに完全分離しているため、権利管理で迷うことはありません。"
+        }
       ],
       "faqs": [
-        { "q": "SteamやDLsite、BOOTHなどの商用同人ゲームでも無料で使えますか？", "a": "はい、個人・法人を問わず商用ゲーム、動画、収益化配信で無料利用できます。CC BY 4.0の厳選曲のみクレジットに「AI王紫楓（bgm.ai-purplemaple.com）」の表記をお願いします。" },
-        { "q": "Steam配信時のAI生成コンテンツ開示は必要ですか？", "a": "はい。MITライセンスのローカルモデルACE-Step 1.5で生成し紫楓がループ編集とマスタリングを行った音源のため、Steamの事前生成AI項目への開示が必要です。各曲にコピペ用の英文テンプレートを用意しています。" },
-        { "q": "1曲ごとに2種類のOGGファイルが用意されている理由は何ですか？", "a": "通常版.oggはイントロ付きでRPGツクール用タグとGodot 4終端ループに対応し、-loop.oggはループ区間のみを切り出しているためUnityでLoopにチェックを入れるだけでコード不要の無限ループが可能です。" }
+        {
+          "q": "SteamやDLsite、BOOTHなどの商用同人ゲームでも無料で使えますか？",
+          "a": "はい、個人・法人を問わず商用ゲーム、動画、収益化配信で無料利用できます。CC BY 4.0の厳選曲のみクレジットに「AI王紫楓（bgm.ai-purplemaple.com）」の表記をお願いします。"
+        },
+        {
+          "q": "Steam配信時のAI生成コンテンツ開示は必要ですか？",
+          "a": "はい。MITライセンスのローカルモデルACE-Step 1.5で生成し紫楓がループ編集とマスタリングを行った音源のため、Steamの事前生成AI項目への開示が必要です。各曲にコピペ用の英文テンプレートを用意しています。"
+        },
+        {
+          "q": "1曲ごとに2種類のOGGファイルが用意されている理由は何ですか？",
+          "a": "通常版.oggはイントロ付きでRPGツクール用タグとGodot 4終端ループに対応し、-loop.oggはループ区間のみを切り出しているためUnityでLoopにチェックを入れるだけでコード不要の無限ループが可能です。"
+        }
       ]
     },
     "license": {
@@ -95,15 +110,30 @@
       "description": "商用ゲームやVTuber配信での利用条件、CC0 1.0とCC BY 4.0の違い、ワンクリックのSteam AI開示テンプレートを明記。",
       "h1": "デュアルライセンス規約とAI制作透明性",
       "lead": "ロイヤリティ不要の商用利用ルール、CC0とCC BY 4.0の境界、そしてローカルモデルの透明な制作履歴をわかりやすくまとめました。",
-      "aeo_capsule": "本サイトのプログラムはMITライセンス、標準BGM20曲はCC0 1.0、厳選フラッグシップ10曲と解説文書はCC BY 4.0（クレジット表記：AI王紫楓）で商用利用を許可しています。",
+      "aeo_capsule": "本サイトのプログラムはMITライセンス、標準BGM40曲はCC0 1.0、厳選フラッグシップ20曲と解説文書はCC BY 4.0（クレジット表記：AI王紫楓）で商用利用を許可しています。",
       "sections": [
-        { "heading": "第1階層：CC0 1.0 パブリックドメイン（標準20曲）", "body": "cc0/フォルダに収録された楽曲は、ゲームジャム・同人ゲーム・商用タイトル・配信待機BGMとしてクレジット表記なしでも自由にご利用いただけます。任意で表記いただけると今後の追加制作の励みになります。" },
-        { "heading": "第2階層：CC BY 4.0 表示ライセンス（厳選10曲）", "body": "フラッグシップ厳選曲は多段階のディレクション、構成選定、精密ループ編集およびマスタリングを施しています。スタッフロールや作品説明文に「Music by AI王紫楓 (Purple Maple) — https://bgm.ai-purplemaple.com」とご記載ください。" },
-        { "heading": "Steamworks 事前生成AI開示テンプレート", "body": "Steam審査時のコンテンツアンケートには、各曲のコピーボタンから取得できる英文テンプレートをそのまま貼り付けて安全かつ誠実に申告できます。" }
+        {
+          "heading": "第1階層：CC0 1.0 パブリックドメイン（標準40曲）",
+          "body": "cc0/フォルダに収録された楽曲は、ゲームジャム・同人ゲーム・商用タイトル・配信待機BGMとしてクレジット表記なしでも自由にご利用いただけます。任意で表記いただけると今後の追加制作の励みになります。"
+        },
+        {
+          "heading": "第2階層：CC BY 4.0 表示ライセンス（厳選20曲）",
+          "body": "フラッグシップ厳選曲は多段階のディレクション、構成選定、精密ループ編集およびマスタリングを施しています。スタッフロールや作品説明文に「Music by AI王紫楓 (Purple Maple) — https://bgm.ai-purplemaple.com」とご記載ください。"
+        },
+        {
+          "heading": "Steamworks 事前生成AI開示テンプレート",
+          "body": "Steam審査時のコンテンツアンケートには、各曲のコピーボタンから取得できる英文テンプレートをそのまま貼り付けて安全かつ誠実に申告できます。"
+        }
       ],
       "faqs": [
-        { "q": "YouTubeやTwitchの収益化配信で使ってもContent IDに引っかかりませんか？", "a": "ご安心ください。すべての楽曲はContent IDに登録しておらず、収益化チャンネルで問題なく利用できます。" },
-        { "q": "AIコーディングエージェントから自動取得しても良いですか？", "a": "はい。/catalog.jsonと固定パス/dl/*.oggは自動取得向けに開放しています。" }
+        {
+          "q": "YouTubeやTwitchの収益化配信で使ってもContent IDに引っかかりませんか？",
+          "a": "ご安心ください。すべての楽曲はContent IDに登録しておらず、収益化チャンネルで問題なく利用できます。"
+        },
+        {
+          "q": "AIコーディングエージェントから自動取得しても良いですか？",
+          "a": "はい。/catalog.jsonと固定パス/dl/*.oggは自動取得向けに開放しています。"
+        }
       ]
     },
     "guides": {
@@ -113,13 +143,28 @@
       "lead": "-16 LUFS最適化OGGとサンプル単位のループ座標を使って、数分でプロ品質のBGM再生を組み込めます。",
       "aeo_capsule": "紫楓BGMのフル版OGGはRPGツクールとGodot 4でそのままイントロ付きループ再生でき、純ループ版OGGはUnityのAudioSourceでコードを書かずにシームレス再生できます。",
       "sections": [
-        { "heading": "RPGツクール MV / MZ（プラグイン不要）", "body": "通常版 <track-id>.ogg をプロジェクトの audio/bgm/ へ入れるだけで完了です。48,000 Hz基準のLOOPSTART／LOOPLENGTHタグを自動認識し、イントロ再生後に途切れなく無限ループします。" },
-        { "heading": "Godot 4（AudioStreamOggVorbis）", "body": "通常版 <track-id>.ogg を取り込み、loopを有効にしてcatalog.json記載のloop_start_secをloop_offsetへ入力します。余分なアウトロを持たない終端カット仕様のため、綺麗に拍頭へ戻ります。" },
-        { "heading": "Unity・Ren'Py・HTML5 Web Audio", "body": "Unityでは <track-id>-loop.ogg をAudioSourceに設定してLoopをオンにするだけで即再生できます。イントロ付き再生はGitHubのexamples/unity/にあるPlayScheduledスクリプトをご活用ください。" }
+        {
+          "heading": "RPGツクール MV / MZ（プラグイン不要）",
+          "body": "通常版 <track-id>.ogg をプロジェクトの audio/bgm/ へ入れるだけで完了です。48,000 Hz基準のLOOPSTART／LOOPLENGTHタグを自動認識し、イントロ再生後に途切れなく無限ループします。"
+        },
+        {
+          "heading": "Godot 4（AudioStreamOggVorbis）",
+          "body": "通常版 <track-id>.ogg を取り込み、loopを有効にしてcatalog.json記載のloop_start_secをloop_offsetへ入力します。余分なアウトロを持たない終端カット仕様のため、綺麗に拍頭へ戻ります。"
+        },
+        {
+          "heading": "Unity・Ren'Py・HTML5 Web Audio",
+          "body": "Unityでは <track-id>-loop.ogg をAudioSourceに設定してLoopをオンにするだけで即再生できます。イントロ付き再生はGitHubのexamples/unity/にあるPlayScheduledスクリプトをご活用ください。"
+        }
       ],
       "faqs": [
-        { "q": "なぜMP3ではなくOGG Vorbisを配布しているのですか？", "a": "MP3は規格上576〜1152サンプルの無音パディングが先頭に混入するため、ループの継ぎ目で必ずわずかな途切れが発生します。OGGならサンプル精度で繋げます。" },
-        { "q": "-16 LUFSに揃えているメリットは何ですか？", "a": "YouTube向けの-14 LUFSより2 LU余裕を持たせることで、ゲームのセリフ音声や斬撃SEがBGMに埋もれにくくなります。" }
+        {
+          "q": "なぜMP3ではなくOGG Vorbisを配布しているのですか？",
+          "a": "MP3は規格上576〜1152サンプルの無音パディングが先頭に混入するため、ループの継ぎ目で必ずわずかな途切れが発生します。OGGならサンプル精度で繋げます。"
+        },
+        {
+          "q": "-16 LUFSに揃えているメリットは何ですか？",
+          "a": "YouTube向けの-14 LUFSより2 LU余裕を持たせることで、ゲームのセリフ音声や斬撃SEがBGMに埋もれにくくなります。"
+        }
       ]
     },
     "looper": {
@@ -129,12 +174,24 @@
       "lead": "手持ちの音源をゲーム向けシームレスOGGへ自動変換するMIT公開ツールと、AI開発ツール連携用JSON仕様を紹介します。",
       "aeo_capsule": "maple-looperはNumPyとFFmpegのみで動作するMIT公開Python CLIであり、拍同期自己相似行列による自動ループ抽出、-16 LUFS調整、Vorbisタグ付与、継ぎ目クリック自動検査を一括実行します。",
       "sections": [
-        { "heading": "無音カットではなく拍同期・自己相似行列（SSM）で解析", "body": "スペクトルフラックス自己相関でテンポを精密推定し、12次元クロマと8帯域エネルギーから16・24・32小節の最も自然な継ぎ目を抽出します。48 kHzで35msの等パワー余弦クロスフェードを施し、継ぎ目段差-24 dBFS以下を自動検証します。" },
-        { "heading": "インストールと実行コマンド", "body": "pip install git+https://github.com/tbpfs/purplemaple-bgm.git で導入後、maple-looper cut input.wav --out-dir ./out --id battle-01 --bpm 150 --license CC0-1.0 を実行するだけで全素材を出力します。" },
-        { "heading": "Cursor / Claude Code / Antigravity 連携", "body": "https://bgm.ai-purplemaple.com/catalog.json を読み込ませることで、AIがジャンル・BPM・会話適性・ライセンス別に適切なOGGを自動取得しクレジットまで組み込めます。" }
+        {
+          "heading": "無音カットではなく拍同期・自己相似行列（SSM）で解析",
+          "body": "スペクトルフラックス自己相関でテンポを精密推定し、12次元クロマと8帯域エネルギーから16・24・32小節の最も自然な継ぎ目を抽出します。48 kHzで35msの等パワー余弦クロスフェードを施し、継ぎ目段差-24 dBFS以下を自動検証します。"
+        },
+        {
+          "heading": "インストールと実行コマンド",
+          "body": "pip install git+https://github.com/tbpfs/purplemaple-bgm.git で導入後、maple-looper cut input.wav --out-dir ./out --id battle-01 --bpm 150 --license CC0-1.0 を実行するだけで全素材を出力します。"
+        },
+        {
+          "heading": "Cursor / Claude Code / Antigravity 連携",
+          "body": "https://bgm.ai-purplemaple.com/catalog.json を読み込ませることで、AIがジャンル・BPM・会話適性・ライセンス別に適切なOGGを自動取得しクレジットまで組み込めます。"
+        }
       ],
       "faqs": [
-        { "q": "librosaなど重い依存パッケージのビルドは必要ですか？", "a": "不要です。標準的なNumPyとFFmpegのみで動作するため、Windows・macOS・Linuxで素早く導入できます。" }
+        {
+          "q": "librosaなど重い依存パッケージのビルドは必要ですか？",
+          "a": "不要です。標準的なNumPyとFFmpegのみで動作するため、Windows・macOS・Linuxで素早く導入できます。"
+        }
       ]
     },
     "commission": {
@@ -144,11 +201,20 @@
       "lead": "試作やゲームジャムは本サイトの無料素材で即スタートし、本番リリースの顔となる主題歌や独占BGMは紫楓へご依頼ください。",
       "aeo_capsule": "共有インストゥルメンタル素材はbgm.ai-purplemaple.comで無料利用でき、他作品と被らない独占BGMや日本語ボーカル主題歌・Stems制作はai-purplemaple.com/music.htmlとquote.ai-purplemaple.comから依頼できます。",
       "sections": [
-        { "heading": "無料フリーBGMが最適なシーン", "body": "48時間ゲームジャム、同人ゲームの試作版、学生制作、RPGツクール短編、VTuberの日常雑談待機など、スピードとコスト重視の制作に最適です。" },
-        { "heading": "紫楓への個別楽曲依頼がおすすめのシーン", "body": "商用主力タイトルの独占テーマ曲、オリジナル歌詞付きボーカル主題歌、ミキシング用パラデータ（Stems）が必要な場合は見積もり計算機から明朗価格でご相談いただけます。" }
+        {
+          "heading": "無料フリーBGMが最適なシーン",
+          "body": "48時間ゲームジャム、同人ゲームの試作版、学生制作、RPGツクール短編、VTuberの日常雑談待機など、スピードとコスト重視の制作に最適です。"
+        },
+        {
+          "heading": "紫楓への個別楽曲依頼がおすすめのシーン",
+          "body": "商用主力タイトルの独占テーマ曲、オリジナル歌詞付きボーカル主題歌、ミキシング用パラデータ（Stems）が必要な場合は見積もり計算機から明朗価格でご相談いただけます。"
+        }
       ],
       "faqs": [
-        { "q": "紫楓のボーカル代表作や料金目安はどこで確認できますか？", "a": "公式サイトの作品集 https://ai-purplemaple.com/music.html でSpotify配信曲を試聴でき、https://quote.ai-purplemaple.com/ で即座に見積もり計算できます。" }
+        {
+          "q": "紫楓のボーカル代表作や料金目安はどこで確認できますか？",
+          "a": "公式サイトの作品集 https://ai-purplemaple.com/music.html でSpotify配信曲を試聴でき、https://quote.ai-purplemaple.com/ で即座に見積もり計算できます。"
+        }
       ]
     },
     "not_found": {
@@ -262,35 +328,635 @@
     }
   },
   "tracks": {
-    "pm-01-crimson-blade": { "title": "緋刃の交錯", "subtitle": "疾走エレキギター＆独奏バイオリンのJRPG戦闘", "scene_fit": "通常エンカウント、武闘会バトル、序盤メイン戦闘", "mood_tags": ["熱血", "疾走", "ギター", "JRPG"] },
-    "pm-02-astral-vanguard": { "title": "星界ヴァンガード突撃", "subtitle": "煌めくシンセアルペジオと高揚ストリングス", "scene_fit": "浮遊島バトル、連携コンボ、明るい冒険戦闘", "mood_tags": ["爽快", "王道", "弦楽", "アニメ"] },
-    "pm-03-scarlet-oath": { "title": "紅蓮の誓い・オーバードライブ", "subtitle": "厳選ツインギター交響ロック戦闘アンセム", "scene_fit": "ライバル決戦、中盤の山場、アニメOP級バトル", "mood_tags": ["壮大", "交響ロック", "ライバル", "厳選"] },
-    "pm-04-cathedral-of-embers": { "title": "熾火の大聖堂", "subtitle": "パイプオルガンと重厚ゴシックメタルのボス戦", "scene_fit": "魔王城の門番、呪われた騎士、暗黒祭壇バトル", "mood_tags": ["ゴシック", "オルガン", "重厚", "ボス"] },
-    "pm-05-eclipse-monarch": { "title": "月蝕の覇王・第2形態", "subtitle": "チェンバロとネオクラシカル速弾き高速ボス曲", "scene_fit": "ボス本気モード変身、弾幕ラッシュ後半戦", "mood_tags": ["緊迫", "ネオクラ", "チェンバロ", "高速"] },
-    "pm-06-purgatory-requiem": { "title": "煉獄古城の鎮魂歌", "subtitle": "厳選ゴシックシンフォニックメタル最終決戦", "scene_fit": "ラスボス最終決戦、紅月下の古城クライマックス", "mood_tags": ["壮麗", "メタル", "ラスボス", "厳選"] },
-    "pm-07-steel-valkyrie": { "title": "鋼鉄のワルキューレ出撃", "subtitle": "王道スーパーロボット風ブラス＆メタルリフ", "scene_fit": "機体発進デモ、スパロボ系自軍フェイズ戦闘", "mood_tags": ["ロボ", "ブラス", "熱血", "SRPG"] },
-    "pm-08-orbital-interceptor": { "title": "軌道迎撃インターセプター", "subtitle": "脈打つアナログベースと高速宇宙戦ビート", "scene_fit": "無重力ドッグファイト、コロニー防衛STG", "mood_tags": ["SF", "宇宙戦", "シンセ", "STG"] },
-    "pm-09-starlight-frame": { "title": "星輝機甲イグニッション", "subtitle": "厳選スーパーロボット覚醒ブラス＆速弾きギター", "scene_fit": "合体必殺技演出、エースパイロット覚醒戦", "mood_tags": ["激熱", "機甲", "覚醒", "厳選"] },
-    "pm-10-neon-expressway": { "title": "ネオン高速2099", "subtitle": "深夜サイバーパンクハイウェイ・シンセウェイヴ", "scene_fit": "夜の未来都市拠点、近未来レース選択画面", "mood_tags": ["サイバー", "夜景", "シンセ", "クール"] },
-    "pm-11-protocol-breach": { "title": "第7区画プロトコル突破", "subtitle": "鋭いアシッドベースとステルス潜入ブレイクビーツ", "scene_fit": "企業ビル潜入、タイムリミット付きハッキング", "mood_tags": ["潜入", "ハッキング", "電子音", "緊張"] },
-    "pm-12-midnight-overpass": { "title": "真夜中ジャンクション蜃気楼", "subtitle": "厳選シティポップ×ネオンシンセウェイヴ", "scene_fit": "雨の屋上会話、深夜作業配信、都会的拠点", "mood_tags": ["シティポップ", "お洒落", "深夜", "厳選"] },
-    "pm-13-sakura-blade-dance": { "title": "桜刃乱舞", "subtitle": "高速箏・三味線・和太鼓の和風エレクトロロック", "scene_fit": "月夜の侍決闘、妖怪祭りの高速バトルステージ", "mood_tags": ["和風", "箏", "疾走", "戦闘"] },
-    "pm-14-lantern-shrine-mist": { "title": "霧灯りの古社", "subtitle": "幽玄な箏・尺八・風鈴が響く夜の神社探索", "scene_fit": "山奥の古社探索、妖界イベント会話シーン", "mood_tags": ["静謐", "神社", "尺八", "会話向き"] },
-    "pm-15-thousand-petals-storm": { "title": "千桜嵐舞", "subtitle": "厳選津軽三味線＆交響ロックの剣豪決戦曲", "scene_fit": "桜吹雪の剣聖ボス戦、神社防衛クライマックス", "mood_tags": ["和楽器", "交響ロック", "桜", "厳選"] },
-    "pm-16-windmill-harbor": { "title": "風車港の朝焼け", "subtitle": "明るいアコギと木管フルートの港町ループ", "scene_fit": "最初の海辺の村、ギルド掲示板、晴天フィールド", "mood_tags": ["ほのぼの", "アコギ", "村", "爽やか"] },
-    "pm-17-adventurers-hearth": { "title": "冒険者の炉端ワルツ", "subtitle": "軽快な3/4拍子アコーディオン＆酒場フィドル", "scene_fit": "宿屋メニュー、道具屋、賑やかな冒険者酒場", "mood_tags": ["ワルツ", "酒場", "温かい", "癒し"] },
-    "pm-18-skyport-promenade": { "title": "天空港グランドプロムナード", "subtitle": "厳選ブライト王都オーケストラ・ハープ合奏", "scene_fit": "飛空艇の王都到着、大規模ファンタジー市場", "mood_tags": ["オーケストラ", "王都", "開放感", "厳選"] },
-    "pm-19-afterschool-sunbeam": { "title": "放課後の木漏れ日", "subtitle": "優しいピアノと軽やかなマリンバの学園日常", "scene_fit": "部室の雑談、穏やかなノベルゲーム午後パート", "mood_tags": ["日常", "ピアノ", "学園", "穏やか"] },
-    "pm-20-pastel-tea-stream": { "title": "パステルティー待機中", "subtitle": "弾むエレピと鉄琴の可愛いVTuber雑談ループ", "scene_fit": "配信待機画面、可愛いクラフト画面、カフェミニゲーム", "mood_tags": ["かわいい", "VTuber", "Lo-Fi", "軽快"] },
-    "pm-21-cat-ear-cafe": { "title": "猫耳カフェの午後", "subtitle": "厳選渋谷系ジャズポップ・ピアノ＆ビブラフォン", "scene_fit": "デートイベント、賑やかなメイド喫茶、配信OP", "mood_tags": ["渋谷系", "ジャズポップ", "晴れやか", "厳選"] },
-    "pm-22-raindrops-on-glass": { "title": "窓辺の雨粒と記憶", "subtitle": "切ない独奏ピアノと寄り添うチェロのバラード", "scene_fit": "雨のバス停での別れ、キャラクター過去回想", "mood_tags": ["切ない", "ピアノ", "雨", "感動"] },
-    "pm-23-musicbox-horizon": { "title": "地平線のオルゴール", "subtitle": "澄んだチェレスタと温かい弦楽の星空ループ", "scene_fit": "星降る屋上の約束、優しい記憶のフラッシュバック", "mood_tags": ["オルゴール", "星空", "希望", "優しい"] },
-    "pm-24-azure-starfall": { "title": "蒼穹星降る約束", "subtitle": "厳選グランドピアノ＆壮麗ストリングス感動曲", "scene_fit": "トゥルーエンド告白、涙のエンディングスタッフロール", "mood_tags": ["クライマックス", "感動", "弦楽", "厳選"] },
-    "pm-25-pixel-hero-dash": { "title": "ドット勇者ダッシュ", "subtitle": "王道8bitファミコン風矩形波アドベンチャー", "scene_fit": "草原ドット絵アクション、レトロ勇者フィールド", "mood_tags": ["8bit", "チップ", "軽快", "レトロ"] },
-    "pm-26-dungeon-bit-crawler": { "title": "ビット迷宮クローラー", "subtitle": "16bit FMベースと高速ローグライク迷宮戦闘", "scene_fit": "自動生成ドット迷宮、レトロコマンドバトル", "mood_tags": ["16bit", "ローグライク", "迷宮", "レトロ"] },
-    "pm-27-hyper-arcade-valkyrie": { "title": "ハイパーアーケード戦乙女", "subtitle": "厳選8bit矩形波×エレキギター弾幕ボス曲", "scene_fit": "アーケード弾幕ボス、レトロRTA最終ステージ", "mood_tags": ["チップロック", "弾幕", "高速", "厳選"] },
-    "pm-28-clockwork-alibi": { "title": "歯車のアリバイ捜査", "subtitle": "刻むパーカッションとウッドベースの探偵曲", "scene_fit": "現場検証・証拠探し、推理パズル選択画面", "mood_tags": ["推理", "探偵", "知的", "ノベル"] },
-    "pm-29-labyrinth-whisper": { "title": "残響迷宮の囁き", "subtitle": "重低音チェロと疎らなピアノの不穏な遺跡曲", "scene_fit": "古代地下遺跡探索、緊張感ある暗闇通路", "mood_tags": ["サスペンス", "遺跡", "不穏", "探索"] },
-    "pm-30-aurora-title-overture": { "title": "オーロラ王冠の序曲", "subtitle": "厳選ハープ・荘厳ホルン・弦楽のタイトル序曲", "scene_fit": "タイトル画面、セーブ選択、壮大なワールドマップ", "mood_tags": ["タイトル", "荘厳", "王道", "厳選"] }
+    "pm-01-crimson-blade": {
+      "title": "緋刃の交錯",
+      "subtitle": "疾走エレキギター＆独奏バイオリンのJRPG戦闘",
+      "scene_fit": "通常エンカウント、武闘会バトル、序盤メイン戦闘",
+      "mood_tags": [
+        "熱血",
+        "疾走",
+        "ギター",
+        "JRPG"
+      ]
+    },
+    "pm-02-astral-vanguard": {
+      "title": "星界ヴァンガード突撃",
+      "subtitle": "煌めくシンセアルペジオと高揚ストリングス",
+      "scene_fit": "浮遊島バトル、連携コンボ、明るい冒険戦闘",
+      "mood_tags": [
+        "爽快",
+        "王道",
+        "弦楽",
+        "アニメ"
+      ]
+    },
+    "pm-03-scarlet-oath": {
+      "title": "紅蓮の誓い・オーバードライブ",
+      "subtitle": "厳選ツインギター交響ロック戦闘アンセム",
+      "scene_fit": "ライバル決戦、中盤の山場、アニメOP級バトル",
+      "mood_tags": [
+        "壮大",
+        "交響ロック",
+        "ライバル",
+        "厳選"
+      ]
+    },
+    "pm-04-cathedral-of-embers": {
+      "title": "熾火の大聖堂",
+      "subtitle": "パイプオルガンと重厚ゴシックメタルのボス戦",
+      "scene_fit": "魔王城の門番、呪われた騎士、暗黒祭壇バトル",
+      "mood_tags": [
+        "ゴシック",
+        "オルガン",
+        "重厚",
+        "ボス"
+      ]
+    },
+    "pm-05-eclipse-monarch": {
+      "title": "月蝕の覇王・第2形態",
+      "subtitle": "チェンバロとネオクラシカル速弾き高速ボス曲",
+      "scene_fit": "ボス本気モード変身、弾幕ラッシュ後半戦",
+      "mood_tags": [
+        "緊迫",
+        "ネオクラ",
+        "チェンバロ",
+        "高速"
+      ]
+    },
+    "pm-06-purgatory-requiem": {
+      "title": "煉獄古城の鎮魂歌",
+      "subtitle": "厳選ゴシックシンフォニックメタル最終決戦",
+      "scene_fit": "ラスボス最終決戦、紅月下の古城クライマックス",
+      "mood_tags": [
+        "壮麗",
+        "メタル",
+        "ラスボス",
+        "厳選"
+      ]
+    },
+    "pm-07-steel-valkyrie": {
+      "title": "鋼鉄のワルキューレ出撃",
+      "subtitle": "王道スーパーロボット風ブラス＆メタルリフ",
+      "scene_fit": "機体発進デモ、スパロボ系自軍フェイズ戦闘",
+      "mood_tags": [
+        "ロボ",
+        "ブラス",
+        "熱血",
+        "SRPG"
+      ]
+    },
+    "pm-08-orbital-interceptor": {
+      "title": "軌道迎撃インターセプター",
+      "subtitle": "脈打つアナログベースと高速宇宙戦ビート",
+      "scene_fit": "無重力ドッグファイト、コロニー防衛STG",
+      "mood_tags": [
+        "SF",
+        "宇宙戦",
+        "シンセ",
+        "STG"
+      ]
+    },
+    "pm-09-starlight-frame": {
+      "title": "星輝機甲イグニッション",
+      "subtitle": "厳選スーパーロボット覚醒ブラス＆速弾きギター",
+      "scene_fit": "合体必殺技演出、エースパイロット覚醒戦",
+      "mood_tags": [
+        "激熱",
+        "機甲",
+        "覚醒",
+        "厳選"
+      ]
+    },
+    "pm-10-neon-expressway": {
+      "title": "ネオン高速2099",
+      "subtitle": "深夜サイバーパンクハイウェイ・シンセウェイヴ",
+      "scene_fit": "夜の未来都市拠点、近未来レース選択画面",
+      "mood_tags": [
+        "サイバー",
+        "夜景",
+        "シンセ",
+        "クール"
+      ]
+    },
+    "pm-11-protocol-breach": {
+      "title": "第7区画プロトコル突破",
+      "subtitle": "鋭いアシッドベースとステルス潜入ブレイクビーツ",
+      "scene_fit": "企業ビル潜入、タイムリミット付きハッキング",
+      "mood_tags": [
+        "潜入",
+        "ハッキング",
+        "電子音",
+        "緊張"
+      ]
+    },
+    "pm-12-midnight-overpass": {
+      "title": "真夜中ジャンクション蜃気楼",
+      "subtitle": "厳選シティポップ×ネオンシンセウェイヴ",
+      "scene_fit": "雨の屋上会話、深夜作業配信、都会的拠点",
+      "mood_tags": [
+        "シティポップ",
+        "お洒落",
+        "深夜",
+        "厳選"
+      ]
+    },
+    "pm-13-sakura-blade-dance": {
+      "title": "桜刃乱舞",
+      "subtitle": "高速箏・三味線・和太鼓の和風エレクトロロック",
+      "scene_fit": "月夜の侍決闘、妖怪祭りの高速バトルステージ",
+      "mood_tags": [
+        "和風",
+        "箏",
+        "疾走",
+        "戦闘"
+      ]
+    },
+    "pm-14-lantern-shrine-mist": {
+      "title": "霧灯りの古社",
+      "subtitle": "幽玄な箏・尺八・風鈴が響く夜の神社探索",
+      "scene_fit": "山奥の古社探索、妖界イベント会話シーン",
+      "mood_tags": [
+        "静謐",
+        "神社",
+        "尺八",
+        "会話向き"
+      ]
+    },
+    "pm-15-thousand-petals-storm": {
+      "title": "千桜嵐舞",
+      "subtitle": "厳選津軽三味線＆交響ロックの剣豪決戦曲",
+      "scene_fit": "桜吹雪の剣聖ボス戦、神社防衛クライマックス",
+      "mood_tags": [
+        "和楽器",
+        "交響ロック",
+        "桜",
+        "厳選"
+      ]
+    },
+    "pm-16-windmill-harbor": {
+      "title": "風車港の朝焼け",
+      "subtitle": "明るいアコギと木管フルートの港町ループ",
+      "scene_fit": "最初の海辺の村、ギルド掲示板、晴天フィールド",
+      "mood_tags": [
+        "ほのぼの",
+        "アコギ",
+        "村",
+        "爽やか"
+      ]
+    },
+    "pm-17-adventurers-hearth": {
+      "title": "冒険者の炉端ワルツ",
+      "subtitle": "軽快な3/4拍子アコーディオン＆酒場フィドル",
+      "scene_fit": "宿屋メニュー、道具屋、賑やかな冒険者酒場",
+      "mood_tags": [
+        "ワルツ",
+        "酒場",
+        "温かい",
+        "癒し"
+      ]
+    },
+    "pm-18-skyport-promenade": {
+      "title": "天空港グランドプロムナード",
+      "subtitle": "厳選ブライト王都オーケストラ・ハープ合奏",
+      "scene_fit": "飛空艇の王都到着、大規模ファンタジー市場",
+      "mood_tags": [
+        "オーケストラ",
+        "王都",
+        "開放感",
+        "厳選"
+      ]
+    },
+    "pm-19-afterschool-sunbeam": {
+      "title": "放課後の木漏れ日",
+      "subtitle": "優しいピアノと軽やかなマリンバの学園日常",
+      "scene_fit": "部室の雑談、穏やかなノベルゲーム午後パート",
+      "mood_tags": [
+        "日常",
+        "ピアノ",
+        "学園",
+        "穏やか"
+      ]
+    },
+    "pm-20-pastel-tea-stream": {
+      "title": "パステルティー待機中",
+      "subtitle": "弾むエレピと鉄琴の可愛いVTuber雑談ループ",
+      "scene_fit": "配信待機画面、可愛いクラフト画面、カフェミニゲーム",
+      "mood_tags": [
+        "かわいい",
+        "VTuber",
+        "Lo-Fi",
+        "軽快"
+      ]
+    },
+    "pm-21-cat-ear-cafe": {
+      "title": "猫耳カフェの午後",
+      "subtitle": "厳選渋谷系ジャズポップ・ピアノ＆ビブラフォン",
+      "scene_fit": "デートイベント、賑やかなメイド喫茶、配信OP",
+      "mood_tags": [
+        "渋谷系",
+        "ジャズポップ",
+        "晴れやか",
+        "厳選"
+      ]
+    },
+    "pm-22-raindrops-on-glass": {
+      "title": "窓辺の雨粒と記憶",
+      "subtitle": "切ない独奏ピアノと寄り添うチェロのバラード",
+      "scene_fit": "雨のバス停での別れ、キャラクター過去回想",
+      "mood_tags": [
+        "切ない",
+        "ピアノ",
+        "雨",
+        "感動"
+      ]
+    },
+    "pm-23-musicbox-horizon": {
+      "title": "地平線のオルゴール",
+      "subtitle": "澄んだチェレスタと温かい弦楽の星空ループ",
+      "scene_fit": "星降る屋上の約束、優しい記憶のフラッシュバック",
+      "mood_tags": [
+        "オルゴール",
+        "星空",
+        "希望",
+        "優しい"
+      ]
+    },
+    "pm-24-azure-starfall": {
+      "title": "蒼穹星降る約束",
+      "subtitle": "厳選グランドピアノ＆壮麗ストリングス感動曲",
+      "scene_fit": "トゥルーエンド告白、涙のエンディングスタッフロール",
+      "mood_tags": [
+        "クライマックス",
+        "感動",
+        "弦楽",
+        "厳選"
+      ]
+    },
+    "pm-25-pixel-hero-dash": {
+      "title": "ドット勇者ダッシュ",
+      "subtitle": "王道8bitファミコン風矩形波アドベンチャー",
+      "scene_fit": "草原ドット絵アクション、レトロ勇者フィールド",
+      "mood_tags": [
+        "8bit",
+        "チップ",
+        "軽快",
+        "レトロ"
+      ]
+    },
+    "pm-26-dungeon-bit-crawler": {
+      "title": "ビット迷宮クローラー",
+      "subtitle": "16bit FMベースと高速ローグライク迷宮戦闘",
+      "scene_fit": "自動生成ドット迷宮、レトロコマンドバトル",
+      "mood_tags": [
+        "16bit",
+        "ローグライク",
+        "迷宮",
+        "レトロ"
+      ]
+    },
+    "pm-27-hyper-arcade-valkyrie": {
+      "title": "ハイパーアーケード戦乙女",
+      "subtitle": "厳選8bit矩形波×エレキギター弾幕ボス曲",
+      "scene_fit": "アーケード弾幕ボス、レトロRTA最終ステージ",
+      "mood_tags": [
+        "チップロック",
+        "弾幕",
+        "高速",
+        "厳選"
+      ]
+    },
+    "pm-28-clockwork-alibi": {
+      "title": "歯車のアリバイ捜査",
+      "subtitle": "刻むパーカッションとウッドベースの探偵曲",
+      "scene_fit": "現場検証・証拠探し、推理パズル選択画面",
+      "mood_tags": [
+        "推理",
+        "探偵",
+        "知的",
+        "ノベル"
+      ]
+    },
+    "pm-29-labyrinth-whisper": {
+      "title": "残響迷宮の囁き",
+      "subtitle": "重低音チェロと疎らなピアノの不穏な遺跡曲",
+      "scene_fit": "古代地下遺跡探索、緊張感ある暗闇通路",
+      "mood_tags": [
+        "サスペンス",
+        "遺跡",
+        "不穏",
+        "探索"
+      ]
+    },
+    "pm-30-aurora-title-overture": {
+      "title": "オーロラ王冠の序曲",
+      "subtitle": "厳選ハープ・荘厳ホルン・弦楽のタイトル序曲",
+      "scene_fit": "タイトル画面、セーブ選択、壮大なワールドマップ",
+      "mood_tags": [
+        "タイトル",
+        "荘厳",
+        "王道",
+        "厳選"
+      ]
+    },
+    "pm-31-silver-horizon-charge": {
+      "title": "銀白地平線の突撃",
+      "subtitle": "アコギ×エレキとケルト風ヴァイオリンの王道遭遇戦",
+      "scene_fit": "フィールドエンカウント、草原バトル、戦術戦闘",
+      "mood_tags": [
+        "JRPG",
+        "ヴァイオリン",
+        "王道"
+      ]
+    },
+    "pm-32-lightning-combo-rush": {
+      "title": "雷光コンボラッシュ",
+      "subtitle": "スラップベースと鋭いギターのアクションRPG戦闘曲",
+      "scene_fit": "アクションRPG連撃、アリーナ戦、スタイリッシュ戦闘",
+      "mood_tags": [
+        "アクションRPG",
+        "疾走",
+        "スタイリッシュ"
+      ]
+    },
+    "pm-33-valkyrie-blade-anthem": {
+      "title": "戦乙女の刃・讃歌",
+      "subtitle": "厳選シンフォニック双弦×金管ファンファーレ戦闘曲",
+      "scene_fit": "中ボス決戦、ライバル対決、物語の転換点バトル",
+      "mood_tags": [
+        "厳選",
+        "シンフォニック",
+        "決戦"
+      ]
+    },
+    "pm-34-obsidian-throne-duel": {
+      "title": "黒曜玉座の決闘",
+      "subtitle": "ゴシックパイプオルガンと重厚メタルの守護者戦",
+      "scene_fit": "古城の守護騎士、呪われた大広間、中盤ボス",
+      "mood_tags": [
+        "ゴシック",
+        "ボス戦",
+        "メタル"
+      ]
+    },
+    "pm-35-crimson-moon-judgment": {
+      "title": "紅月審判フェーズII",
+      "subtitle": "高速チェンバロとネオクラシカル速弾きの魔王戦",
+      "scene_fit": "魔王第2形態、紅い月の高難度レイドバトル",
+      "mood_tags": [
+        "チェンバロ",
+        "第2形態",
+        "緊迫"
+      ]
+    },
+    "pm-36-seraphim-apocalypse": {
+      "title": "熾天使アポカリプス",
+      "subtitle": "厳選フルオーケストラ・大オルガン・弦＆ギター対決",
+      "scene_fit": "真ラスボス戦、世界を懸けた最終決戦クライマックス",
+      "mood_tags": [
+        "厳選",
+        "ラスボス",
+        "壮大交響"
+      ]
+    },
+    "pm-37-aegis-hangar-launch": {
+      "title": "イージス格納庫発進",
+      "subtitle": "勇壮な金管と硬質ギターのSRPG出撃バトル曲",
+      "scene_fit": "ロボット発進シークエンス、SRPG自軍フェイズ",
+      "mood_tags": [
+        "ロボット",
+        "SRPG",
+        "金管"
+      ]
+    },
+    "pm-38-hyperion-boost-raid": {
+      "title": "ハイペリオン超音速強襲",
+      "subtitle": "高速アナログシンセとブレイクビーツの軌道ドッグファイト",
+      "scene_fit": "宇宙高速空戦、メカチェイス、シューティング面",
+      "mood_tags": [
+        "SF",
+        "高速",
+        "宇宙戦"
+      ]
+    },
+    "pm-39-crimson-giga-breaker": {
+      "title": "紅蓮ギガブレイカー",
+      "subtitle": "厳選スーパーロボット熱血ブラス＆ツインギター必殺曲",
+      "scene_fit": "必殺技カットイン、エース覚醒、合体イベント",
+      "mood_tags": [
+        "厳選",
+        "スーパーロボット",
+        "熱血"
+      ]
+    },
+    "pm-40-holo-district-drift": {
+      "title": "ホロ街区ドリフト",
+      "subtitle": "温かなシンセウェイヴと透明感エレピの未来都市拠点",
+      "scene_fit": "ネオン街ハブ、サイバーラウンジ、夜間マップ",
+      "mood_tags": [
+        "サイバーパンク",
+        "ネオン",
+        "拠点"
+      ]
+    },
+    "pm-41-firewall-infiltration": {
+      "title": "ファイアウォール潜入",
+      "subtitle": "緊張感あるアシッドベースとグリッチ打楽器の潜入曲",
+      "scene_fit": "ハッキングミニゲーム、ステルス潜入、機密奪取",
+      "mood_tags": [
+        "ステルス",
+        "ハッキング",
+        "緊迫"
+      ]
+    },
+    "pm-42-tokyo-skyline-velvet": {
+      "title": "東京スカイライン・ベルベット",
+      "subtitle": "厳選シティポップ×深夜サイバー・シンセウェイヴ",
+      "scene_fit": "夜間ドライブ、都会的タイトル画面、スタッフロール",
+      "mood_tags": [
+        "厳選",
+        "シティポップ",
+        "夜景"
+      ]
+    },
+    "pm-43-moonlit-bamboo-duel": {
+      "title": "月下竹林の抜刀戦",
+      "subtitle": "鋭い津軽三味線・尺八・疾走太鼓の剣戟バトル",
+      "scene_fit": "侍の一騎打ち、竹林の奇襲、忍者ボスバトル",
+      "mood_tags": [
+        "和風",
+        "剣戟",
+        "太鼓"
+      ]
+    },
+    "pm-44-maple-hot-spring-dusk": {
+      "title": "紅葉湯宿の黄昏",
+      "subtitle": "柔らかな箏アルペジオと篠笛・風鈴の和風癒やし曲",
+      "scene_fit": "温泉宿の休息、秋の神社探索、穏やかな会話劇",
+      "mood_tags": [
+        "和風",
+        "癒やし",
+        "会話向き"
+      ]
+    },
+    "pm-45-kitsune-festival-overdrive": {
+      "title": "狐火祭・オーバードライブ",
+      "subtitle": "厳選箏×三味線ロックと轟く太鼓の和風クライマックス",
+      "scene_fit": "神社守護神ボス、妖狐の夏祭りハイテンション戦",
+      "mood_tags": [
+        "厳選",
+        "和楽器ロック",
+        "祭"
+      ]
+    },
+    "pm-46-cobblestone-bazaar": {
+      "title": "石畳バザールの朝",
+      "subtitle": "弾むアコギ・マンドリン・リコーダーの賑やか商店街",
+      "scene_fit": "道具屋、武器屋、ファンタジー市場の散策",
+      "mood_tags": [
+        "街",
+        "ショップ",
+        "陽気"
+      ]
+    },
+    "pm-47-lantern-guild-evening": {
+      "title": "提灯ギルドの夕暮れワルツ",
+      "subtitle": "3拍子アコーディオンとフィドル・ハープの酒場曲",
+      "scene_fit": "夜の冒険者ギルド、依頼掲示板、宿屋の暖炉",
+      "mood_tags": [
+        "酒場",
+        "ワルツ",
+        "ほのぼの"
+      ]
+    },
+    "pm-48-emerald-citadel-march": {
+      "title": "翡翠王都の凱旋行進",
+      "subtitle": "厳選ハープ・オーボエ・陽光の王宮オーケストラ",
+      "scene_fit": "王国首都広場、祝祭パレード、華やかな大都市",
+      "mood_tags": [
+        "厳選",
+        "王都",
+        "晴れやか"
+      ]
+    },
+    "pm-49-rooftop-bento-breeze": {
+      "title": "屋上ランチのそよ風",
+      "subtitle": "爽やかなピアノと優しいアコギの学園日常ループ",
+      "scene_fit": "学園屋上の昼休み、ノベルゲームの穏やかな日常",
+      "mood_tags": [
+        "ノベル",
+        "学園",
+        "穏やか"
+      ]
+    },
+    "pm-50-berry-soda-loading": {
+      "title": "ベリーソーダ待機画面",
+      "subtitle": "弾むエレピとマリンバの可愛いVTuber雑談ローファイ",
+      "scene_fit": "VTuber配信待機、可愛いロード画面・クラフト画面",
+      "mood_tags": [
+        "VTuber",
+        "可愛い",
+        "ローファイ"
+      ]
+    },
+    "pm-51-ribbon-boutique-swing": {
+      "title": "リボンブティック・スウィング",
+      "subtitle": "厳選渋谷系ジャズピアノとピチカートの軽快ループ",
+      "scene_fit": "着せ替えメニュー、おしゃれ雑貨店、デートイベント",
+      "mood_tags": [
+        "厳選",
+        "渋谷系",
+        "キュート"
+      ]
+    },
+    "pm-52-sunset-station-goodbye": {
+      "title": "夕焼け駅のさよなら",
+      "subtitle": "切ないソロピアノと温かなチェロの黄昏バラード",
+      "scene_fit": "夕暮れの別れ、切ない告白、思い出の回想シーン",
+      "mood_tags": [
+        "感動",
+        "ピアノ",
+        "切ない"
+      ]
+    },
+    "pm-53-snowfall-letterbox": {
+      "title": "雪降る手紙箱の記憶",
+      "subtitle": "煌めくチェレスタオルゴールと柔らかな冬夜ストリングス",
+      "scene_fit": "冬の告白、雪景色の回想、静かな心の対話",
+      "mood_tags": [
+        "冬",
+        "オルゴール",
+        "優しい"
+      ]
+    },
+    "pm-54-crimson-petals-epilogue": {
+      "title": "紅い花びらのエピローグ",
+      "subtitle": "厳選グランドピアノ・泣きのソロ弦・壮大シネマ弦楽",
+      "scene_fit": "トゥルーエンドスタッフロール、感動の再会シーン",
+      "mood_tags": [
+        "厳選",
+        "エンディング",
+        "感動交響"
+      ]
+    },
+    "pm-55-sky-island-8bit": {
+      "title": "天空島8ビットダッシュ",
+      "subtitle": "陽気なファミコン風矩形波ハーモニーと三角波ベース",
+      "scene_fit": "ドット絵アクション面、雲の上ステージ、ミニゲーム",
+      "mood_tags": [
+        "8bit",
+        "アクション",
+        "明るい"
+      ]
+    },
+    "pm-56-cyber-castle-16bit": {
+      "title": "電脳要塞16ビット",
+      "subtitle": "硬質なFMスラップベースと劇的レトロシンセブラス",
+      "scene_fit": "16bit要塞ステージ、探索型アクション中盤面",
+      "mood_tags": [
+        "16bit",
+        "FM音源",
+        "要塞"
+      ]
+    },
+    "pm-57-starlight-bullet-hell": {
+      "title": "星光弾幕エクストラ",
+      "subtitle": "厳選高速矩形波×ピアノ×エレキギターの弾幕ボス曲",
+      "scene_fit": "弾幕STGボス戦、アーケードEXステージ最高潮",
+      "mood_tags": [
+        "厳選",
+        "弾幕STG",
+        "チップロック"
+      ]
+    },
+    "pm-58-velvet-clue-deduction": {
+      "title": "ベルベットの手掛かり推理",
+      "subtitle": "ミュートベース・ピチカート・エレピの論理推理ループ",
+      "scene_fit": "探偵法廷パート、証拠整理画面、ミステリー会話",
+      "mood_tags": [
+        "ミステリー",
+        "推理",
+        "会話向き"
+      ]
+    },
+    "pm-59-sunken-catacomb-pulse": {
+      "title": "水没地下遺跡の鼓動",
+      "subtitle": "深いコントラバス持続音と残響ピアノの遺跡探索曲",
+      "scene_fit": "古代水没ダンジョン、緊張感ある遺跡ステルス探索",
+      "mood_tags": [
+        "ダンジョン",
+        "静謐",
+        "不穏"
+      ]
+    },
+    "pm-60-celestial-save-sanctuary": {
+      "title": "星穹のセーブ聖域",
+      "subtitle": "厳選ハープ・ホルン・チェレスタの荘厳タイトル聖域曲",
+      "scene_fit": "タイトル画面、星のセーブポイント、ワールド選択",
+      "mood_tags": [
+        "厳選",
+        "タイトル",
+        "セーブ部屋"
+      ]
+    }
   }
 }

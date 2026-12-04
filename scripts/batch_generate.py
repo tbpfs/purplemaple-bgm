@@ -183,7 +183,9 @@ def main() -> int:
     filter_ids = {s.strip() for s in args.ids.split(",") if s.strip()} if args.ids else None
     done_this_run = 0
 
-    for spec in specs_data.get("tracks", []):
+    all_specs = specs_data.get("tracks", [])
+    total_tracks = len(all_specs)
+    for spec in all_specs:
         tid = spec["id"]
         if filter_ids and tid not in filter_ids:
             continue
@@ -194,7 +196,7 @@ def main() -> int:
             print(f"[STOP] Reached --max-tracks-per-run={args.max_tracks_per_run}. Re-run to continue.", flush=True)
             break
 
-        print(f"[{spec['number']:02d}/30] Generating {tid} ({spec['bpm']} BPM, {spec['musical_key']}, {spec['license']}) ...", flush=True)
+        print(f"[{spec['number']:02d}/{total_tracks}] Generating {tid} ({spec['bpm']} BPM, {spec['musical_key']}, {spec['license']}) ...", flush=True)
         try:
             meta = generate_one(api_url, spec, out_wav)
             size_mb = out_wav.stat().st_size / (1024 * 1024)

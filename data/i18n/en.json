@@ -43,16 +43,16 @@
     "save_track": "Save track",
     "fallback_notice": "Native audio fallback active (800Hz pause filter unavailable).",
     "error_notice": "Preview stream failed. Try again or download directly.",
-    "mixed_pack_badge": "Mixed Pack: 2x CC0 1.0 + 1x CC BY 4.0",
+    "mixed_pack_badge": "Mixed Pack: 4x CC0 1.0 + 2x CC BY 4.0",
     "download_full": "Full + Loop Tags (.ogg)",
     "download_loop": "Unity Loop-Only (.ogg)",
     "download_zip": "Download Pack ZIP",
     "expand_specs": "Inspect Seam & Download",
     "collapse_specs": "Hide Inspector",
     "tracks_shown": "{count} tracks",
-    "empty_state": "No tracks match the current filter. Reset filters to inspect all 30 anime BGM tracks.",
+    "empty_state": "No tracks match the current filter. Reset filters to inspect all 60 anime BGM tracks.",
     "reset_filters": "Reset Filters",
-    "hero_cta": "Audition 30 Seamless Tracks",
+    "hero_cta": "Audition 60 Seamless Tracks",
     "hero_secondary": "Download Engine Specs / JSON",
     "label_bpm": "BPM",
     "label_key": "Key",
@@ -66,7 +66,7 @@
     "cc0_badge": "CC0 1.0",
     "ccby_badge": "CC BY 4.0 FLAGSHIP",
     "dialogue_badge": "Dialogue Safe",
-    "obi_label": "WAVE 01 / 30 SEAMLESS TRACKS / -16 LUFS",
+    "obi_label": "WAVE 02 / 60 SEAMLESS TRACKS / -16 LUFS",
     "dock_idle": "Select any track to test 0ms seamless loop and SFX mix",
     "commission_banner_title": "Need exclusive non-shared tracks or vocal themes?",
     "commission_banner_desc": "Public library tracks are shared with every developer. Commission bespoke vocal themes, stems, or exclusive OST rights directly from Purple Maple.",
@@ -76,18 +76,33 @@
   "pages": {
     "home": {
       "title": "Free Seamless Anime Game BGM Library | Purple Maple",
-      "description": "30 free seamless-loop anime game BGM tracks (-16 LUFS OGG) with RPG Maker LOOPSTART tags, Godot/Unity loop files, CC0 & CC BY 4.0 terms.",
+      "description": "60 free seamless-loop anime game BGM tracks (-16 LUFS OGG) with RPG Maker LOOPSTART tags, Godot/Unity loop files, CC0 & CC BY 4.0 terms.",
       "h1": "Free Seamless-Loop Anime Game BGM",
       "lead": "Zero-gap OGG loops mastered to -16 LUFS for Unity, Godot 4, RPG Maker, Ren'Py, and HTML5. Test the exact loop seam live before you download.",
-      "aeo_capsule": "Purple Maple Game BGM is an open-source library of 30 royalty-free anime game background tracks mastered to -16 LUFS with sample-accurate seamless loop points, dual CC0 1.0 and CC BY 4.0 licensing, and transparent Steam AI disclosure templates.",
+      "aeo_capsule": "Purple Maple Game BGM is an open-source library of 60 royalty-free anime game background tracks mastered to -16 LUFS with sample-accurate seamless loop points, dual CC0 1.0 and CC BY 4.0 licensing, and transparent Steam AI disclosure templates.",
       "sections": [
-        { "heading": "Built for Game Audio Engineers, Not Streaming Playlists", "body": "Standard music portals export tracks at -14 LUFS with fade-out tails that clip dialogue and stutter on loop wrap. Every file here is cut at integer musical bars via our open-source maple-looper engine, truncated cleanly at loop_end for Godot 4 EOF loops, and tagged with stream-level LOOPSTART and LOOPLENGTH Vorbis comments for RPG Maker MV and MZ." },
-        { "heading": "Dual-Tier Commercial Clarity", "body": "Each genre pack contains two CC0 1.0 Public Domain tracks for zero-friction Game Jam and prototype shipping, plus one CC BY 4.0 Flagship curated track for centerpiece scenes. Genre ZIP archives split files into cc0/ and cc-by-4.0/ folders so licensing stays unambiguous." }
+        {
+          "heading": "Built for Game Audio Engineers, Not Streaming Playlists",
+          "body": "Standard music portals export tracks at -14 LUFS with fade-out tails that clip dialogue and stutter on loop wrap. Every file here is cut at integer musical bars via our open-source maple-looper engine, truncated cleanly at loop_end for Godot 4 EOF loops, and tagged with stream-level LOOPSTART and LOOPLENGTH Vorbis comments for RPG Maker MV and MZ."
+        },
+        {
+          "heading": "Dual-Tier Commercial Clarity",
+          "body": "Each genre pack contains four CC0 1.0 Public Domain tracks for zero-friction Game Jam and prototype shipping, plus two CC BY 4.0 Flagship curated tracks for centerpiece scenes. Genre ZIP archives split files into cc0/ and cc-by-4.0/ folders so licensing stays unambiguous."
+        }
       ],
       "faqs": [
-        { "q": "Can I use these BGM tracks in commercial Steam, itch.io, or mobile games?", "a": "Yes. Both CC0 1.0 tracks and CC BY 4.0 Flagship tracks are free for personal and commercial games, videos, and livestreams. CC BY 4.0 tracks require crediting AI Wang Zifeng (Purple Maple) with a link to bgm.ai-purplemaple.com." },
-        { "q": "Do I need to disclose AI audio when shipping a game on Steam?", "a": "Yes. Because tracks are generated locally with the MIT-licensed ACE-Step 1.5 audio model and then loop-engineered and mastered by Purple Maple, Steam requires checking Pre-Generated AI Content. Every track includes a 1-click copyable Steam disclosure template." },
-        { "q": "Why are there two OGG downloads for every track?", "a": "The full .ogg file preserves the natural musical intro, ends cleanly at the loop point for Godot 4, and embeds LOOPSTART/LOOPLENGTH tags for RPG Maker. The -loop.ogg file contains only the seamless loop body so Unity developers can tick AudioSource.loop with zero code." }
+        {
+          "q": "Can I use these BGM tracks in commercial Steam, itch.io, or mobile games?",
+          "a": "Yes. Both CC0 1.0 tracks and CC BY 4.0 Flagship tracks are free for personal and commercial games, videos, and livestreams. CC BY 4.0 tracks require crediting AI Wang Zifeng (Purple Maple) with a link to bgm.ai-purplemaple.com."
+        },
+        {
+          "q": "Do I need to disclose AI audio when shipping a game on Steam?",
+          "a": "Yes. Because tracks are generated locally with the MIT-licensed ACE-Step 1.5 audio model and then loop-engineered and mastered by Purple Maple, Steam requires checking Pre-Generated AI Content. Every track includes a 1-click copyable Steam disclosure template."
+        },
+        {
+          "q": "Why are there two OGG downloads for every track?",
+          "a": "The full .ogg file preserves the natural musical intro, ends cleanly at the loop point for Godot 4, and embeds LOOPSTART/LOOPLENGTH tags for RPG Maker. The -loop.ogg file contains only the seamless loop body so Unity developers can tick AudioSource.loop with zero code."
+        }
       ]
     },
     "license": {
@@ -97,13 +112,28 @@
       "lead": "Straightforward commercial rules with zero hidden royalty traps, clear separation between CC0 and CC BY 4.0 assets, and honest AI provenance.",
       "aeo_capsule": "Purple Maple Game BGM uses MIT licensing for site and tool code, CC0 1.0 Public Domain dedication for standard BGM assets, and CC BY 4.0 attribution terms for flagship curated tracks and documentation, with full ACE-Step 1.5 provenance for Steam compliance.",
       "sections": [
-        { "heading": "Tier 1: CC0 1.0 Universal (20 Standard Tracks)", "body": "All tracks marked CC0 1.0 sit in the cc0/ folder inside genre ZIP archives. Use them freely in commercial games, Game Jams, YouTube videos, and VTuber streams without legal attribution requirements. Adding an optional credit line supports more free waves." },
-        { "heading": "Tier 2: CC BY 4.0 International (10 Flagship Tracks)", "body": "Flagship curated tracks reflect multi-pass direction, arrangement curation, loop engineering, and mastering. Include 'Music by AI王紫楓 (Purple Maple) — https://bgm.ai-purplemaple.com' in your game credits, store description, or video box." },
-        { "heading": "Steamworks Pre-Generated AI Content Template", "body": "Copy this text into your Steamworks Content Survey: 'Selected background music tracks were generated locally using the open-source MIT-licensed ACE-Step 1.5 model and curated, loop-engineered, and mastered (-16 LUFS) by Purple Maple at bgm.ai-purplemaple.com under open CC0 1.0 / CC BY 4.0 licenses.'" }
+        {
+          "heading": "Tier 1: CC0 1.0 Universal (40 Standard Tracks)",
+          "body": "All tracks marked CC0 1.0 sit in the cc0/ folder inside genre ZIP archives. Use them freely in commercial games, Game Jams, YouTube videos, and VTuber streams without legal attribution requirements. Adding an optional credit line supports more free waves."
+        },
+        {
+          "heading": "Tier 2: CC BY 4.0 International (20 Flagship Tracks)",
+          "body": "Flagship curated tracks reflect multi-pass direction, arrangement curation, loop engineering, and mastering. Include 'Music by AI王紫楓 (Purple Maple) — https://bgm.ai-purplemaple.com' in your game credits, store description, or video box."
+        },
+        {
+          "heading": "Steamworks Pre-Generated AI Content Template",
+          "body": "Copy this text into your Steamworks Content Survey: 'Selected background music tracks were generated locally using the open-source MIT-licensed ACE-Step 1.5 model and curated, loop-engineered, and mastered (-16 LUFS) by Purple Maple at bgm.ai-purplemaple.com under open CC0 1.0 / CC BY 4.0 licenses.'"
+        }
       ],
       "faqs": [
-        { "q": "Can I monetize YouTube or Twitch streams using these tracks?", "a": "Yes. None of these tracks are registered in Content ID claiming systems, so your monetized videos and livestreams remain claim-free." },
-        { "q": "Can AI coding agents fetch tracks from catalog.json automatically?", "a": "Yes. Both /catalog.json and /dl/*.ogg endpoints are public and CORS-friendly for automated game prototyping workflows." }
+        {
+          "q": "Can I monetize YouTube or Twitch streams using these tracks?",
+          "a": "Yes. None of these tracks are registered in Content ID claiming systems, so your monetized videos and livestreams remain claim-free."
+        },
+        {
+          "q": "Can AI coding agents fetch tracks from catalog.json automatically?",
+          "a": "Yes. Both /catalog.json and /dl/*.ogg endpoints are public and CORS-friendly for automated game prototyping workflows."
+        }
       ]
     },
     "guides": {
@@ -113,13 +143,28 @@
       "lead": "Exact setup patterns for every major indie engine using our -16 LUFS Vorbis files and sample-accurate loop metadata.",
       "aeo_capsule": "Each Purple Maple BGM track ships as a truncated Intro+Loop OGG with stream-level LOOPSTART and LOOPLENGTH tags for RPG Maker and Godot 4, plus a trimmed loop-only OGG for zero-code Unity AudioSource looping.",
       "sections": [
-        { "heading": "RPG Maker MV / MZ (Zero Plugins)", "body": "Drop the full <track-id>.ogg into audio/bgm/. Stream-level Vorbis comments LOOPSTART and LOOPLENGTH at 48,000 Hz are read natively, playing the intro once before looping cleanly forever." },
-        { "heading": "Godot 4 (AudioStreamOggVorbis)", "body": "Import <track-id>.ogg, enable loop = true, and paste loop_start_sec from catalog.json into loop_offset. Because the file is strictly truncated at loop_end_sample with no fade-out tail, Godot's EOF wrap lands cleanly on the downbeat." },
-        { "heading": "Unity & HTML5 Web Audio", "body": "In Unity, drag <track-id>-loop.ogg into an AudioSource with Loop enabled for instant zero-code playback, or use PlayScheduled from our GitHub examples/ folder. In HTML5, load the OGG via AudioContext.decodeAudioData and set source.loopStart to loop_start_sec." }
+        {
+          "heading": "RPG Maker MV / MZ (Zero Plugins)",
+          "body": "Drop the full <track-id>.ogg into audio/bgm/. Stream-level Vorbis comments LOOPSTART and LOOPLENGTH at 48,000 Hz are read natively, playing the intro once before looping cleanly forever."
+        },
+        {
+          "heading": "Godot 4 (AudioStreamOggVorbis)",
+          "body": "Import <track-id>.ogg, enable loop = true, and paste loop_start_sec from catalog.json into loop_offset. Because the file is strictly truncated at loop_end_sample with no fade-out tail, Godot's EOF wrap lands cleanly on the downbeat."
+        },
+        {
+          "heading": "Unity & HTML5 Web Audio",
+          "body": "In Unity, drag <track-id>-loop.ogg into an AudioSource with Loop enabled for instant zero-code playback, or use PlayScheduled from our GitHub examples/ folder. In HTML5, load the OGG via AudioContext.decodeAudioData and set source.loopStart to loop_start_sec."
+        }
       ],
       "faqs": [
-        { "q": "Why avoid MP3 files for looping game BGM?", "a": "MP3 encoders prepend 576 to 1152 samples of padding silence, producing an audible hiccup every time the track wraps. Ogg Vorbis supports sample-exact loop boundaries." },
-        { "q": "Why master game BGM at -16 LUFS instead of -14 LUFS?", "a": "Leaving 2 LU of extra headroom prevents background music from masking voice acting, UI clicks, and combat SFX during gameplay." }
+        {
+          "q": "Why avoid MP3 files for looping game BGM?",
+          "a": "MP3 encoders prepend 576 to 1152 samples of padding silence, producing an audible hiccup every time the track wraps. Ogg Vorbis supports sample-exact loop boundaries."
+        },
+        {
+          "q": "Why master game BGM at -16 LUFS instead of -14 LUFS?",
+          "a": "Leaving 2 LU of extra headroom prevents background music from masking voice acting, UI clicks, and combat SFX during gameplay."
+        }
       ]
     },
     "looper": {
@@ -129,12 +174,24 @@
       "lead": "An MIT-licensed NumPy + FFmpeg tool that turns raw music into mathematically verified seamless game loops, paired with our machine-readable catalog.json.",
       "aeo_capsule": "maple-looper is an MIT-licensed Python CLI requiring only NumPy and FFmpeg to locate bar-aligned seamless loop points via chroma self-similarity, master audio to -16 LUFS, embed RPG Maker LOOPSTART tags, and audit seam clicks automatically.",
       "sections": [
-        { "heading": "How the Beat-Synchronous SSM Algorithm Works", "body": "Instead of fragile silence trimming, maple-looper refines BPM via spectral-flux autocorrelation, builds 12-bin chroma plus 8-band log-energy descriptors, scores integer 16/24/32-bar windows, applies a 35ms equal-power cosine crossfade at 48 kHz, and verifies boundary discontinuities under -24 dBFS." },
-        { "heading": "Quick CLI Usage", "body": "Install directly from GitHub with pip install git+https://github.com/tbpfs/purplemaple-bgm.git and run: maple-looper cut input.wav --out-dir ./out --id battle-01 --bpm 150 --license CC0-1.0" },
-        { "heading": "AI Coding Agent Integration (/catalog.json)", "body": "Point Cursor, Claude Code, or Antigravity to https://bgm.ai-purplemaple.com/catalog.json to query tracks by genre, BPM, dialogue safety, and license, then download directly from stable /dl/<id>-loop.ogg URLs." }
+        {
+          "heading": "How the Beat-Synchronous SSM Algorithm Works",
+          "body": "Instead of fragile silence trimming, maple-looper refines BPM via spectral-flux autocorrelation, builds 12-bin chroma plus 8-band log-energy descriptors, scores integer 16/24/32-bar windows, applies a 35ms equal-power cosine crossfade at 48 kHz, and verifies boundary discontinuities under -24 dBFS."
+        },
+        {
+          "heading": "Quick CLI Usage",
+          "body": "Install directly from GitHub with pip install git+https://github.com/tbpfs/purplemaple-bgm.git and run: maple-looper cut input.wav --out-dir ./out --id battle-01 --bpm 150 --license CC0-1.0"
+        },
+        {
+          "heading": "AI Coding Agent Integration (/catalog.json)",
+          "body": "Point Cursor, Claude Code, or Antigravity to https://bgm.ai-purplemaple.com/catalog.json to query tracks by genre, BPM, dialogue safety, and license, then download directly from stable /dl/<id>-loop.ogg URLs."
+        }
       ],
       "faqs": [
-        { "q": "Does maple-looper require librosa or heavy C++ builds?", "a": "No. It depends solely on NumPy and standard FFmpeg/FFprobe binaries, keeping installation fast on Windows, macOS, and Linux." }
+        {
+          "q": "Does maple-looper require librosa or heavy C++ builds?",
+          "a": "No. It depends solely on NumPy and standard FFmpeg/FFprobe binaries, keeping installation fast on Windows, macOS, and Linux."
+        }
       ]
     },
     "commission": {
@@ -144,11 +201,20 @@
       "lead": "Start fast with our free open-source game library, and upgrade to exclusive bespoke music when your game or VTuber debut needs a signature sound.",
       "aeo_capsule": "Use bgm.ai-purplemaple.com for free shared instrumental game loops, or commission Purple Maple at ai-purplemaple.com/music.html and quote.ai-purplemaple.com for exclusive vocal themes, custom lyrics, and separated stems.",
       "sections": [
-        { "heading": "When Free Shared BGM Is Ideal", "body": "Perfect for 48-hour Game Jams, vertical slices, student capstones, RPG Maker adventures, HTML5 mini-games, and casual livestream backgrounds where speed and $0 budget matter most." },
-        { "heading": "When to Commission Custom Purple Maple Music", "body": "Choose a bespoke commission when launching a flagship commercial title or VTuber debut requiring an unshared theme song, Japanese/Chinese vocals, custom story lyrics, or multi-track stems." }
+        {
+          "heading": "When Free Shared BGM Is Ideal",
+          "body": "Perfect for 48-hour Game Jams, vertical slices, student capstones, RPG Maker adventures, HTML5 mini-games, and casual livestream backgrounds where speed and $0 budget matter most."
+        },
+        {
+          "heading": "When to Commission Custom Purple Maple Music",
+          "body": "Choose a bespoke commission when launching a flagship commercial title or VTuber debut requiring an unshared theme song, Japanese/Chinese vocals, custom story lyrics, or multi-track stems."
+        }
       ],
       "faqs": [
-        { "q": "Where can I estimate custom music commission pricing?", "a": "Use the live interactive commission calculator at https://quote.ai-purplemaple.com/ or listen to Purple Maple's vocal discography at https://ai-purplemaple.com/music.html." }
+        {
+          "q": "Where can I estimate custom music commission pricing?",
+          "a": "Use the live interactive commission calculator at https://quote.ai-purplemaple.com/ or listen to Purple Maple's vocal discography at https://ai-purplemaple.com/music.html."
+        }
       ]
     },
     "not_found": {
@@ -262,35 +328,635 @@
     }
   },
   "tracks": {
-    "pm-01-crimson-blade": { "title": "Crimson Blade Skirmish", "subtitle": "Fast electric guitar & solo violin JRPG battle", "scene_fit": "Standard random encounters, tournament duels, first-arc boss prep", "mood_tags": ["heroic", "fast", "guitar", "jrpg"] },
-    "pm-02-astral-vanguard": { "title": "Astral Vanguard Rush", "subtitle": "Sparkling synth arpeggios & soaring anime strings", "scene_fit": "Sky-island battles, party combo chains, upbeat adventure combat", "mood_tags": ["bright", "energetic", "strings", "anime"] },
-    "pm-03-scarlet-oath": { "title": "Scarlet Oath Overdrive", "subtitle": "Flagship symphonic rock twin-guitar battle anthem", "scene_fit": "Mid-game rival showdown, story climax battle, anime OP energy", "mood_tags": ["epic", "symphonic-rock", "rival", "flagship"] },
-    "pm-04-cathedral-of-embers": { "title": "Cathedral of Embers", "subtitle": "Pipe organ & heavy symphonic metal boss loop", "scene_fit": "Demon castle gatekeeper, cursed knight encounter, gothic arena", "mood_tags": ["gothic", "organ", "dark", "boss"] },
-    "pm-05-eclipse-monarch": { "title": "Eclipse Monarch Phase II", "subtitle": "Harpsichord & neoclassical metal high-speed boss", "scene_fit": "Enraged Phase II transformation, bullet-hell boss rush", "mood_tags": ["intense", "neoclassical", "harpsichord", "fast"] },
-    "pm-06-purgatory-requiem": { "title": "Purgatory Castle Requiem", "subtitle": "Flagship grand gothic metal & baroque violin climax", "scene_fit": "Final demon lord encounter, crimson moon cathedral finale", "mood_tags": ["grand", "gothic-metal", "climax", "flagship"] },
-    "pm-07-steel-valkyrie": { "title": "Steel Valkyrie Sortie", "subtitle": "Heroic super-robot brass fanfare & metal riff", "scene_fit": "Mecha launch sequence, tactical SRPG player phase", "mood_tags": ["mecha", "brass", "heroic", "srpg"] },
-    "pm-08-orbital-interceptor": { "title": "Orbital Interceptor", "subtitle": "Pulsing analog synth bass & space combat groove", "scene_fit": "Zero-gravity dogfight, colony defense shooter stage", "mood_tags": ["sci-fi", "space", "synth", "action"] },
-    "pm-09-starlight-frame": { "title": "Starlight Frame Ignition", "subtitle": "Flagship super-robot climax brass & shred guitar", "scene_fit": "Final combination attack, ace pilot awakening battle", "mood_tags": ["fiery", "mecha", "climax", "flagship"] },
-    "pm-10-neon-expressway": { "title": "Neon Expressway 2099", "subtitle": "Midnight cyberpunk highway synthwave loop", "scene_fit": "Night district hub, futuristic racing menu, neon patrol", "mood_tags": ["cyberpunk", "synthwave", "night", "groovy"] },
-    "pm-11-protocol-breach": { "title": "Protocol Breach Sector 7", "subtitle": "Tight acid synth bass & stealth hacking breakbeat", "scene_fit": "Corporate tower infiltration, terminal puzzle timer", "mood_tags": ["stealth", "hacking", "electronic", "tense"] },
-    "pm-12-midnight-overpass": { "title": "Midnight Overpass Mirage", "subtitle": "Flagship Japanese city pop meets neon synthwave", "scene_fit": "Rainy rooftop dialogue, late-night coding stream, stylish hub", "mood_tags": ["city-pop", "stylish", "midnight", "flagship"] },
-    "pm-13-sakura-blade-dance": { "title": "Sakura Blade Dance", "subtitle": "Rapid koto, shamisen & taiko electronic rock", "scene_fit": "Moonlit samurai duel, yokai festival combat stage", "mood_tags": ["wagakki", "koto", "fast", "battle"] },
-    "pm-14-lantern-shrine-mist": { "title": "Lantern Shrine in Mist", "subtitle": "Serene koto, shakuhachi flute & evening chimes", "scene_fit": "Mountain shrine exploration, spirit realm dialogue", "mood_tags": ["tranquil", "shrine", "flute", "dialogue-safe"] },
-    "pm-15-thousand-petals-storm": { "title": "Thousand Petals Storm", "subtitle": "Flagship tsugaru shamisen & symphonic rock flurry", "scene_fit": "Cherry-blossom swordmaster boss, shrine defense finale", "mood_tags": ["wagakki", "symphonic", "sakura", "flagship"] },
-    "pm-16-windmill-harbor": { "title": "Windmill Harbor Morning", "subtitle": "Bright acoustic guitar & wooden flute village loop", "scene_fit": "Starting coastal town, guild quest board, sunny overworld", "mood_tags": ["cozy", "acoustic", "village", "bright"] },
-    "pm-17-adventurers-hearth": { "title": "Adventurer's Hearth Waltz", "subtitle": "Lively 3/4 accordion, fiddle & lute tavern waltz", "scene_fit": "Fantasy inn rest menu, potion shop, lively guild hall", "mood_tags": ["waltz", "tavern", "warm", "cozy"] },
-    "pm-18-skyport-promenade": { "title": "Skyport Grand Promenade", "subtitle": "Flagship bright orchestral royal capital soundtrack", "scene_fit": "Airship capital arrival, grand fantasy bazaar exploration", "mood_tags": ["orchestral", "capital", "uplifting", "flagship"] },
-    "pm-19-afterschool-sunbeam": { "title": "Afterschool Sunbeam", "subtitle": "Warm acoustic piano & light marimba daily loop", "scene_fit": "School clubroom chat, gentle visual novel afternoon", "mood_tags": ["daily", "piano", "warm", "school"] },
-    "pm-20-pastel-tea-stream": { "title": "Pastel Tea Standby", "subtitle": "Bouncy Rhodes piano & glockenspiel kawaii pop", "scene_fit": "VTuber chat standby, cute crafting menu, cafe minigame", "mood_tags": ["kawaii", "vtuber", "lofi", "cheerful"] },
-    "pm-21-cat-ear-cafe": { "title": "Cat-Ear Cafe Afternoon", "subtitle": "Flagship Shibuya-kei jazz-pop piano & vibraphone", "scene_fit": "Date route highlight, bustling maid cafe, stylish stream intro", "mood_tags": ["shibuya-kei", "jazz-pop", "sunny", "flagship"] },
-    "pm-22-raindrops-on-glass": { "title": "Raindrops on Classroom Glass", "subtitle": "Bittersweet solo grand piano & gentle cello ballad", "scene_fit": "Rainy bus stop farewell, quiet character backstory", "mood_tags": ["bittersweet", "piano", "rain", "emotional"] },
-    "pm-23-musicbox-horizon": { "title": "Musicbox Over the Horizon", "subtitle": "Crystalline celesta music box & warm strings", "scene_fit": "Starry rooftop promise, tender memory flashback", "mood_tags": ["musicbox", "starry", "hopeful", "gentle"] },
-    "pm-24-azure-starfall": { "title": "Azure Starfall Promise", "subtitle": "Flagship sweeping anime drama piano & orchestra", "scene_fit": "True-ending confession, emotional epilogue credits", "mood_tags": ["climax", "orchestral", "moving", "flagship"] },
-    "pm-25-pixel-hero-dash": { "title": "Pixel Hero Dash", "subtitle": "Catchy 8-bit Famicom pulse-wave adventure stage", "scene_fit": "Green-hills pixel platformer, retro hero overworld", "mood_tags": ["8-bit", "chiptune", "upbeat", "retro"] },
-    "pm-26-dungeon-bit-crawler": { "title": "Dungeon Bit Crawler", "subtitle": "16-bit SNES FM bass & rapid roguelike battle", "scene_fit": "Procedural pixel dungeon, retro tactical skirmish", "mood_tags": ["16-bit", "roguelike", "dungeon", "retro"] },
-    "pm-27-hyper-arcade-valkyrie": { "title": "Hyper Arcade Valkyrie", "subtitle": "Flagship 8-bit square wave + electric guitar boss", "scene_fit": "Arcade bullet-hell boss, retro speedrun final stage", "mood_tags": ["chiptune-rock", "arcade", "fast", "flagship"] },
-    "pm-28-clockwork-alibi": { "title": "Clockwork Alibi Investigation", "subtitle": "Ticking percussion, upright bass & detective Rhodes", "scene_fit": "Crime-scene evidence hunt, deduction puzzle screen", "mood_tags": ["mystery", "detective", "curious", "vn"] },
-    "pm-29-labyrinth-whisper": { "title": "Labyrinth of Echoes", "subtitle": "Deep cello drone, sparse piano & eerie chimes", "scene_fit": "Ancient subterranean ruins, suspenseful corridor search", "mood_tags": ["suspense", "dungeon", "ambient", "dark"] },
-    "pm-30-aurora-title-overture": { "title": "Aurora Crown Title Screen", "subtitle": "Flagship shimmering harp, noble horn & strings overture", "scene_fit": "Main title screen, save-file select, grand world map", "mood_tags": ["title-screen", "noble", "fantasy", "flagship"] }
+    "pm-01-crimson-blade": {
+      "title": "Crimson Blade Skirmish",
+      "subtitle": "Fast electric guitar & solo violin JRPG battle",
+      "scene_fit": "Standard random encounters, tournament duels, first-arc boss prep",
+      "mood_tags": [
+        "heroic",
+        "fast",
+        "guitar",
+        "jrpg"
+      ]
+    },
+    "pm-02-astral-vanguard": {
+      "title": "Astral Vanguard Rush",
+      "subtitle": "Sparkling synth arpeggios & soaring anime strings",
+      "scene_fit": "Sky-island battles, party combo chains, upbeat adventure combat",
+      "mood_tags": [
+        "bright",
+        "energetic",
+        "strings",
+        "anime"
+      ]
+    },
+    "pm-03-scarlet-oath": {
+      "title": "Scarlet Oath Overdrive",
+      "subtitle": "Flagship symphonic rock twin-guitar battle anthem",
+      "scene_fit": "Mid-game rival showdown, story climax battle, anime OP energy",
+      "mood_tags": [
+        "epic",
+        "symphonic-rock",
+        "rival",
+        "flagship"
+      ]
+    },
+    "pm-04-cathedral-of-embers": {
+      "title": "Cathedral of Embers",
+      "subtitle": "Pipe organ & heavy symphonic metal boss loop",
+      "scene_fit": "Demon castle gatekeeper, cursed knight encounter, gothic arena",
+      "mood_tags": [
+        "gothic",
+        "organ",
+        "dark",
+        "boss"
+      ]
+    },
+    "pm-05-eclipse-monarch": {
+      "title": "Eclipse Monarch Phase II",
+      "subtitle": "Harpsichord & neoclassical metal high-speed boss",
+      "scene_fit": "Enraged Phase II transformation, bullet-hell boss rush",
+      "mood_tags": [
+        "intense",
+        "neoclassical",
+        "harpsichord",
+        "fast"
+      ]
+    },
+    "pm-06-purgatory-requiem": {
+      "title": "Purgatory Castle Requiem",
+      "subtitle": "Flagship grand gothic metal & baroque violin climax",
+      "scene_fit": "Final demon lord encounter, crimson moon cathedral finale",
+      "mood_tags": [
+        "grand",
+        "gothic-metal",
+        "climax",
+        "flagship"
+      ]
+    },
+    "pm-07-steel-valkyrie": {
+      "title": "Steel Valkyrie Sortie",
+      "subtitle": "Heroic super-robot brass fanfare & metal riff",
+      "scene_fit": "Mecha launch sequence, tactical SRPG player phase",
+      "mood_tags": [
+        "mecha",
+        "brass",
+        "heroic",
+        "srpg"
+      ]
+    },
+    "pm-08-orbital-interceptor": {
+      "title": "Orbital Interceptor",
+      "subtitle": "Pulsing analog synth bass & space combat groove",
+      "scene_fit": "Zero-gravity dogfight, colony defense shooter stage",
+      "mood_tags": [
+        "sci-fi",
+        "space",
+        "synth",
+        "action"
+      ]
+    },
+    "pm-09-starlight-frame": {
+      "title": "Starlight Frame Ignition",
+      "subtitle": "Flagship super-robot climax brass & shred guitar",
+      "scene_fit": "Final combination attack, ace pilot awakening battle",
+      "mood_tags": [
+        "fiery",
+        "mecha",
+        "climax",
+        "flagship"
+      ]
+    },
+    "pm-10-neon-expressway": {
+      "title": "Neon Expressway 2099",
+      "subtitle": "Midnight cyberpunk highway synthwave loop",
+      "scene_fit": "Night district hub, futuristic racing menu, neon patrol",
+      "mood_tags": [
+        "cyberpunk",
+        "synthwave",
+        "night",
+        "groovy"
+      ]
+    },
+    "pm-11-protocol-breach": {
+      "title": "Protocol Breach Sector 7",
+      "subtitle": "Tight acid synth bass & stealth hacking breakbeat",
+      "scene_fit": "Corporate tower infiltration, terminal puzzle timer",
+      "mood_tags": [
+        "stealth",
+        "hacking",
+        "electronic",
+        "tense"
+      ]
+    },
+    "pm-12-midnight-overpass": {
+      "title": "Midnight Overpass Mirage",
+      "subtitle": "Flagship Japanese city pop meets neon synthwave",
+      "scene_fit": "Rainy rooftop dialogue, late-night coding stream, stylish hub",
+      "mood_tags": [
+        "city-pop",
+        "stylish",
+        "midnight",
+        "flagship"
+      ]
+    },
+    "pm-13-sakura-blade-dance": {
+      "title": "Sakura Blade Dance",
+      "subtitle": "Rapid koto, shamisen & taiko electronic rock",
+      "scene_fit": "Moonlit samurai duel, yokai festival combat stage",
+      "mood_tags": [
+        "wagakki",
+        "koto",
+        "fast",
+        "battle"
+      ]
+    },
+    "pm-14-lantern-shrine-mist": {
+      "title": "Lantern Shrine in Mist",
+      "subtitle": "Serene koto, shakuhachi flute & evening chimes",
+      "scene_fit": "Mountain shrine exploration, spirit realm dialogue",
+      "mood_tags": [
+        "tranquil",
+        "shrine",
+        "flute",
+        "dialogue-safe"
+      ]
+    },
+    "pm-15-thousand-petals-storm": {
+      "title": "Thousand Petals Storm",
+      "subtitle": "Flagship tsugaru shamisen & symphonic rock flurry",
+      "scene_fit": "Cherry-blossom swordmaster boss, shrine defense finale",
+      "mood_tags": [
+        "wagakki",
+        "symphonic",
+        "sakura",
+        "flagship"
+      ]
+    },
+    "pm-16-windmill-harbor": {
+      "title": "Windmill Harbor Morning",
+      "subtitle": "Bright acoustic guitar & wooden flute village loop",
+      "scene_fit": "Starting coastal town, guild quest board, sunny overworld",
+      "mood_tags": [
+        "cozy",
+        "acoustic",
+        "village",
+        "bright"
+      ]
+    },
+    "pm-17-adventurers-hearth": {
+      "title": "Adventurer's Hearth Waltz",
+      "subtitle": "Lively 3/4 accordion, fiddle & lute tavern waltz",
+      "scene_fit": "Fantasy inn rest menu, potion shop, lively guild hall",
+      "mood_tags": [
+        "waltz",
+        "tavern",
+        "warm",
+        "cozy"
+      ]
+    },
+    "pm-18-skyport-promenade": {
+      "title": "Skyport Grand Promenade",
+      "subtitle": "Flagship bright orchestral royal capital soundtrack",
+      "scene_fit": "Airship capital arrival, grand fantasy bazaar exploration",
+      "mood_tags": [
+        "orchestral",
+        "capital",
+        "uplifting",
+        "flagship"
+      ]
+    },
+    "pm-19-afterschool-sunbeam": {
+      "title": "Afterschool Sunbeam",
+      "subtitle": "Warm acoustic piano & light marimba daily loop",
+      "scene_fit": "School clubroom chat, gentle visual novel afternoon",
+      "mood_tags": [
+        "daily",
+        "piano",
+        "warm",
+        "school"
+      ]
+    },
+    "pm-20-pastel-tea-stream": {
+      "title": "Pastel Tea Standby",
+      "subtitle": "Bouncy Rhodes piano & glockenspiel kawaii pop",
+      "scene_fit": "VTuber chat standby, cute crafting menu, cafe minigame",
+      "mood_tags": [
+        "kawaii",
+        "vtuber",
+        "lofi",
+        "cheerful"
+      ]
+    },
+    "pm-21-cat-ear-cafe": {
+      "title": "Cat-Ear Cafe Afternoon",
+      "subtitle": "Flagship Shibuya-kei jazz-pop piano & vibraphone",
+      "scene_fit": "Date route highlight, bustling maid cafe, stylish stream intro",
+      "mood_tags": [
+        "shibuya-kei",
+        "jazz-pop",
+        "sunny",
+        "flagship"
+      ]
+    },
+    "pm-22-raindrops-on-glass": {
+      "title": "Raindrops on Classroom Glass",
+      "subtitle": "Bittersweet solo grand piano & gentle cello ballad",
+      "scene_fit": "Rainy bus stop farewell, quiet character backstory",
+      "mood_tags": [
+        "bittersweet",
+        "piano",
+        "rain",
+        "emotional"
+      ]
+    },
+    "pm-23-musicbox-horizon": {
+      "title": "Musicbox Over the Horizon",
+      "subtitle": "Crystalline celesta music box & warm strings",
+      "scene_fit": "Starry rooftop promise, tender memory flashback",
+      "mood_tags": [
+        "musicbox",
+        "starry",
+        "hopeful",
+        "gentle"
+      ]
+    },
+    "pm-24-azure-starfall": {
+      "title": "Azure Starfall Promise",
+      "subtitle": "Flagship sweeping anime drama piano & orchestra",
+      "scene_fit": "True-ending confession, emotional epilogue credits",
+      "mood_tags": [
+        "climax",
+        "orchestral",
+        "moving",
+        "flagship"
+      ]
+    },
+    "pm-25-pixel-hero-dash": {
+      "title": "Pixel Hero Dash",
+      "subtitle": "Catchy 8-bit Famicom pulse-wave adventure stage",
+      "scene_fit": "Green-hills pixel platformer, retro hero overworld",
+      "mood_tags": [
+        "8-bit",
+        "chiptune",
+        "upbeat",
+        "retro"
+      ]
+    },
+    "pm-26-dungeon-bit-crawler": {
+      "title": "Dungeon Bit Crawler",
+      "subtitle": "16-bit SNES FM bass & rapid roguelike battle",
+      "scene_fit": "Procedural pixel dungeon, retro tactical skirmish",
+      "mood_tags": [
+        "16-bit",
+        "roguelike",
+        "dungeon",
+        "retro"
+      ]
+    },
+    "pm-27-hyper-arcade-valkyrie": {
+      "title": "Hyper Arcade Valkyrie",
+      "subtitle": "Flagship 8-bit square wave + electric guitar boss",
+      "scene_fit": "Arcade bullet-hell boss, retro speedrun final stage",
+      "mood_tags": [
+        "chiptune-rock",
+        "arcade",
+        "fast",
+        "flagship"
+      ]
+    },
+    "pm-28-clockwork-alibi": {
+      "title": "Clockwork Alibi Investigation",
+      "subtitle": "Ticking percussion, upright bass & detective Rhodes",
+      "scene_fit": "Crime-scene evidence hunt, deduction puzzle screen",
+      "mood_tags": [
+        "mystery",
+        "detective",
+        "curious",
+        "vn"
+      ]
+    },
+    "pm-29-labyrinth-whisper": {
+      "title": "Labyrinth of Echoes",
+      "subtitle": "Deep cello drone, sparse piano & eerie chimes",
+      "scene_fit": "Ancient subterranean ruins, suspenseful corridor search",
+      "mood_tags": [
+        "suspense",
+        "dungeon",
+        "ambient",
+        "dark"
+      ]
+    },
+    "pm-30-aurora-title-overture": {
+      "title": "Aurora Crown Title Screen",
+      "subtitle": "Flagship shimmering harp, noble horn & strings overture",
+      "scene_fit": "Main title screen, save-file select, grand world map",
+      "mood_tags": [
+        "title-screen",
+        "noble",
+        "fantasy",
+        "flagship"
+      ]
+    },
+    "pm-31-silver-horizon-charge": {
+      "title": "Silver Horizon Charge",
+      "subtitle": "Acoustic-electric guitar & Celtic anime violin clash",
+      "scene_fit": "Field ambush, plains skirmish, tactical encounter",
+      "mood_tags": [
+        "JRPG",
+        "Violin",
+        "Heroic"
+      ]
+    },
+    "pm-32-lightning-combo-rush": {
+      "title": "Lightning Combo Rush",
+      "subtitle": "Slap bass & razor guitar action-RPG combo groove",
+      "scene_fit": "Action RPG combos, arena waves, stylish combat",
+      "mood_tags": [
+        "Action RPG",
+        "Stylish",
+        "Fast"
+      ]
+    },
+    "pm-33-valkyrie-blade-anthem": {
+      "title": "Valkyrie Blade Anthem",
+      "subtitle": "Flagship symphonic dual-violin & brass battle anthem",
+      "scene_fit": "Mid-boss showdown, rival duel, turning-point battle",
+      "mood_tags": [
+        "Flagship",
+        "Symphonic",
+        "Battle"
+      ]
+    },
+    "pm-34-obsidian-throne-duel": {
+      "title": "Obsidian Throne Duel",
+      "subtitle": "Gothic pipe organ & crushing metal guardian theme",
+      "scene_fit": "Castle guardian, dark knight duel, cursed hall",
+      "mood_tags": [
+        "Gothic",
+        "Boss",
+        "Metal"
+      ]
+    },
+    "pm-35-crimson-moon-judgment": {
+      "title": "Crimson Moon Judgment",
+      "subtitle": "Baroque harpsichord & blazing neoclassical shred",
+      "scene_fit": "Demon lord phase 2, crimson eclipse raid",
+      "mood_tags": [
+        "Harpsichord",
+        "Boss",
+        "Intense"
+      ]
+    },
+    "pm-36-seraphim-apocalypse": {
+      "title": "Seraphim Apocalypse",
+      "subtitle": "Flagship full orchestra, organ & violin-guitar duel",
+      "scene_fit": "True final boss, heaven-shattering finale",
+      "mood_tags": [
+        "Flagship",
+        "Final Boss",
+        "Orchestral"
+      ]
+    },
+    "pm-37-aegis-hangar-launch": {
+      "title": "Aegis Hangar Launch",
+      "subtitle": "Heroic brass fanfare & military SRPG sortie drive",
+      "scene_fit": "Mecha launch deck, SRPG player phase, hangar sortie",
+      "mood_tags": [
+        "Mecha",
+        "SRPG",
+        "Brass"
+      ]
+    },
+    "pm-38-hyperion-boost-raid": {
+      "title": "Hyperion Boost Raid",
+      "subtitle": "Supersonic analog synth & breakbeat space combat",
+      "scene_fit": "Orbital dogfight, high-speed mecha chase, shmup",
+      "mood_tags": [
+        "Sci-Fi",
+        "Mecha",
+        "High-Speed"
+      ]
+    },
+    "pm-39-crimson-giga-breaker": {
+      "title": "Crimson Giga Breaker",
+      "subtitle": "Flagship super-robot brass & twin-guitar climax",
+      "scene_fit": "Ultimate finisher attack, ace pilot awakening",
+      "mood_tags": [
+        "Flagship",
+        "Super Robot",
+        "Anthem"
+      ]
+    },
+    "pm-40-holo-district-drift": {
+      "title": "Holo District Drift",
+      "subtitle": "Warm analog synthwave & glassy electric piano hub",
+      "scene_fit": "Neon downtown hub, cyber-bar lounge, night map",
+      "mood_tags": [
+        "Cyberpunk",
+        "Synthwave",
+        "Hub"
+      ]
+    },
+    "pm-41-firewall-infiltration": {
+      "title": "Firewall Infiltration",
+      "subtitle": "Acid synth bass & crisp glitch stealth tension",
+      "scene_fit": "Hacking minigame, stealth infiltration, data heist",
+      "mood_tags": [
+        "Stealth",
+        "Hacking",
+        "Cyberpunk"
+      ]
+    },
+    "pm-42-tokyo-skyline-velvet": {
+      "title": "Tokyo Skyline Velvet",
+      "subtitle": "Flagship city-pop slap bass & midnight synthwave",
+      "scene_fit": "Night credits, stylish urban cruise, title lounge",
+      "mood_tags": [
+        "Flagship",
+        "City Pop",
+        "Neon"
+      ]
+    },
+    "pm-43-moonlit-bamboo-duel": {
+      "title": "Moonlit Bamboo Duel",
+      "subtitle": "Crisp tsugaru shamisen, shakuhachi & taiko duel",
+      "scene_fit": "Samurai swordfight, bamboo forest ambush, ninja boss",
+      "mood_tags": [
+        "Wagakki",
+        "Samurai",
+        "Taiko"
+      ]
+    },
+    "pm-44-maple-hot-spring-dusk": {
+      "title": "Maple Hot Spring Dusk",
+      "subtitle": "Warm koto arpeggios, shinobue flute & wind chimes",
+      "scene_fit": "Hot spring inn, autumn shrine, peaceful rest scene",
+      "mood_tags": [
+        "Wagakki",
+        "Tranquil",
+        "Dialogue Safe"
+      ]
+    },
+    "pm-45-kitsune-festival-overdrive": {
+      "title": "Kitsune Festival Overdrive",
+      "subtitle": "Flagship koto-shamisen rock & thunderous taiko",
+      "scene_fit": "Shrine guardian boss, spirit festival climax",
+      "mood_tags": [
+        "Flagship",
+        "Wagakki",
+        "Festival"
+      ]
+    },
+    "pm-46-cobblestone-bazaar": {
+      "title": "Cobblestone Bazaar",
+      "subtitle": "Bouncy acoustic guitar, mandolin & wooden recorder",
+      "scene_fit": "Item shop, blacksmith, bustling fantasy market",
+      "mood_tags": [
+        "Town",
+        "Shop",
+        "Cozy"
+      ]
+    },
+    "pm-47-lantern-guild-evening": {
+      "title": "Lantern Guild Evening",
+      "subtitle": "3/4 cozy accordion, Celtic fiddle & harp tavern waltz",
+      "scene_fit": "Evening guild hall, quest board, inn hearth",
+      "mood_tags": [
+        "Tavern",
+        "Waltz",
+        "Cozy"
+      ]
+    },
+    "pm-48-emerald-citadel-march": {
+      "title": "Emerald Citadel March",
+      "subtitle": "Flagship sunlit harp, oboe & buoyant royal orchestra",
+      "scene_fit": "Royal capital plaza, festival parade, guild castle",
+      "mood_tags": [
+        "Flagship",
+        "Capital",
+        "Bright"
+      ]
+    },
+    "pm-49-rooftop-bento-breeze": {
+      "title": "Rooftop Bento Breeze",
+      "subtitle": "Bright upright piano & gentle acoustic guitar lunch",
+      "scene_fit": "School rooftop chat, slice-of-life VN daytime",
+      "mood_tags": [
+        "Visual Novel",
+        "School",
+        "Warm"
+      ]
+    },
+    "pm-50-berry-soda-loading": {
+      "title": "Berry Soda Loading",
+      "subtitle": "Bubbly electric piano, marimba & pastel lo-fi pop",
+      "scene_fit": "VTuber chat standby, cute crafting & loading screen",
+      "mood_tags": [
+        "VTuber",
+        "Kawaii",
+        "Lo-Fi"
+      ]
+    },
+    "pm-51-ribbon-boutique-swing": {
+      "title": "Ribbon Boutique Swing",
+      "subtitle": "Flagship Shibuya-kei jazz piano & pizzicato bounce",
+      "scene_fit": "Dress-up menu, stylish anime shop, dating sim",
+      "mood_tags": [
+        "Flagship",
+        "Shibuya-kei",
+        "Cute"
+      ]
+    },
+    "pm-52-sunset-station-goodbye": {
+      "title": "Sunset Station Goodbye",
+      "subtitle": "Tender grand piano & warm melancholic cello ballad",
+      "scene_fit": "Twilight farewell, bittersweet VN turning point",
+      "mood_tags": [
+        "Emotional",
+        "Piano",
+        "Bittersweet"
+      ]
+    },
+    "pm-53-snowfall-letterbox": {
+      "title": "Snowfall Letterbox",
+      "subtitle": "Sparkling celesta music box, felt piano & soft strings",
+      "scene_fit": "Winter confession, nostalgic memory flashback",
+      "mood_tags": [
+        "Winter",
+        "Celesta",
+        "Touching"
+      ]
+    },
+    "pm-54-crimson-petals-epilogue": {
+      "title": "Crimson Petals Epilogue",
+      "subtitle": "Flagship grand piano, weeping solo violin & strings",
+      "scene_fit": "True ending credits, climactic reunion scene",
+      "mood_tags": [
+        "Flagship",
+        "Ending",
+        "Orchestral"
+      ]
+    },
+    "pm-55-sky-island-8bit": {
+      "title": "Sky Island 8-Bit",
+      "subtitle": "Cheerful NES square-wave harmony & bouncy triangle",
+      "scene_fit": "Pixel platformer cloud stage, retro mini-game",
+      "mood_tags": [
+        "8-Bit",
+        "Platformer",
+        "Bright"
+      ]
+    },
+    "pm-56-cyber-castle-16bit": {
+      "title": "Cyber Castle 16-Bit",
+      "subtitle": "Punchy FM slap bass, retro brass & chip arpeggios",
+      "scene_fit": "16-bit fortress level, metroidvania action stage",
+      "mood_tags": [
+        "16-Bit",
+        "FM Synth",
+        "Action"
+      ]
+    },
+    "pm-57-starlight-bullet-hell": {
+      "title": "Starlight Bullet Hell",
+      "subtitle": "Flagship blazing square-wave, piano & rock shmup",
+      "scene_fit": "Danmaku boss phase, arcade extra stage finale",
+      "mood_tags": [
+        "Flagship",
+        "Bullet Hell",
+        "Chiptune"
+      ]
+    },
+    "pm-58-velvet-clue-deduction": {
+      "title": "Velvet Clue Deduction",
+      "subtitle": "Muted upright bass, pizzicato & Rhodes logic pulse",
+      "scene_fit": "Detective courtroom, clue board, mystery dialogue",
+      "mood_tags": [
+        "Mystery",
+        "Detective",
+        "Dialogue Safe"
+      ]
+    },
+    "pm-59-sunken-catacomb-pulse": {
+      "title": "Sunken Catacomb Pulse",
+      "subtitle": "Resonant contrabass drone, glassy chimes & echo piano",
+      "scene_fit": "Ancient sunken ruin, tense stealth dungeon",
+      "mood_tags": [
+        "Dungeon",
+        "Dark",
+        "Ambient"
+      ]
+    },
+    "pm-60-celestial-save-sanctuary": {
+      "title": "Celestial Save Sanctuary",
+      "subtitle": "Flagship concert harp, noble horn & celesta sanctuary",
+      "scene_fit": "Title screen, astral save point, world map select",
+      "mood_tags": [
+        "Flagship",
+        "Title Screen",
+        "Save Room"
+      ]
+    }
   }
 }

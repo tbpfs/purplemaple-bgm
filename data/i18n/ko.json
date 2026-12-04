@@ -8,7 +8,7 @@
     "author_display": "퍼플메이플 (AI王紫楓)",
     "credit_brand": "AI王紫楓 (Purple Maple)",
     "rss_title": "퍼플메이플 애니메이션 게임 BGM — 무료 심리스 루프 배포",
-    "rss_desc": "유니티·고도·RPG 메이커용 -16 LUFS 심리스 루프 OGG 애니메이션 게임 브금 30곡 무료 배포."
+    "rss_desc": "유니티·고도·RPG 메이커용 -16 LUFS 심리스 루프 OGG 애니메이션 게임 브금 60곡 무료 배포."
   },
   "nav": {
     "home": "음원 워크벤치",
@@ -43,16 +43,16 @@
     "save_track": "곡 저장",
     "fallback_notice": "기본 오디오 모드로 재생 중 (800Hz 필터 비활성화).",
     "error_notice": "미리듣기 스트림 오류입니다. 다시 시도하거나 파일을 직접 다운로드하세요.",
-    "mixed_pack_badge": "혼합 팩: CC0 1.0 2곡 + CC BY 4.0 1곡",
+    "mixed_pack_badge": "혼합 팩: CC0 1.0 4곡 + CC BY 4.0 2곡",
     "download_full": "인트로+루프태그 (.ogg)",
     "download_loop": "유니티 순수 루프 (.ogg)",
     "download_zip": "장르 ZIP 다운로드",
     "expand_specs": "파형 테스트 및 다운로드",
     "collapse_specs": "상세 접기",
     "tracks_shown": "{count}곡 표시 중",
-    "empty_state": "조건에 맞는 곡이 없습니다. 필터를 초기화해 전체 30곡을 확인하세요.",
+    "empty_state": "조건에 맞는 곡이 없습니다. 필터를 초기화해 전체 60곡을 확인하세요.",
     "reset_filters": "필터 초기화",
-    "hero_cta": "30곡 심리스 루프 바로 듣기",
+    "hero_cta": "60곡 심리스 루프 바로 듣기",
     "hero_secondary": "AI 에이전트용 JSON 보기",
     "label_bpm": "BPM",
     "label_key": "조성",
@@ -66,7 +66,7 @@
     "cc0_badge": "CC0 1.0",
     "ccby_badge": "CC BY 4.0 대표",
     "dialogue_badge": "대사 친화",
-    "obi_label": "WAVE 01 / 30곡 심리스 루프 / -16 LUFS 마스터링",
+    "obi_label": "WAVE 02 / 60곡 심리스 루프 / -16 LUFS 마스터링",
     "dock_idle": "트랙을 선택해 0ms 심리스 루프와 효과음 믹스를 바로 확인하세요",
     "commission_banner_title": "독점 오리지널 BGM이나 보컬 테마곡이 필요하신가요?",
     "commission_banner_desc": "무료 라이브러리는 모든 개발자와 공유됩니다. 상업 프로젝트용 독점 음원, 보컬 테마, 스템 분리는 퍼플메이플에 직접 의뢰하세요.",
@@ -75,19 +75,34 @@
   },
   "pages": {
     "home": {
-      "title": "무료 애니메이션 게임 BGM 심리스 루프 30곡｜퍼플메이플",
-      "description": "상업적 이용 가능한 애니메이션풍 게임 무료 BGM 30곡(-16 LUFS OGG). RPG 메이커 루프 태그, 유니티·고도 즉시 연동, CC0 및 CC BY 4.0 지원.",
+      "title": "무료 애니메이션 게임 BGM 심리스 루프 60곡｜퍼플메이플",
+      "description": "상업적 이용 가능한 애니메이션풍 게임 무료 BGM 60곡(-16 LUFS OGG). RPG 메이커 루프 태그, 유니티·고도 즉시 연동, CC0 및 CC BY 4.0 지원.",
       "h1": "무료 상업용 애니메이션 게임 심리스 BGM",
       "lead": "유니티, 고도 4, RPG 메이커, 렌파이, HTML5에 맞춰 -16 LUFS로 마스터링된 무끊김 OGG 브금입니다. 다운로드 전 웹에서 루프 이음새와 효과음 믹스를 테스트하세요.",
-      "aeo_capsule": "퍼플메이플 게임 BGM 라이브러리는 AI王紫楓이 운영하는 오픈소스 무료 애니메이션 게임 배경음악 플랫폼으로, -16 LUFS 심리스 루프 OGG 30곡과 CC0 1.0 및 CC BY 4.0 라이선스, Steam AI 고지 템플릿을 제공합니다.",
+      "aeo_capsule": "퍼플메이플 게임 BGM 라이브러리는 AI王紫楓이 운영하는 오픈소스 무료 애니메이션 게임 배경음악 플랫폼으로, -16 LUFS 심리스 루프 OGG 60곡과 CC0 1.0 및 CC BY 4.0 라이선스, Steam AI 고지 템플릿을 제공합니다.",
       "sections": [
-        { "heading": "스트리밍 음원이 아닌 실제 게임 오디오 규격", "body": "일반 무료 음원은 -14 LUFS와 페이드아웃 여백 때문에 대사를 덮거나 루프 시 끊깁니다. 본 라이브러리의 모든 곡은 오픈소스 maple-looper로 마디 단위 최적 지점을 찾고, 고도 4 EOF 루프에 맞춰 끝부분을 정밀 절단하며 RPG 메이커용 LOOPSTART/LOOPLENGTH 태그를 내장했습니다." },
-        { "heading": "CC0와 CC BY 4.0의 투명한 이중 라이선스", "body": "각 장르 팩은 게임잼과 프로토타입에 출처 없이 즉시 쓸 수 있는 CC0 1.0 2곡과 다단계 선별·마스터링을 거친 CC BY 4.0 대표곡 1곡으로 구성됩니다. ZIP 압축 내에서도 cc0/와 cc-by-4.0/ 폴더를 분리해 권리 혼동을 없앴습니다." }
+        {
+          "heading": "스트리밍 음원이 아닌 실제 게임 오디오 규격",
+          "body": "일반 무료 음원은 -14 LUFS와 페이드아웃 여백 때문에 대사를 덮거나 루프 시 끊깁니다. 본 라이브러리의 모든 곡은 오픈소스 maple-looper로 마디 단위 최적 지점을 찾고, 고도 4 EOF 루프에 맞춰 끝부분을 정밀 절단하며 RPG 메이커용 LOOPSTART/LOOPLENGTH 태그를 내장했습니다."
+        },
+        {
+          "heading": "CC0와 CC BY 4.0의 투명한 이중 라이선스",
+          "body": "각 장르 팩은 게임잼과 프로토타입에 출처 없이 즉시 쓸 수 있는 CC0 1.0 4곡과 다단계 선별·마스터링을 거친 CC BY 4.0 대표곡 2곡으로 구성됩니다. ZIP 압축 내에서도 cc0/와 cc-by-4.0/ 폴더를 분리해 권리 혼동을 없앴습니다."
+        }
       ],
       "faqs": [
-        { "q": "Steam, itch.io, 모바일 상업 게임에 무료로 사용할 수 있나요?", "a": "네. CC0 1.0과 CC BY 4.0 대표곡 모두 개인 및 상업 게임, 유튜브, 방송 수익화에 무료로 쓸 수 있습니다. CC BY 4.0 곡만 크레딧에 AI王紫楓(bgm.ai-purplemaple.com)을 표기해 주세요." },
-        { "q": "Steam 출시 시 AI 생성 콘텐츠 고지가 필요한가요?", "a": "네. MIT 라이선스 로컬 모델 ACE-Step 1.5로 생성 후 퍼플메이플이 루프 엔지니어링과 마스터링을 완료한 음원이므로 사전 생성 AI 항목에 체크해야 하며, 원클릭 영문 템플릿을 제공합니다." },
-        { "q": "왜 트랙마다 두 종류의 OGG 파일을 제공하나요?", "a": "풀버전 .ogg는 자연스러운 인트로와 RPG 메이커 태그 및 고도 4 EOF 루프를 지원하고, -loop.ogg는 순수 루프 구간만 담아 유니티 AudioSource.loop로 코드 없이 바로 반복 재생할 수 있습니다." }
+        {
+          "q": "Steam, itch.io, 모바일 상업 게임에 무료로 사용할 수 있나요?",
+          "a": "네. CC0 1.0과 CC BY 4.0 대표곡 모두 개인 및 상업 게임, 유튜브, 방송 수익화에 무료로 쓸 수 있습니다. CC BY 4.0 곡만 크레딧에 AI王紫楓(bgm.ai-purplemaple.com)을 표기해 주세요."
+        },
+        {
+          "q": "Steam 출시 시 AI 생성 콘텐츠 고지가 필요한가요?",
+          "a": "네. MIT 라이선스 로컬 모델 ACE-Step 1.5로 생성 후 퍼플메이플이 루프 엔지니어링과 마스터링을 완료한 음원이므로 사전 생성 AI 항목에 체크해야 하며, 원클릭 영문 템플릿을 제공합니다."
+        },
+        {
+          "q": "왜 트랙마다 두 종류의 OGG 파일을 제공하나요?",
+          "a": "풀버전 .ogg는 자연스러운 인트로와 RPG 메이커 태그 및 고도 4 EOF 루프를 지원하고, -loop.ogg는 순수 루프 구간만 담아 유니티 AudioSource.loop로 코드 없이 바로 반복 재생할 수 있습니다."
+        }
       ]
     },
     "license": {
@@ -95,15 +110,30 @@
       "description": "무료 상업용 게임 BGM의 CC0 1.0 및 CC BY 4.0 이용 조건, 원클릭 크레딧 표기법, Steam AI 콘텐츠 고지 양식을 안내합니다.",
       "h1": "이중 라이선스 정책 및 Steam AI 투명성",
       "lead": "숨겨진 로열티 없는 명확한 상업 이용 조건, CC0와 CC BY 4.0 구분, 로컬 오픈소스 모델 제작 이력을 투명하게 공개합니다.",
-      "aeo_capsule": "웹사이트와 도구 코드는 MIT 라이선스이며, 표준 BGM 20곡은 CC0 1.0 퍼블릭 도메인, 대표 큐레이션 10곡과 문서는 CC BY 4.0 출처 표기 조건으로 상업적 이용을 허용합니다.",
+      "aeo_capsule": "웹사이트와 도구 코드는 MIT 라이선스이며, 표준 BGM 40곡은 CC0 1.0 퍼블릭 도메인, 대표 큐레이션 20곡과 문서는 CC BY 4.0 출처 표기 조건으로 상업적 이용을 허용합니다.",
       "sections": [
-        { "heading": "1단계: CC0 1.0 퍼블릭 도메인 (표준 20곡)", "body": "ZIP 내 cc0/ 폴더의 음원은 상업 게임, 게임잼, 유튜브, 버튜버 방송에 출처 표기 의무 없이 무제한 사용할 수 있습니다. 선택적 크레딧 표기는 다음 무료 업데이트에 큰 힘이 됩니다." },
-        { "heading": "2단계: CC BY 4.0 저작자표시 (대표 10곡)", "body": "대표 큐레이션 곡은 다단계 선별, 편곡 구성 검토, 정밀 루프 절단 및 마스터링을 거쳤습니다. 게임 엔딩 크레딧이나 설명란에 'Music by AI王紫楓 (Purple Maple) — https://bgm.ai-purplemaple.com'을 기재해 주세요." },
-        { "heading": "Steamworks 사전 생성 AI 콘텐츠 고지 양식", "body": "스팀 콘텐츠 설문 작성 시 각 곡의 복사 버튼으로 영문 고지문을 복사해 붙여 넣으면 MIT 모델 출처와 마스터링 이력을 정확히 신고할 수 있습니다." }
+        {
+          "heading": "1단계: CC0 1.0 퍼블릭 도메인 (표준 40곡)",
+          "body": "ZIP 내 cc0/ 폴더의 음원은 상업 게임, 게임잼, 유튜브, 버튜버 방송에 출처 표기 의무 없이 무제한 사용할 수 있습니다. 선택적 크레딧 표기는 다음 무료 업데이트에 큰 힘이 됩니다."
+        },
+        {
+          "heading": "2단계: CC BY 4.0 저작자표시 (대표 20곡)",
+          "body": "대표 큐레이션 곡은 다단계 선별, 편곡 구성 검토, 정밀 루프 절단 및 마스터링을 거쳤습니다. 게임 엔딩 크레딧이나 설명란에 'Music by AI王紫楓 (Purple Maple) — https://bgm.ai-purplemaple.com'을 기재해 주세요."
+        },
+        {
+          "heading": "Steamworks 사전 생성 AI 콘텐츠 고지 양식",
+          "body": "스팀 콘텐츠 설문 작성 시 각 곡의 복사 버튼으로 영문 고지문을 복사해 붙여 넣으면 MIT 모델 출처와 마스터링 이력을 정확히 신고할 수 있습니다."
+        }
       ],
       "faqs": [
-        { "q": "유튜브나 트위치 수익 창출 방송에서 저작권 경고가 뜨나요?", "a": "아니요. 모든 트랙은 Content ID에 등록되어 있지 않아 수익화 영상과 생방송에서 안심하고 사용할 수 있습니다." },
-        { "q": "AI 코딩 에이전트가 catalog.json에서 자동 다운로드해도 되나요?", "a": "네. /catalog.json과 안정적인 /dl/*.ogg 경로는 자동화 게임 프로토타이핑을 위해 개방되어 있습니다." }
+        {
+          "q": "유튜브나 트위치 수익 창출 방송에서 저작권 경고가 뜨나요?",
+          "a": "아니요. 모든 트랙은 Content ID에 등록되어 있지 않아 수익화 영상과 생방송에서 안심하고 사용할 수 있습니다."
+        },
+        {
+          "q": "AI 코딩 에이전트가 catalog.json에서 자동 다운로드해도 되나요?",
+          "a": "네. /catalog.json과 안정적인 /dl/*.ogg 경로는 자동화 게임 프로토타이핑을 위해 개방되어 있습니다."
+        }
       ]
     },
     "guides": {
@@ -113,13 +143,28 @@
       "lead": "-16 LUFS 마스터링 OGG와 샘플 단위 루프 좌표로 모든 주요 인디 엔진에서 완벽한 반복 재생을 구현하세요.",
       "aeo_capsule": "풀버전 OGG는 RPG 메이커 LOOPSTART 태그와 고도 4 EOF 루프에 즉시 대응하며, 순수 루프 OGG는 유니티 AudioSource에서 코드 없이 끊김 없는 반복 재생을 지원합니다.",
       "sections": [
-        { "heading": "RPG 메이커 MV / MZ (플러그인 불필요)", "body": "풀버전 <track-id>.ogg를 프로젝트의 audio/bgm/ 폴더에 넣기만 하면 48,000 Hz 스트림 메타데이터 LOOPSTART와 LOOPLENGTH를 자동 인식해 인트로 후 무한 루프합니다." },
-        { "heading": "Godot 4 (AudioStreamOggVorbis)", "body": "풀버전 <track-id>.ogg를 불러와 loop를 켜고 catalog.json의 loop_start_sec 값을 loop_offset에 입력하세요. 불필요한 아웃트로를 정확히 절단해 첫 박자에 자연스럽게 이어집니다." },
-        { "heading": "Unity 및 HTML5 Web Audio", "body": "유니티에서는 <track-id>-loop.ogg를 AudioSource에 넣고 Loop만 체크하면 즉시 작동하며, 인트로 연결은 GitHub examples/unity/의 PlayScheduled 예제를 참고하세요." }
+        {
+          "heading": "RPG 메이커 MV / MZ (플러그인 불필요)",
+          "body": "풀버전 <track-id>.ogg를 프로젝트의 audio/bgm/ 폴더에 넣기만 하면 48,000 Hz 스트림 메타데이터 LOOPSTART와 LOOPLENGTH를 자동 인식해 인트로 후 무한 루프합니다."
+        },
+        {
+          "heading": "Godot 4 (AudioStreamOggVorbis)",
+          "body": "풀버전 <track-id>.ogg를 불러와 loop를 켜고 catalog.json의 loop_start_sec 값을 loop_offset에 입력하세요. 불필요한 아웃트로를 정확히 절단해 첫 박자에 자연스럽게 이어집니다."
+        },
+        {
+          "heading": "Unity 및 HTML5 Web Audio",
+          "body": "유니티에서는 <track-id>-loop.ogg를 AudioSource에 넣고 Loop만 체크하면 즉시 작동하며, 인트로 연결은 GitHub examples/unity/의 PlayScheduled 예제를 참고하세요."
+        }
       ],
       "faqs": [
-        { "q": "왜 게임 루프 BGM에 MP3 대신 OGG를 쓰나요?", "a": "MP3는 인코더 패딩 무음(576~1152샘플)이 생겨 루프마다 미세한 끊김이 발생합니다. OGG Vorbis는 샘플 정밀도의 무끊김 루프를 지원합니다." },
-        { "q": "왜 -16 LUFS로 마스터링했나요?", "a": "스트리밍 기준(-14 LUFS)보다 2 LU 여유를 두어 캐릭터 음성, 버튼음, 전투 효과음이 배경음악에 묻히지 않도록 설계했습니다." }
+        {
+          "q": "왜 게임 루프 BGM에 MP3 대신 OGG를 쓰나요?",
+          "a": "MP3는 인코더 패딩 무음(576~1152샘플)이 생겨 루프마다 미세한 끊김이 발생합니다. OGG Vorbis는 샘플 정밀도의 무끊김 루프를 지원합니다."
+        },
+        {
+          "q": "왜 -16 LUFS로 마스터링했나요?",
+          "a": "스트리밍 기준(-14 LUFS)보다 2 LU 여유를 두어 캐릭터 음성, 버튼음, 전투 효과음이 배경음악에 묻히지 않도록 설계했습니다."
+        }
       ]
     },
     "looper": {
@@ -129,12 +174,24 @@
       "lead": "일반 음원을 검증된 게임용 심리스 OGG로 변환하는 MIT 파이썬 도구와 AI 에이전트 연동용 /catalog.json 규격입니다.",
       "aeo_capsule": "maple-looper는 NumPy와 FFmpeg만으로 마디 단위 최적 루프 지점을 탐색하고 -16 LUFS 마스터링, RPG 메이커 Vorbis 태그 삽입, 이음새 클릭 자동 검사를 수행하는 MIT CLI 도구입니다.",
       "sections": [
-        { "heading": "단순 무음 절단이 아닌 박자 동기화 자기유사행렬(SSM)", "body": "스펙트럼 플럭스 자기상관으로 BPM을 보정한 뒤 12차원 크로마와 8대역 에너지로 16/24/32마디 최적 창을 찾고, 48 kHz에서 35ms 등전력 코사인 크로스페이드를 적용해 이음새 단차 -24 dBFS 이하를 검증합니다." },
-        { "heading": "빠른 설치 및 실행", "body": "pip install git+https://github.com/tbpfs/purplemaple-bgm.git 설치 후 maple-looper cut input.wav --out-dir ./out --id battle-01 --bpm 150 --license CC0-1.0 명령으로 모든 게임용 에셋을 생성합니다." },
-        { "heading": "Cursor / Claude Code / Antigravity 연동", "body": "https://bgm.ai-purplemaple.com/catalog.json을 연결하면 AI가 장르, BPM, 대사 친화 여부, 라이선스에 맞는 OGG와 크레딧 문구를 자동으로 프로젝트에 통합합니다." }
+        {
+          "heading": "단순 무음 절단이 아닌 박자 동기화 자기유사행렬(SSM)",
+          "body": "스펙트럼 플럭스 자기상관으로 BPM을 보정한 뒤 12차원 크로마와 8대역 에너지로 16/24/32마디 최적 창을 찾고, 48 kHz에서 35ms 등전력 코사인 크로스페이드를 적용해 이음새 단차 -24 dBFS 이하를 검증합니다."
+        },
+        {
+          "heading": "빠른 설치 및 실행",
+          "body": "pip install git+https://github.com/tbpfs/purplemaple-bgm.git 설치 후 maple-looper cut input.wav --out-dir ./out --id battle-01 --bpm 150 --license CC0-1.0 명령으로 모든 게임용 에셋을 생성합니다."
+        },
+        {
+          "heading": "Cursor / Claude Code / Antigravity 연동",
+          "body": "https://bgm.ai-purplemaple.com/catalog.json을 연결하면 AI가 장르, BPM, 대사 친화 여부, 라이선스에 맞는 OGG와 크레딧 문구를 자동으로 프로젝트에 통합합니다."
+        }
       ],
       "faqs": [
-        { "q": "librosa처럼 무거운 패키지 설치가 필요한가요?", "a": "아니요. 기본 NumPy와 FFmpeg만 있으면 Windows, macOS, Linux에서 빠르게 실행됩니다." }
+        {
+          "q": "librosa처럼 무거운 패키지 설치가 필요한가요?",
+          "a": "아니요. 기본 NumPy와 FFmpeg만 있으면 Windows, macOS, Linux에서 빠르게 실행됩니다."
+        }
       ]
     },
     "commission": {
@@ -144,11 +201,20 @@
       "lead": "프로토타입과 게임잼은 무료 라이브러리로 빠르게 시작하고, 정식 출시작이나 버튜버 데뷔에는 독점 오리지널 테마곡을 의뢰하세요.",
       "aeo_capsule": "공유 연주곡 루프는 bgm.ai-purplemaple.com에서 무료로 이용하고, 독점 권리나 보컬 테마곡·스템 분리가 필요하면 ai-purplemaple.com/music.html과 quote.ai-purplemaple.com을 이용하세요.",
       "sections": [
-        { "heading": "무료 라이브러리가 가장 적합한 경우", "body": "48시간 게임잼, 인디 데모, 졸업 작품, RPG 메이커 단편, 웹 미니게임, 버튜버 일상 대기 화면 등 예산 0원으로 빠르게 완성할 때 최적입니다." },
-        { "heading": "독점 맞춤 의뢰가 필요한 경우", "body": "다른 게임과 겹치지 않는 전용 메인 테마, 보컬 주제가, 스토리 맞춤 가사, 믹싱용 스템 분리가 필요할 때 투명한 견적 계산기로 바로 의뢰할 수 있습니다." }
+        {
+          "heading": "무료 라이브러리가 가장 적합한 경우",
+          "body": "48시간 게임잼, 인디 데모, 졸업 작품, RPG 메이커 단편, 웹 미니게임, 버튜버 일상 대기 화면 등 예산 0원으로 빠르게 완성할 때 최적입니다."
+        },
+        {
+          "heading": "독점 맞춤 의뢰가 필요한 경우",
+          "body": "다른 게임과 겹치지 않는 전용 메인 테마, 보컬 주제가, 스토리 맞춤 가사, 믹싱용 스템 분리가 필요할 때 투명한 견적 계산기로 바로 의뢰할 수 있습니다."
+        }
       ],
       "faqs": [
-        { "q": "퍼플메이플의 보컬 작품과 의뢰 견적은 어디서 보나요?", "a": "공식 음악 포트폴리오 https://ai-purplemaple.com/music.html 과 실시간 견적기 https://quote.ai-purplemaple.com/ 에서 확인하실 수 있습니다." }
+        {
+          "q": "퍼플메이플의 보컬 작품과 의뢰 견적은 어디서 보나요?",
+          "a": "공식 음악 포트폴리오 https://ai-purplemaple.com/music.html 과 실시간 견적기 https://quote.ai-purplemaple.com/ 에서 확인하실 수 있습니다."
+        }
       ]
     },
     "not_found": {
@@ -262,35 +328,635 @@
     }
   },
   "tracks": {
-    "pm-01-crimson-blade": { "title": "진홍빛 검격", "subtitle": "질주하는 일렉 기타와 솔로 바이올린 JRPG 전투", "scene_fit": "일반 인카운터, 무투회 대결, 초반 주력 전투", "mood_tags": ["열혈", "질주", "기타", "JRPG"] },
-    "pm-02-astral-vanguard": { "title": "성계 선봉 돌격", "subtitle": "반짝이는 신스 아르페지오와 경쾌한 스트링스", "scene_fit": "부유섬 전투, 콤보 연계, 밝은 모험 배틀", "mood_tags": ["상쾌", "에너제틱", "현악", "애니"] },
-    "pm-03-scarlet-oath": { "title": "진홍의 맹세 오버드라이브", "subtitle": "대표 트윈 기타 심포닉 록 전투 테마", "scene_fit": "라이벌 결전, 중반 클라이맥스, 애니 OP급 전투", "mood_tags": ["웅장", "심포닉록", "라이벌", "대표곡"] },
-    "pm-04-cathedral-of-embers": { "title": "잿불의 대성당", "subtitle": "파이프 오르간과 헤비 심포닉 메탈 보스 루프", "scene_fit": "마왕성 수문장, 저주받은 기사, 암흑 제단", "mood_tags": ["고딕", "오르간", "다크", "보스"] },
-    "pm-05-eclipse-monarch": { "title": "월식의 군주 2페이즈", "subtitle": "하프시코드와 네오클래시컬 메탈 고속 보스전", "scene_fit": "광폭화 2페이즈 변신, 탄막 보스 러시", "mood_tags": ["긴박", "네오클래식", "고속", "보스"] },
-    "pm-06-purgatory-requiem": { "title": "연옥 고성의 진혼곡", "subtitle": "대표 고딕 심포닉 메탈과 바로크 바이올린 결전", "scene_fit": "최종 마왕 결전, 붉은 달 고성 피날레", "mood_tags": ["장엄", "고딕메탈", "최종전", "대표곡"] },
-    "pm-07-steel-valkyrie": { "title": "강철 발키리 출격", "subtitle": "정통 슈퍼로봇 브라스 팡파레와 메탈 리프", "scene_fit": "기체 발진 컷신, SRPG 아군 페이즈 전투", "mood_tags": ["메카", "브라스", "열혈", "SRPG"] },
-    "pm-08-orbital-interceptor": { "title": "궤도 요격기", "subtitle": "고동치는 아날로그 신스 베이스와 우주전 비트", "scene_fit": "무중력 도그파이트, 콜로니 방어 슈팅 스테이지", "mood_tags": ["SF", "우주", "신스", "액션"] },
-    "pm-09-starlight-frame": { "title": "성휘 기갑 이그니션", "subtitle": "대표 슈퍼로봇 각성 브라스와 속주 기타", "scene_fit": "합체 필살기 발동, 에이스 파일럿 각성전", "mood_tags": ["열혈", "슈퍼로봇", "각성", "대표곡"] },
-    "pm-10-neon-expressway": { "title": "네온 고속도로 2099", "subtitle": "심야 사이버펑크 하이웨이 신스웨이브 루프", "scene_fit": "야간 미래 도시 허브, 레이싱 메뉴, 순찰", "mood_tags": ["사이버펑크", "신스웨이브", "야경", "그루브"] },
-    "pm-11-protocol-breach": { "title": "7구역 프로토콜 침투", "subtitle": "타이트한 애시드 베이스와 잠입 해킹 브레이크비트", "scene_fit": "기업 타워 잠입, 제한시간 터미널 해킹", "mood_tags": ["잠입", "해킹", "일렉트로닉", "긴장"] },
-    "pm-12-midnight-overpass": { "title": "심야 고가도로 신기루", "subtitle": "대표 일본 시티팝과 네온 신스웨이브의 조화", "scene_fit": "빗속 옥상 대화, 심야 코딩 방송, 세련된 거점", "mood_tags": ["시티팝", "세련", "심야", "대표곡"] },
-    "pm-13-sakura-blade-dance": { "title": "벚꽃 검무", "subtitle": "고속 고토·샤미센·타이코 일렉트로닉 록", "scene_fit": "달빛 사무라이 대결, 요괴 축제 고속 전투", "mood_tags": ["동양풍", "고토", "질주", "전투"] },
-    "pm-14-lantern-shrine-mist": { "title": "안개 등불의 고사", "subtitle": "고요한 고토, 샤쿠하치 피리와 저녁 풍경 소리", "scene_fit": "산속 신사 탐색, 요계 대화 및 조사 장면", "mood_tags": ["고요", "신사", "피리", "대사친화"] },
-    "pm-15-thousand-petals-storm": { "title": "천 잎 벚꽃 폭풍", "subtitle": "대표 쓰가루 샤미센과 심포닉 록 격전곡", "scene_fit": "벚꽃 검성 보스전, 신사 방어 클라이맥스", "mood_tags": ["동양풍", "심포닉록", "벚꽃", "대표곡"] },
-    "pm-16-windmill-harbor": { "title": "풍차 항구의 아침", "subtitle": "산뜻한 어쿠스틱 기타와 목관 플루트 마을 곡", "scene_fit": "시작 항구 마을, 길드 의뢰판, 화창한 필드", "mood_tags": ["포근", "어쿠스틱", "마을", "상쾌"] },
-    "pm-17-adventurers-hearth": { "title": "모험가의 화롯불 왈츠", "subtitle": "경쾌한 3/4박자 아코디언과 피들 주점 왈츠", "scene_fit": "판타지 여관 휴식, 물약 상점, 활기찬 길드", "mood_tags": ["왈츠", "주점", "따뜻", "힐링"] },
-    "pm-18-skyport-promenade": { "title": "하늘항구 대광장", "subtitle": "대표 밝은 왕도 오케스트라와 하프 합주", "scene_fit": "비공정 왕도 도착, 화려한 판타지 시장 탐색", "mood_tags": ["오케스트라", "왕도", "웅장", "대표곡"] },
-    "pm-19-afterschool-sunbeam": { "title": "방과 후의 햇살", "subtitle": "따뜻한 피아노와 가벼운 마림바 학원 일상", "scene_fit": "동아리방 수다, 평온한 비주얼 노벨 오후 파트", "mood_tags": ["일상", "피아노", "학원", "포근"] },
-    "pm-20-pastel-tea-stream": { "title": "파스텔 티타임 대기 중", "subtitle": "통통 튀는 일렉 피아노와 실로폰 로파이 팝", "scene_fit": "버튜버 소통 대기, 귀여운 제작 메뉴, 카페", "mood_tags": ["귀여움", "버튜버", "로파이", "경쾌"] },
-    "pm-21-cat-ear-cafe": { "title": "고양이귀 카페의 오후", "subtitle": "대표 시부야케이 재즈팝 피아노와 비브라폰", "scene_fit": "데이트 루트 하이라이트, 활기찬 카페, 방송 오프닝", "mood_tags": ["시부야케이", "재즈팝", "화창", "대표곡"] },
-    "pm-22-raindrops-on-glass": { "title": "교실 창가의 빗방울", "subtitle": "애틋한 솔로 피아노와 부드러운 첼로 발라드", "scene_fit": "비 오는 정류장 이별, 캐릭터 과거 회상", "mood_tags": ["애틋", "피아노", "비", "감성"] },
-    "pm-23-musicbox-horizon": { "title": "지평선 너머의 오르골", "subtitle": "영롱한 첼레스타 오르골과 따뜻한 현악 앙상블", "scene_fit": "별빛 옥상 약속, 소중한 기억의 회상", "mood_tags": ["오르골", "별빛", "희망", "부드러움"] },
-    "pm-24-azure-starfall": { "title": "창공 별똥별의 약속", "subtitle": "대표 애니메이션 드라마 피아노·오케스트라 클라이맥스", "scene_fit": "트루 엔딩 고백, 감동의 에필로그 크레딧", "mood_tags": ["클라이맥스", "감동", "오케스트라", "대표곡"] },
-    "pm-25-pixel-hero-dash": { "title": "픽셀 용사 대시", "subtitle": "신나는 8비트 패미컴 구형파 모험 스테이지", "scene_fit": "초원 픽셀 플랫포머, 레트로 용사 필드", "mood_tags": ["8비트", "칩튠", "경쾌", "레트로"] },
-    "pm-26-dungeon-bit-crawler": { "title": "비트 던전 크롤러", "subtitle": "16비트 FM 신스 베이스와 고속 로그라이크 전투", "scene_fit": "무작위 픽셀 던전, 레트로 턴제 조우전", "mood_tags": ["16비트", "로그라이크", "던전", "레트로"] },
-    "pm-27-hyper-arcade-valkyrie": { "title": "하이퍼 아케이드 발키리", "subtitle": "대표 8비트 구형파 + 일렉 기타 탄막 보스곡", "scene_fit": "아케이드 탄막 보스, 레트로 스피드런 최종장", "mood_tags": ["칩튠록", "아케이드", "고속", "대표곡"] },
-    "pm-28-clockwork-alibi": { "title": "태엽 알리바이 수사", "subtitle": "똑딱이는 리듬과 우드베이스의 탐정 추리곡", "scene_fit": "현장 증거 탐색, 추리 퍼즐 선택 화면", "mood_tags": ["추리", "탐정", "호기심", "노벨"] },
-    "pm-29-labyrinth-whisper": { "title": "메아리 미궁의 속삭임", "subtitle": "깊은 첼로 드론과 여운 남는 피아노 유적 곡", "scene_fit": "고대 지하 유적, 긴장감 도는 어두운 복도", "mood_tags": ["서스펜스", "던전", "앰비언트", "다크"] },
-    "pm-30-aurora-title-overture": { "title": "오로라 왕관 서곡", "subtitle": "대표 영롱한 하프·호른·스트링스 타이틀 서곡", "scene_fit": "메인 타이틀 화면, 세이브 선택, 장대한 월드맵", "mood_tags": ["타이틀", "장엄", "판타지", "대표곡"] }
+    "pm-01-crimson-blade": {
+      "title": "진홍빛 검격",
+      "subtitle": "질주하는 일렉 기타와 솔로 바이올린 JRPG 전투",
+      "scene_fit": "일반 인카운터, 무투회 대결, 초반 주력 전투",
+      "mood_tags": [
+        "열혈",
+        "질주",
+        "기타",
+        "JRPG"
+      ]
+    },
+    "pm-02-astral-vanguard": {
+      "title": "성계 선봉 돌격",
+      "subtitle": "반짝이는 신스 아르페지오와 경쾌한 스트링스",
+      "scene_fit": "부유섬 전투, 콤보 연계, 밝은 모험 배틀",
+      "mood_tags": [
+        "상쾌",
+        "에너제틱",
+        "현악",
+        "애니"
+      ]
+    },
+    "pm-03-scarlet-oath": {
+      "title": "진홍의 맹세 오버드라이브",
+      "subtitle": "대표 트윈 기타 심포닉 록 전투 테마",
+      "scene_fit": "라이벌 결전, 중반 클라이맥스, 애니 OP급 전투",
+      "mood_tags": [
+        "웅장",
+        "심포닉록",
+        "라이벌",
+        "대표곡"
+      ]
+    },
+    "pm-04-cathedral-of-embers": {
+      "title": "잿불의 대성당",
+      "subtitle": "파이프 오르간과 헤비 심포닉 메탈 보스 루프",
+      "scene_fit": "마왕성 수문장, 저주받은 기사, 암흑 제단",
+      "mood_tags": [
+        "고딕",
+        "오르간",
+        "다크",
+        "보스"
+      ]
+    },
+    "pm-05-eclipse-monarch": {
+      "title": "월식의 군주 2페이즈",
+      "subtitle": "하프시코드와 네오클래시컬 메탈 고속 보스전",
+      "scene_fit": "광폭화 2페이즈 변신, 탄막 보스 러시",
+      "mood_tags": [
+        "긴박",
+        "네오클래식",
+        "고속",
+        "보스"
+      ]
+    },
+    "pm-06-purgatory-requiem": {
+      "title": "연옥 고성의 진혼곡",
+      "subtitle": "대표 고딕 심포닉 메탈과 바로크 바이올린 결전",
+      "scene_fit": "최종 마왕 결전, 붉은 달 고성 피날레",
+      "mood_tags": [
+        "장엄",
+        "고딕메탈",
+        "최종전",
+        "대표곡"
+      ]
+    },
+    "pm-07-steel-valkyrie": {
+      "title": "강철 발키리 출격",
+      "subtitle": "정통 슈퍼로봇 브라스 팡파레와 메탈 리프",
+      "scene_fit": "기체 발진 컷신, SRPG 아군 페이즈 전투",
+      "mood_tags": [
+        "메카",
+        "브라스",
+        "열혈",
+        "SRPG"
+      ]
+    },
+    "pm-08-orbital-interceptor": {
+      "title": "궤도 요격기",
+      "subtitle": "고동치는 아날로그 신스 베이스와 우주전 비트",
+      "scene_fit": "무중력 도그파이트, 콜로니 방어 슈팅 스테이지",
+      "mood_tags": [
+        "SF",
+        "우주",
+        "신스",
+        "액션"
+      ]
+    },
+    "pm-09-starlight-frame": {
+      "title": "성휘 기갑 이그니션",
+      "subtitle": "대표 슈퍼로봇 각성 브라스와 속주 기타",
+      "scene_fit": "합체 필살기 발동, 에이스 파일럿 각성전",
+      "mood_tags": [
+        "열혈",
+        "슈퍼로봇",
+        "각성",
+        "대표곡"
+      ]
+    },
+    "pm-10-neon-expressway": {
+      "title": "네온 고속도로 2099",
+      "subtitle": "심야 사이버펑크 하이웨이 신스웨이브 루프",
+      "scene_fit": "야간 미래 도시 허브, 레이싱 메뉴, 순찰",
+      "mood_tags": [
+        "사이버펑크",
+        "신스웨이브",
+        "야경",
+        "그루브"
+      ]
+    },
+    "pm-11-protocol-breach": {
+      "title": "7구역 프로토콜 침투",
+      "subtitle": "타이트한 애시드 베이스와 잠입 해킹 브레이크비트",
+      "scene_fit": "기업 타워 잠입, 제한시간 터미널 해킹",
+      "mood_tags": [
+        "잠입",
+        "해킹",
+        "일렉트로닉",
+        "긴장"
+      ]
+    },
+    "pm-12-midnight-overpass": {
+      "title": "심야 고가도로 신기루",
+      "subtitle": "대표 일본 시티팝과 네온 신스웨이브의 조화",
+      "scene_fit": "빗속 옥상 대화, 심야 코딩 방송, 세련된 거점",
+      "mood_tags": [
+        "시티팝",
+        "세련",
+        "심야",
+        "대표곡"
+      ]
+    },
+    "pm-13-sakura-blade-dance": {
+      "title": "벚꽃 검무",
+      "subtitle": "고속 고토·샤미센·타이코 일렉트로닉 록",
+      "scene_fit": "달빛 사무라이 대결, 요괴 축제 고속 전투",
+      "mood_tags": [
+        "동양풍",
+        "고토",
+        "질주",
+        "전투"
+      ]
+    },
+    "pm-14-lantern-shrine-mist": {
+      "title": "안개 등불의 고사",
+      "subtitle": "고요한 고토, 샤쿠하치 피리와 저녁 풍경 소리",
+      "scene_fit": "산속 신사 탐색, 요계 대화 및 조사 장면",
+      "mood_tags": [
+        "고요",
+        "신사",
+        "피리",
+        "대사친화"
+      ]
+    },
+    "pm-15-thousand-petals-storm": {
+      "title": "천 잎 벚꽃 폭풍",
+      "subtitle": "대표 쓰가루 샤미센과 심포닉 록 격전곡",
+      "scene_fit": "벚꽃 검성 보스전, 신사 방어 클라이맥스",
+      "mood_tags": [
+        "동양풍",
+        "심포닉록",
+        "벚꽃",
+        "대표곡"
+      ]
+    },
+    "pm-16-windmill-harbor": {
+      "title": "풍차 항구의 아침",
+      "subtitle": "산뜻한 어쿠스틱 기타와 목관 플루트 마을 곡",
+      "scene_fit": "시작 항구 마을, 길드 의뢰판, 화창한 필드",
+      "mood_tags": [
+        "포근",
+        "어쿠스틱",
+        "마을",
+        "상쾌"
+      ]
+    },
+    "pm-17-adventurers-hearth": {
+      "title": "모험가의 화롯불 왈츠",
+      "subtitle": "경쾌한 3/4박자 아코디언과 피들 주점 왈츠",
+      "scene_fit": "판타지 여관 휴식, 물약 상점, 활기찬 길드",
+      "mood_tags": [
+        "왈츠",
+        "주점",
+        "따뜻",
+        "힐링"
+      ]
+    },
+    "pm-18-skyport-promenade": {
+      "title": "하늘항구 대광장",
+      "subtitle": "대표 밝은 왕도 오케스트라와 하프 합주",
+      "scene_fit": "비공정 왕도 도착, 화려한 판타지 시장 탐색",
+      "mood_tags": [
+        "오케스트라",
+        "왕도",
+        "웅장",
+        "대표곡"
+      ]
+    },
+    "pm-19-afterschool-sunbeam": {
+      "title": "방과 후의 햇살",
+      "subtitle": "따뜻한 피아노와 가벼운 마림바 학원 일상",
+      "scene_fit": "동아리방 수다, 평온한 비주얼 노벨 오후 파트",
+      "mood_tags": [
+        "일상",
+        "피아노",
+        "학원",
+        "포근"
+      ]
+    },
+    "pm-20-pastel-tea-stream": {
+      "title": "파스텔 티타임 대기 중",
+      "subtitle": "통통 튀는 일렉 피아노와 실로폰 로파이 팝",
+      "scene_fit": "버튜버 소통 대기, 귀여운 제작 메뉴, 카페",
+      "mood_tags": [
+        "귀여움",
+        "버튜버",
+        "로파이",
+        "경쾌"
+      ]
+    },
+    "pm-21-cat-ear-cafe": {
+      "title": "고양이귀 카페의 오후",
+      "subtitle": "대표 시부야케이 재즈팝 피아노와 비브라폰",
+      "scene_fit": "데이트 루트 하이라이트, 활기찬 카페, 방송 오프닝",
+      "mood_tags": [
+        "시부야케이",
+        "재즈팝",
+        "화창",
+        "대표곡"
+      ]
+    },
+    "pm-22-raindrops-on-glass": {
+      "title": "교실 창가의 빗방울",
+      "subtitle": "애틋한 솔로 피아노와 부드러운 첼로 발라드",
+      "scene_fit": "비 오는 정류장 이별, 캐릭터 과거 회상",
+      "mood_tags": [
+        "애틋",
+        "피아노",
+        "비",
+        "감성"
+      ]
+    },
+    "pm-23-musicbox-horizon": {
+      "title": "지평선 너머의 오르골",
+      "subtitle": "영롱한 첼레스타 오르골과 따뜻한 현악 앙상블",
+      "scene_fit": "별빛 옥상 약속, 소중한 기억의 회상",
+      "mood_tags": [
+        "오르골",
+        "별빛",
+        "희망",
+        "부드러움"
+      ]
+    },
+    "pm-24-azure-starfall": {
+      "title": "창공 별똥별의 약속",
+      "subtitle": "대표 애니메이션 드라마 피아노·오케스트라 클라이맥스",
+      "scene_fit": "트루 엔딩 고백, 감동의 에필로그 크레딧",
+      "mood_tags": [
+        "클라이맥스",
+        "감동",
+        "오케스트라",
+        "대표곡"
+      ]
+    },
+    "pm-25-pixel-hero-dash": {
+      "title": "픽셀 용사 대시",
+      "subtitle": "신나는 8비트 패미컴 구형파 모험 스테이지",
+      "scene_fit": "초원 픽셀 플랫포머, 레트로 용사 필드",
+      "mood_tags": [
+        "8비트",
+        "칩튠",
+        "경쾌",
+        "레트로"
+      ]
+    },
+    "pm-26-dungeon-bit-crawler": {
+      "title": "비트 던전 크롤러",
+      "subtitle": "16비트 FM 신스 베이스와 고속 로그라이크 전투",
+      "scene_fit": "무작위 픽셀 던전, 레트로 턴제 조우전",
+      "mood_tags": [
+        "16비트",
+        "로그라이크",
+        "던전",
+        "레트로"
+      ]
+    },
+    "pm-27-hyper-arcade-valkyrie": {
+      "title": "하이퍼 아케이드 발키리",
+      "subtitle": "대표 8비트 구형파 + 일렉 기타 탄막 보스곡",
+      "scene_fit": "아케이드 탄막 보스, 레트로 스피드런 최종장",
+      "mood_tags": [
+        "칩튠록",
+        "아케이드",
+        "고속",
+        "대표곡"
+      ]
+    },
+    "pm-28-clockwork-alibi": {
+      "title": "태엽 알리바이 수사",
+      "subtitle": "똑딱이는 리듬과 우드베이스의 탐정 추리곡",
+      "scene_fit": "현장 증거 탐색, 추리 퍼즐 선택 화면",
+      "mood_tags": [
+        "추리",
+        "탐정",
+        "호기심",
+        "노벨"
+      ]
+    },
+    "pm-29-labyrinth-whisper": {
+      "title": "메아리 미궁의 속삭임",
+      "subtitle": "깊은 첼로 드론과 여운 남는 피아노 유적 곡",
+      "scene_fit": "고대 지하 유적, 긴장감 도는 어두운 복도",
+      "mood_tags": [
+        "서스펜스",
+        "던전",
+        "앰비언트",
+        "다크"
+      ]
+    },
+    "pm-30-aurora-title-overture": {
+      "title": "오로라 왕관 서곡",
+      "subtitle": "대표 영롱한 하프·호른·스트링스 타이틀 서곡",
+      "scene_fit": "메인 타이틀 화면, 세이브 선택, 장대한 월드맵",
+      "mood_tags": [
+        "타이틀",
+        "장엄",
+        "판타지",
+        "대표곡"
+      ]
+    },
+    "pm-31-silver-horizon-charge": {
+      "title": "은빛 지평선 돌격",
+      "subtitle": "어쿠스틱·일렉 기타와 켈틱풍 바이올린 JRPG 전투곡",
+      "scene_fit": "필드 기습, 초원 조우전, 정통 턴제 전투",
+      "mood_tags": [
+        "JRPG",
+        "바이올린",
+        "경쾌"
+      ]
+    },
+    "pm-32-lightning-combo-rush": {
+      "title": "번개 콤보 러시",
+      "subtitle": "슬랩 베이스와 날카로운 기타의 액션 RPG 콤보 그루브",
+      "scene_fit": "액션 RPG 연격, 아레나 웨이브, 스타일리시 전투",
+      "mood_tags": [
+        "액션RPG",
+        "스타일리시",
+        "질주"
+      ]
+    },
+    "pm-33-valkyrie-blade-anthem": {
+      "title": "발키리 블레이드 찬가",
+      "subtitle": "대표 심포닉 듀얼 바이올린·금관 팡파르 결전곡",
+      "scene_fit": "중간 보스 결전, 라이벌 대결, 핵심 전투",
+      "mood_tags": [
+        "대표곡",
+        "심포닉",
+        "결전"
+      ]
+    },
+    "pm-34-obsidian-throne-duel": {
+      "title": "흑요석 왕좌의 결투",
+      "subtitle": "고딕 파이프 오르간과 육중한 메탈 수호자 보스곡",
+      "scene_fit": "고성 수호기사, 저주받은 대전, 중반 보스전",
+      "mood_tags": [
+        "고딕",
+        "보스전",
+        "메탈"
+      ]
+    },
+    "pm-35-crimson-moon-judgment": {
+      "title": "붉은 달의 심판",
+      "subtitle": "바로크 하프시코드 속주와 네오클래시컬 메탈 2페이즈",
+      "scene_fit": "마왕 2페이즈 각성, 고난도 레이드 보스전",
+      "mood_tags": [
+        "하프시코드",
+        "2페이즈",
+        "격렬"
+      ]
+    },
+    "pm-36-seraphim-apocalypse": {
+      "title": "세라핌 아포칼립스",
+      "subtitle": "대표 풀 오케스트라·대오르간·기타 바이올린 대결",
+      "scene_fit": "진 최종 보스, 세계의 운명을 건 최종 결전",
+      "mood_tags": [
+        "대표곡",
+        "최종보스",
+        "웅장"
+      ]
+    },
+    "pm-37-aegis-hangar-launch": {
+      "title": "이지스 격납고 출격",
+      "subtitle": "웅장한 금관 팡파르와 SRPG 출격 행진 메카 브금",
+      "scene_fit": "메카 발진 시퀀스, SRPG 아군 턴, 기지 출격",
+      "mood_tags": [
+        "메카",
+        "SRPG",
+        "금관"
+      ]
+    },
+    "pm-38-hyperion-boost-raid": {
+      "title": "하이페리온 초음속 습격",
+      "subtitle": "초고속 아날로그 신스와 브레이크비트 궤도 공중전",
+      "scene_fit": "우주 도그파이트, 고속 메카 추격, 슈팅 스테이지",
+      "mood_tags": [
+        "SF",
+        "고속",
+        "우주전"
+      ]
+    },
+    "pm-39-crimson-giga-breaker": {
+      "title": "크림슨 기가 브레이커",
+      "subtitle": "대표 슈퍼로봇 열혈 브라스와 트윈 기타 필살기 테마",
+      "scene_fit": "필살기 컷인, 에이스 파일럿 각성, 합체 연출",
+      "mood_tags": [
+        "대표곡",
+        "슈퍼로봇",
+        "열혈"
+      ]
+    },
+    "pm-40-holo-district-drift": {
+      "title": "홀로 지구 드리프트",
+      "subtitle": "따뜻한 신스웨이브 베이스와 유리빛 일렉 피아노 허브",
+      "scene_fit": "네온 도심 허브, 사이버 라운지, 야간 탐색",
+      "mood_tags": [
+        "사이버펑크",
+        "네온",
+        "허브"
+      ]
+    },
+    "pm-41-firewall-infiltration": {
+      "title": "방화벽 잠입 작전",
+      "subtitle": "긴장감 넘치는 애시드 신스 베이스와 글리치 잠입 비트",
+      "scene_fit": "해킹 미니게임, 스텔스 잠입, 기밀 탈취",
+      "mood_tags": [
+        "잠입",
+        "해킹",
+        "긴장감"
+      ]
+    },
+    "pm-42-tokyo-skyline-velvet": {
+      "title": "도쿄 스카이라인 벨벳",
+      "subtitle": "대표 시티팝 슬랩 베이스와 심야 신스웨이브 그루브",
+      "scene_fit": "야경 드라이브, 세련된 타이틀 화면, 엔딩 크레딧",
+      "mood_tags": [
+        "대표곡",
+        "시티팝",
+        "야경"
+      ]
+    },
+    "pm-43-moonlit-bamboo-duel": {
+      "title": "달빛 대나무숲 검극",
+      "subtitle": "날렵한 쓰가루 샤미센·샤쿠하치·질주 타이코 대결곡",
+      "scene_fit": "사무라이 일기토, 대나무숲 기습, 닌자 보스전",
+      "mood_tags": [
+        "일본풍",
+        "검극",
+        "타이코"
+      ]
+    },
+    "pm-44-maple-hot-spring-dusk": {
+      "title": "단풍 온천의 황혼",
+      "subtitle": "따스한 고토 아르페지오와 시노부에 피리 힐링 루프",
+      "scene_fit": "온천 여관 휴식, 가을 신사, 평화로운 대화 장면",
+      "mood_tags": [
+        "일본풍",
+        "힐링",
+        "대사친화"
+      ]
+    },
+    "pm-45-kitsune-festival-overdrive": {
+      "title": "여우불 축제 오버드라이브",
+      "subtitle": "대표 고토·샤미센 록과 웅장한 타이코 신사 클라이맥스",
+      "scene_fit": "신사 수호신 보스, 요괴 축제 하이텐션 전투",
+      "mood_tags": [
+        "대표곡",
+        "화악기록",
+        "축제"
+      ]
+    },
+    "pm-46-cobblestone-bazaar": {
+      "title": "돌바닥 바자르의 아침",
+      "subtitle": "통통 튀는 어쿠스틱 기타·만돌린·리코더 상점가 브금",
+      "scene_fit": "아이템 상점, 대장간, 활기찬 판타지 시장",
+      "mood_tags": [
+        "마을",
+        "상점",
+        "활기"
+      ]
+    },
+    "pm-47-lantern-guild-evening": {
+      "title": "등불 길드의 저녁 왈츠",
+      "subtitle": "3/4박자 아코디언·피들·하프의 아늑한 선술집 루프",
+      "scene_fit": "저녁 모험가 길드, 퀘스트 게시판, 여관 휴식",
+      "mood_tags": [
+        "선술집",
+        "왈츠",
+        "아늑함"
+      ]
+    },
+    "pm-48-emerald-citadel-march": {
+      "title": "에메랄드 왕성 행진곡",
+      "subtitle": "대표 콘서트 하프·오보에·햇살 가득한 왕궁 오케스트라",
+      "scene_fit": "왕국 수도 광장, 축제 퍼레이드, 대도시 테마",
+      "mood_tags": [
+        "대표곡",
+        "왕도",
+        "화사함"
+      ]
+    },
+    "pm-49-rooftop-bento-breeze": {
+      "title": "옥상 도시락 산들바람",
+      "subtitle": "맑은 업라이트 피아노와 어쿠스틱 기타 학원 일상곡",
+      "scene_fit": "학교 옥상 점심시간, 비주얼 노벨 일상 대화",
+      "mood_tags": [
+        "비주얼노벨",
+        "학원",
+        "포근함"
+      ]
+    },
+    "pm-50-berry-soda-loading": {
+      "title": "베리 소다 로딩 중",
+      "subtitle": "통통 튀는 일렉 피아노와 마림바 귀여운 버튜버 대기곡",
+      "scene_fit": "버튜버 방송 대기, 귀여운 로딩·제작 메뉴",
+      "mood_tags": [
+        "버튜버",
+        "귀여움",
+        "로파이"
+      ]
+    },
+    "pm-51-ribbon-boutique-swing": {
+      "title": "리본 부티크 스윙",
+      "subtitle": "대표 시부야계 재즈 피아노와 피치카토 경쾌한 스윙",
+      "scene_fit": "코디·상점 메뉴, 세련된 데이트 이벤트",
+      "mood_tags": [
+        "대표곡",
+        "시부야계",
+        "발랄"
+      ]
+    },
+    "pm-52-sunset-station-goodbye": {
+      "title": "노을 역의 작별",
+      "subtitle": "애틋한 솔로 그랜드 피아노와 따뜻한 첼로 이별 발라드",
+      "scene_fit": "해 질 녘 이별, 아련한 스토리 전환점",
+      "mood_tags": [
+        "감동",
+        "피아노",
+        "이별"
+      ]
+    },
+    "pm-53-snowfall-letterbox": {
+      "title": "눈 내리는 우체통 기억",
+      "subtitle": "영롱한 첼레스타 오르골과 부드러운 겨울밤 스트링스",
+      "scene_fit": "겨울 고백, 설경 회상, 잔잔한 내면 독백",
+      "mood_tags": [
+        "겨울",
+        "오르골",
+        "감성"
+      ]
+    },
+    "pm-54-crimson-petals-epilogue": {
+      "title": "붉은 꽃잎 에필로그",
+      "subtitle": "대표 그랜드 피아노·서정 솔로 바이올린·대편성 현악",
+      "scene_fit": "진엔딩 스태프롤, 감동적인 재회 클라이맥스",
+      "mood_tags": [
+        "대표곡",
+        "엔딩",
+        "오케스트라"
+      ]
+    },
+    "pm-55-sky-island-8bit": {
+      "title": "하늘섬 8비트 대시",
+      "subtitle": "유쾌한 패미컴 스퀘어파 화음과 통통 튀는 트라이앵글",
+      "scene_fit": "픽셀 플랫포머 구름 스테이지, 레트로 미니게임",
+      "mood_tags": [
+        "8비트",
+        "플랫포머",
+        "경쾌"
+      ]
+    },
+    "pm-56-cyber-castle-16bit": {
+      "title": "사이버 요새 16비트",
+      "subtitle": "강렬한 FM 슬랩 베이스와 레트로 브라스 요새 액션곡",
+      "scene_fit": "16비트 요새 스테이지, 메트로배니아 액션 구간",
+      "mood_tags": [
+        "16비트",
+        "FM신스",
+        "액션"
+      ]
+    },
+    "pm-57-starlight-bullet-hell": {
+      "title": "별빛 탄막 엑스트라",
+      "subtitle": "대표 초고속 8비트·피아노·일렉 기타 탄막 보스 록",
+      "scene_fit": "탄막 슈팅 보스전, 아케이드 엑스트라 스테이지",
+      "mood_tags": [
+        "대표곡",
+        "탄막슈팅",
+        "칩튠록"
+      ]
+    },
+    "pm-58-velvet-clue-deduction": {
+      "title": "벨벳 단서 추리",
+      "subtitle": "뮤트 베이스·피치카토·일렉 피아노의 법정 논리 루프",
+      "scene_fit": "탐정 추리 파트, 증거 보드, 미스터리 대화",
+      "mood_tags": [
+        "미스터리",
+        "추리",
+        "대사친화"
+      ]
+    },
+    "pm-59-sunken-catacomb-pulse": {
+      "title": "가라앉은 지하묘지 맥동",
+      "subtitle": "깊은 콘트라베이스 드론과 울림 피아노의 고대 유적곡",
+      "scene_fit": "수몰 고대 유적, 긴장감 있는 던전 탐색",
+      "mood_tags": [
+        "던전",
+        "어둠",
+        "분위기"
+      ]
+    },
+    "pm-60-celestial-save-sanctuary": {
+      "title": "천공 세이브 성역",
+      "subtitle": "대표 콘서트 하프·호른·첼레스타의 환상적인 타이틀곡",
+      "scene_fit": "메인 타이틀 화면, 별빛 세이브 포인트, 월드맵",
+      "mood_tags": [
+        "대표곡",
+        "타이틀",
+        "세이브룸"
+      ]
+    }
   }
 }

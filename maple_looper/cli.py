@@ -197,11 +197,40 @@ def _cmd_batch(args: argparse.Namespace) -> int:
     work_dir.mkdir(parents=True, exist_ok=True)
     published_date = args.date or dt.date.today().isoformat()
 
+    existing_by_id: dict[str, dict[str, Any]] = {}
+    if getattr(args, "existing_lock", ""):
+        el_path = Path(args.existing_lock)
+        if el_path.is_file():
+            el_data = json.loads(el_path.read_text(encoding="utf-8"))
+            for et in el_data.get("tracks", []):
+                existing_by_id[et["id"]] = et
+
     rendered_tracks: list[dict[str, Any]] = []
     failed_tracks: list[dict[str, Any]] = []
 
     for spec in specs_data.get("tracks", []):
         tid = spec["id"]
+        if tid in existing_by_id and not getattr(args, "force_rerender", False):
+            et = existing_by_id[tid]
+            files = et.get("files") or {}
+            full_p = work_dir / "tracks" / str(files.get("full_ogg_filename", ""))
+            loop_p = work_dir / "tracks" / str(files.get("loop_ogg_filename", ""))
+            prev_ogg = work_dir / "previews" / f"{tid}.ogg"
+            prev_m4a = work_dir / "previews" / f"{tid}.m4a"
+            if (
+                full_p.is_file()
+                and loop_p.is_file()
+                and prev_ogg.is_file()
+                and prev_m4a.is_file()
+                and _sha256_file(full_p) == files.get("full_ogg_sha256")
+                and _sha256_file(loop_p) == files.get("loop_ogg_sha256")
+            ):
+                preserved = dict(et)
+                preserved["number"] = int(spec["number"])
+                rendered_tracks.append(preserved)
+                print(f"[KEEP] #{preserved['number']:02d} {tid} (verified {preserved.get('release_tag', 'existing')})")
+                continue
+
         wav_path = raw_dir / f"{tid}.wav"
         if not wav_path.exists():
             wav_path = raw_dir / f"{tid}.mp3"
@@ -315,6 +344,8 @@ def build_parser() -> argparse.ArgumentParser:
     p_batch.add_argument("--release-tag", default="v1.0.0")
     p_batch.add_argument("--date", default="")
     p_batch.add_argument("--top-k", type=int, default=5)
+    p_batch.add_argument("--existing-lock", default="", help="Preserve SHA-verified tracks from an existing catalog.lock.json")
+    p_batch.add_argument("--force-rerender", action="store_true", help="Re-render even if present in --existing-lock")
     p_batch.set_defaults(func=_cmd_batch)
 
     return p
