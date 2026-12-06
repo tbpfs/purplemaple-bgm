@@ -169,6 +169,33 @@ class TestSiteBuildContract(unittest.TestCase):
             self.assertRegex(text, r'/static/css/style\.css\?v=[0-9a-f]{8}')
             self.assertRegex(text, r'/static/js/player\.js\?v=[0-9a-f]{8}')
 
+    def test_hf_dataset_card_generation(self) -> None:
+        import sys
+        scripts_dir = str(REPO_ROOT / "scripts")
+        if scripts_dir not in sys.path:
+            sys.path.insert(0, scripts_dir)
+        from publish_assets import _build_hf_dataset_card
+
+        card = _build_hf_dataset_card(
+            "AI-Purple-maple/purplemaple-anime-game-bgm",
+            self.lock["tracks"],
+            self.lock["packs"],
+        )
+        self.assertTrue(card.startswith("---\nlicense: cc-by-4.0"))
+        self.assertIn("pretty_name: Purple Maple Anime Game BGM (Seamless Loop Dataset)", card)
+        for pk in self.lock["packs"]:
+            pid = pk["pack_id"]
+            self.assertIn(f"`{pid}`", card)
+            self.assertIn(f"https://bgm.ai-purplemaple.com/packs/{pid}/?utm_source=huggingface&utm_medium=dataset_card", card)
+        self.assertIn('load_dataset("AI-Purple-maple/purplemaple-anime-game-bgm"', card)
+        for sp_id in ("4G6iUvgAX41XT8hVeOAN2z", "27M5OLKLaaelSPM72QZyxB", "5Yxl5AAfwgKmiKobigXtWb", "5zOSRlYTgjr7HFk2GWerNM"):
+            self.assertIn(sp_id, card)
+        for yt_id in ("PLOmJnr4Dmyas", "PLfvISAmY3Hk0", "PLaW3552fZviU", "PLJyMNgRtXdTY"):
+            self.assertIn(yt_id, card)
+        self.assertIn("https://www.facebook.com/tbpfs2/", card)
+        self.assertIn("https://www.facebook.com/AilyAIAI/", card)
+        self.assertNotIn("PLhxda" + "TcUMi3ncxq_-VGk1pKJytTD4F1Lv", card)
+
 
 if __name__ == "__main__":
     unittest.main()
