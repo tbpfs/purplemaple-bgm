@@ -182,8 +182,26 @@ def sync_github_release(repo: str, tag: str, asset_paths: list[Path], dry_run: b
 
 
 def _build_hf_dataset_card(hf_repo: str, tracks: list[dict[str, Any]], packs: list[dict[str, Any]]) -> str:
-    cc0_n = sum(1 for t in tracks if t["license"] == "CC0-1.0")
-    ccby_n = sum(1 for t in tracks if t["license"] == "CC-BY-4.0")
+    cc0_n = sum(1 for t in tracks if t.get("license") == "CC0-1.0")
+    ccby_n = sum(1 for t in tracks if t.get("license") == "CC-BY-4.0")
+
+    by_pack: dict[str, list[dict[str, Any]]] = {}
+    for tr in tracks:
+        by_pack.setdefault(str(tr.get("pack_id", "")), []).append(tr)
+
+    pack_rows: list[str] = []
+    for pk in sorted(packs, key=lambda x: int(x.get("order", 999))):
+        pid = str(pk.get("pack_id") or "")
+        ptracks = by_pack.get(pid, [])
+        total_n = len(pk.get("track_ids") or ptracks)
+        p_cc0 = sum(1 for t in ptracks if t.get("license") == "CC0-1.0")
+        p_ccby = sum(1 for t in ptracks if t.get("license") == "CC-BY-4.0")
+        pack_url = f"https://bgm.ai-purplemaple.com/packs/{pid}/?utm_source=huggingface&utm_medium=dataset_card"
+        pack_rows.append(
+            f"| {pk.get('order', '-')} | `{pid}` | {total_n} | {p_cc0} | {p_ccby} | [Audition & Engine Guides]({pack_url}) |"
+        )
+    pack_table = "\n".join(pack_rows)
+
     return f"""---
 license: cc-by-4.0
 task_categories:
@@ -203,22 +221,63 @@ tags:
   - royalty-free
   - cc0
   - cc-by-4.0
+  - game-dev
+  - indie-game
+  - audio-dataset
 pretty_name: Purple Maple Anime Game BGM (Seamless Loop Dataset)
 ---
 
 # Purple Maple Anime Game BGM — Seamless Loop Audio Dataset
 
-Curated by **Purple Maple (AI王紫楓)** — Interactive web audition workbench & 1-click game engine guides at **[https://bgm.ai-purplemaple.com/](https://bgm.ai-purplemaple.com/)**.
+Curated by **Purple Maple (AI王紫楓)** — Interactive web audition workbench, 0ms loop verification & 1-click game engine guides at **[bgm.ai-purplemaple.com](https://bgm.ai-purplemaple.com/?utm_source=huggingface&utm_medium=dataset_card)**.
 
-- **Total Tracks**: {len(tracks)} anime-focused seamless-loop game BGM tracks across {len(packs)} genres (`{cc0_n}` CC0 1.0 + `{ccby_n}` CC BY 4.0 Flagship).
+- **Total Tracks**: {len(tracks)} anime-focused seamless-loop game BGM tracks across {len(packs)} genres (`{cc0_n}` CC0 1.0 + `{ccby_n}` CC BY 4.0 Flagship), stored as both full intro+loop and seamless loop-only OGG files (`{len(tracks) * 2}` audio assets).
 - **Audio Spec**: 48 kHz Stereo OGG Vorbis, `-16.0 LUFS / <= -1.0 dBTP` game-ready loudness, strict EOF truncation (Godot 4 compatible), and stream-level `LOOPSTART` / `LOOPLENGTH` Vorbis tags (RPG Maker MV/MZ compatible).
 - **Open-Source Auto-Looper**: [github.com/tbpfs/purplemaple-bgm](https://github.com/tbpfs/purplemaple-bgm) (`maple-looper` NumPy + FFmpeg CLI).
-- **Creator Hub & Custom Commissions**: [ai-purplemaple.com](https://ai-purplemaple.com/) | [music.html](https://ai-purplemaple.com/music.html)
+- **Creator Hub & Vocal Music**: [ai-purplemaple.com](https://ai-purplemaple.com/?utm_source=huggingface&utm_medium=dataset_card) | [Theme Music Hub](https://ai-purplemaple.com/music.html?utm_source=huggingface&utm_medium=dataset_card)
+
+## 10 Genre Packs Index
+
+| # | Pack ID | Tracks | CC0-1.0 | CC BY 4.0 | Web Audition & Engine Setup |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+{pack_table}
+
+## Quick Start (`datasets`)
+
+```python
+from datasets import load_dataset
+
+ds = load_dataset("{hf_repo}", split="train")
+sample = ds[0]
+print(sample["track_id"], sample["pack_id"], sample["bpm"], sample["musical_key"], sample["license"])
+audio = sample["audio"]  # dict with 'array' and 'sampling_rate' (48000 Hz)
+```
 
 ## Attribution & Dual Licensing
-- Tracks marked `CC0-1.0` in `metadata.jsonl` are dedicated to the public domain (commercial use with zero attribution required; optional credit appreciated).
+- Tracks marked `CC0-1.0` in `metadata.jsonl` are dedicated to the public domain (commercial & non-commercial use with zero attribution required; optional credit appreciated).
 - Tracks marked `CC-BY-4.0` are flagship curated arrangements requiring attribution:
   `Music by AI王紫楓 (Purple Maple) — https://bgm.ai-purplemaple.com`
+
+## More Original Music & Official Channels
+Looking for vocal soundtracks, theme playlists, or custom game audio commissions?
+
+- **Official 4-Theme Streaming Hub (`#zen`, `#mecha`, `#dark`, `#kids`)**: [ai-purplemaple.com/music.html](https://ai-purplemaple.com/music.html?utm_source=huggingface&utm_medium=dataset_card)
+- **Spotify Artist**: [Purple Maple on Spotify](https://open.spotify.com/artist/7D7CLJoxLhsMos8xI9H2kx) — [Zen](https://open.spotify.com/playlist/4G6iUvgAX41XT8hVeOAN2z) | [Mecha](https://open.spotify.com/playlist/27M5OLKLaaelSPM72QZyxB) | [Dark](https://open.spotify.com/playlist/5Yxl5AAfwgKmiKobigXtWb) | [Kids](https://open.spotify.com/playlist/5zOSRlYTgjr7HFk2GWerNM)
+- **Apple Music Artist**: [Purple Maple on Apple Music](https://music.apple.com/tw/artist/purple-maple/1745241062) — [Steel Soul](https://geo.music.apple.com/album/1896261284?app=music) | [Apocrypha Horizon](https://geo.music.apple.com/album/1895208049?app=music) | [Heart Sutra](https://geo.music.apple.com/album/1886285756?app=music) | [Times Table](https://geo.music.apple.com/album/1767019402?app=music)
+- **YouTube (`@PurpleMapleAI`)**: [Official Channel](https://www.youtube.com/@PurpleMapleAI) — [Original Mecha](https://www.youtube.com/playlist?list=PLOmJnr4Dmyas) | [Dark Fairy Tale MV](https://www.youtube.com/playlist?list=PLfvISAmY3Hk0) | [Sacred & Zen](https://www.youtube.com/playlist?list=PLaW3552fZviU) | [Kids Learning](https://www.youtube.com/playlist?list=PLJyMNgRtXdTY)
+- **Facebook Official Pages**: [Purple Maple (`tbpfs2`)](https://www.facebook.com/tbpfs2/) | [Aily / 白瀬アイリ (`AilyAIAI`)](https://www.facebook.com/AilyAIAI/)
+
+## Citation
+
+```bibtex
+@dataset{{purplemaple_anime_game_bgm_2026,
+  author       = {{Purple Maple (AI王紫楓)}},
+  title        = {{Purple Maple Anime Game BGM (Seamless Loop Dataset)}},
+  year         = {{2026}},
+  publisher    = {{Hugging Face}},
+  url          = {{https://huggingface.co/datasets/{hf_repo}}}
+}}
+```
 """
 
 
@@ -299,8 +358,42 @@ def main() -> int:
     p.add_argument("--github-repo", default=GITHUB_REPO)
     p.add_argument("--hf-repo", default=HF_DATASET_REPO)
     p.add_argument("--target", default="github,hf", help="Comma-separated targets: local, github, hf")
+    p.add_argument("--hf-readme-only", action="store_true", help="Only regenerate and upload Hugging Face README.md from data/catalog.lock.json")
     p.add_argument("--dry-run", action="store_true")
     args = p.parse_args()
+
+    if args.hf_readme_only:
+        lock_path = REPO_ROOT / "data" / "catalog.lock.json"
+        lock_data = json.loads(lock_path.read_text(encoding="utf-8"))
+        tracks = lock_data.get("tracks") or []
+        packs = lock_data.get("packs") or []
+        readme_md = _build_hf_dataset_card(args.hf_repo, tracks, packs)
+        if args.dry_run:
+            print(f"[DRY-RUN] Generated HF Dataset README.md for {args.hf_repo} ({len(tracks)} tracks, {len(packs)} packs, {len(readme_md)} chars)")
+            print(readme_md[:1200])
+            return 0
+        from huggingface_hub import HfApi
+
+        api = HfApi(token=os.getenv("HF_TOKEN") or None)
+        api.create_repo(repo_id=args.hf_repo, repo_type="dataset", exist_ok=True, private=False)
+        for attempt in range(1, 4):
+            try:
+                print(f"[Hugging Face] Uploading README.md to {args.hf_repo} (attempt {attempt}/3) ...", flush=True)
+                api.upload_file(
+                    path_or_fileobj=readme_md.encode("utf-8"),
+                    path_in_repo="README.md",
+                    repo_id=args.hf_repo,
+                    repo_type="dataset",
+                    commit_message="Enrich Dataset Card with 10-pack index, load_dataset snippet and UTM links",
+                )
+                print(f"[Hugging Face] Updated https://huggingface.co/datasets/{args.hf_repo}")
+                return 0
+            except Exception as exc:
+                if attempt == 3:
+                    raise
+                wait = 4 * (2 ** (attempt - 1))
+                print(f"[Hugging Face] Transient error: {exc}; retrying in {wait}s ...", file=sys.stderr)
+                time.sleep(wait)
 
     draft = json.loads(Path(args.draft).read_text(encoding="utf-8"))
     specs = json.loads(Path(args.specs).read_text(encoding="utf-8"))
