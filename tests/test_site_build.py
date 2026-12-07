@@ -196,6 +196,14 @@ class TestSiteBuildContract(unittest.TestCase):
         self.assertIn("https://www.facebook.com/AilyAIAI/", card)
         self.assertNotIn("PLhxda" + "TcUMi3ncxq_-VGk1pKJytTD4F1Lv", card)
 
+    def test_player_js_ga4_engagement_telemetry_hooks(self) -> None:
+        js = (REPO_ROOT / "dist" / "static" / "js" / "player.js").read_text(encoding="utf-8")
+        self.assertIn('transport_type: "beacon"', js)
+        self.assertIn('target.closest("[data-dl-type]")', js)
+        self.assertIn('"bgm_play_10s"', js)
+        self.assertIn('"bgm_filter_select"', js)
+        self.assertIn('"bgm_search_used"', js)
+
 
 if __name__ == "__main__":
     unittest.main()

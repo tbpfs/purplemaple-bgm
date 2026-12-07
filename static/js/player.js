@@ -40,6 +40,9 @@
     playOriginCtxTime: 0,
     offsetInLoop: 0,
     rafId: null,
+    play10sTimer: null,
+    play10sFired: new Set(),
+    searchTimer: null,
     bufferCache: new Map(),
     peaksCache: new Map(),
     abortCtrl: null,
@@ -66,9 +69,33 @@
   function sendGA(eventName, params) {
     if (typeof window.gtag === "function") {
       try {
-        window.gtag("event", eventName, params || {});
+        window.gtag("event", eventName, Object.assign({ transport_type: "beacon" }, params || {}));
       } catch { /* ignore */ }
     }
+  }
+
+  function clearPlay10sTimer() {
+    if (state.play10sTimer) {
+      clearTimeout(state.play10sTimer);
+      state.play10sTimer = null;
+    }
+  }
+
+  function schedulePlay10s(tid, row) {
+    clearPlay10sTimer();
+    if (!tid || state.play10sFired.has(tid)) return;
+    state.play10sTimer = setTimeout(() => {
+      state.play10sTimer = null;
+      const playing = state.mode === "PlayingWebAudio" || state.mode === "PlayingFallbackAudio";
+      if (playing && state.activeTrackId === tid && !state.play10sFired.has(tid)) {
+        state.play10sFired.add(tid);
+        sendGA("bgm_play_10s", {
+          track_id: tid,
+          pack_id: row ? row.dataset.pack : "",
+          license: row ? row.dataset.license : "",
+        });
+      }
+    }, 10000);
   }
 
   function ensureAudioGraph() {
@@ -155,6 +182,7 @@
   }
 
   function stopCurrentPlayback() {
+    clearPlay10sTimer();
     if (state.rafId) {
       cancelAnimationFrame(state.rafId);
       state.rafId = null;
@@ -385,6 +413,7 @@
       if (useOgg) state.loopDurSec = buf.duration;
       startWebAudioFrom(buf, startOffsetSec);
       sendGA("bgm_play_start", { track_id: tid, pack_id: row.dataset.pack, license: row.dataset.license, engine_mode: "webaudio" });
+      schedulePlay10s(tid, row);
       return;
     }
 
@@ -410,6 +439,7 @@
           putBufferLRU(cacheKey, decoded);
           startWebAudioFrom(decoded, startOffsetSec);
           sendGA("bgm_play_start", { track_id: tid, pack_id: row.dataset.pack, license: row.dataset.license, engine_mode: "webaudio" });
+          schedulePlay10s(tid, row);
           return;
         } catch {
           // Graceful fallback to native HTMLAudioElement
@@ -427,6 +457,7 @@
           updateUI();
           tickLoop();
           sendGA("bgm_play_start", { track_id: tid, pack_id: row.dataset.pack, license: row.dataset.license, engine_mode: "fallback" });
+          schedulePlay10s(tid, row);
           return;
         }
       }
@@ -639,18 +670,21 @@
         document.querySelectorAll("[data-filter-license]").forEach((b) => {
           b.setAttribute("aria-pressed", String(b.dataset.filterLicense === state.filters.license));
         });
+        sendGA("bgm_filter_select", { filter_type: "license", filter_value: state.filters.license });
         applyFilters();
         return;
       }
       if (target.matches("#filter-dialogue")) {
         state.filters.dialogueOnly = !state.filters.dialogueOnly;
         target.setAttribute("aria-pressed", String(state.filters.dialogueOnly));
+        sendGA("bgm_filter_select", { filter_type: "dialogue_only", filter_value: String(state.filters.dialogueOnly) });
         applyFilters();
         return;
       }
       if (target.matches("#filter-saved")) {
         state.filters.savedOnly = !state.filters.savedOnly;
         target.setAttribute("aria-pressed", String(state.filters.savedOnly));
+        sendGA("bgm_filter_select", { filter_type: "saved_only", filter_value: String(state.filters.savedOnly) });
         applyFilters();
         return;
       }
@@ -682,11 +716,12 @@
         loadAndPlayRow(row, frac * estDur);
         return;
       }
-      if (target.matches("[data-dl-type]")) {
+      const dlLink = target.closest("[data-dl-type]");
+      if (dlLink) {
         sendGA("bgm_download_click", {
-          asset_type: target.dataset.dlType,
-          track_id: target.dataset.trackId || "",
-          pack_id: target.dataset.packId || "",
+          asset_type: dlLink.dataset.dlType,
+          track_id: dlLink.dataset.trackId || "",
+          pack_id: dlLink.dataset.packId || "",
         });
       }
     });
@@ -696,6 +731,13 @@
       searchInput.addEventListener("input", () => {
         state.filters.query = searchInput.value;
         applyFilters();
+        if (state.searchTimer) clearTimeout(state.searchTimer);
+        const q = searchInput.value.trim();
+        if (q.length >= 2) {
+          state.searchTimer = setTimeout(() => {
+            sendGA("bgm_search_used", { query_len: q.length });
+          }, 600);
+        }
       });
     }
 
