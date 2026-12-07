@@ -23,6 +23,7 @@ INDEXNOW_KEY = "7f4e9c2a8b1d6035e4a92c7f1b8d3e60"
 ADSENSE_TXT = "google.com, pub-6485917848711473, DIRECT, f08c47fec0942fa0\n"
 CREATOR_ID = "https://ai-purplemaple.com/#creator"
 OG_IMAGE_URL = f"{SITE_ORIGIN}/static/assets/og-cover.jpg"
+INFO_PAGE_LASTMOD = "2026-12-07"
 
 LANGS = ("en", "zh-tw", "ja", "ko")
 LANG_PREFIX = {"en": "", "zh-tw": "/zh-tw", "ja": "/ja", "ko": "/ko"}
@@ -656,6 +657,37 @@ def build_pack_page(lang: str, pk: dict[str, Any], lock: dict[str, Any], i18n: d
     return render_head(lang, route, ploc["meta_title"], ploc["meta_description"], i18n, css_v, json_ld) + render_header(lang, route, i18n) + body + render_footer_and_dock(lang, i18n, js_v)
 
 
+def _render_info_eeat_aside(lang: str, date_modified: str) -> str:
+    dm = esc(date_modified)
+    if lang == "zh-tw":
+        return (
+            f'<aside class="prose-block author-meta">'
+            f'<p>作者與主編：<a href="https://ai-purplemaple.com/about.html" rel="noopener">王紫楓（Purple Maple）</a>'
+            f' ｜ 更新日期：<time datetime="{dm}">{dm}</time>'
+            f' ｜ <a href="https://ai-purplemaple.com/contact.html" rel="noopener">勘誤與建議回報</a></p></aside>'
+        )
+    if lang == "ja":
+        return (
+            f'<aside class="prose-block author-meta">'
+            f'<p>著者・監修：<a href="https://ai-purplemaple.com/about.html" rel="noopener">王紫楓（Purple Maple）</a>'
+            f' ｜ 更新日：<time datetime="{dm}">{dm}</time>'
+            f' ｜ <a href="https://ai-purplemaple.com/contact.html" rel="noopener">誤植・修正連絡</a></p></aside>'
+        )
+    if lang == "ko":
+        return (
+            f'<aside class="prose-block author-meta">'
+            f'<p>작성·감수: <a href="https://ai-purplemaple.com/about.html" rel="noopener">Purple Maple (왕자풍)</a>'
+            f' | 수정일: <time datetime="{dm}">{dm}</time>'
+            f' | <a href="https://ai-purplemaple.com/contact.html" rel="noopener">오류 제보 및 문의</a></p></aside>'
+        )
+    return (
+        f'<aside class="prose-block author-meta">'
+        f'<p>Author &amp; Maintainer: <a href="https://ai-purplemaple.com/about.html" rel="noopener">Purple Maple</a>'
+        f' | Updated: <time datetime="{dm}">{dm}</time>'
+        f' | <a href="https://ai-purplemaple.com/contact.html" rel="noopener">Errata &amp; Contact</a></p></aside>'
+    )
+
+
 def build_info_page(
     lang: str,
     page_key: str,
@@ -664,11 +696,14 @@ def build_info_page(
     css_v: str,
     js_v: str,
     extra_html: str = "",
+    date_published: str = "2026-12-04",
+    date_modified: str = INFO_PAGE_LASTMOD,
 ) -> str:
     d = i18n[lang]
     pg = d["pages"][page_key]
     sec_html = "".join(f"<section class='prose-block'><h2>{esc(s['heading'])}</h2><p>{esc(s['body'])}</p></section>" for s in pg.get("sections", []))
     faq_html = f"<section class='prose-block'><h2>FAQ</h2>{render_faqs(pg['faqs'])}</section>" if pg.get("faqs") else ""
+    author_aside = _render_info_eeat_aside(lang, date_modified)
 
     graph: list[dict[str, Any]] = [
         {
@@ -682,6 +717,8 @@ def build_info_page(
             "@type": "TechArticle",
             "headline": pg["h1"],
             "description": pg["description"],
+            "datePublished": date_published,
+            "dateModified": date_modified,
             "inLanguage": d["meta"]["lang_attr"],
             "author": creator_node(),
             "publisher": creator_node(),
@@ -701,14 +738,17 @@ def build_info_page(
 
     body = f"""
   <main id="main-content" class="container">
-    <section class="hero-section">
-      <h1>{esc(pg['h1'])}</h1>
-      <p class="hero-lead">{esc(pg['lead'])}</p>
-      <p class="aeo-capsule">{esc(pg['aeo_capsule'])}</p>
-    </section>
-    {sec_html}
-    {extra_html}
-    {faq_html}
+    <article class="info-article">
+      <section class="hero-section">
+        <h1>{esc(pg['h1'])}</h1>
+        <p class="hero-lead">{esc(pg['lead'])}</p>
+        <p class="aeo-capsule">{esc(pg['aeo_capsule'])}</p>
+      </section>
+      {sec_html}
+      {extra_html}
+      {faq_html}
+      {author_aside}
+    </article>
     {render_commission_funnel(lang, i18n) if page_key != 'commission' else ''}
   </main>"""
 
@@ -782,7 +822,7 @@ def build_404_page(i18n: dict[str, dict[str, Any]], css_v: str, js_v: str) -> st
       <div class="hero-actions">{links}</div>
     </section>
   </main>"""
-    return render_head("en", "/404.html", pg["title"], pg["description"], i18n, css_v, None, noindex=True) + render_header("en", "/404.html", i18n) + body + render_footer_and_dock("en", i18n, js_v, include_dock=False)
+    return render_head("en", "/404.html", pg["title"], pg["description"], i18n, css_v, None, noindex=True) + render_header("en", "/", i18n) + body + render_footer_and_dock("en", i18n, js_v, include_dock=False)
 
 
 def build_public_catalog_json(lock: dict[str, Any], i18n: dict[str, dict[str, Any]]) -> dict[str, Any]:
@@ -1082,8 +1122,8 @@ def build_site(out_dir: Path, lock_path: Path) -> None:
             ("commission", "/commission/", build_commission_extra_html(lang)),
         ]
         for pkey, route, extra in info_specs:
-            write_page(out_dir, lang_url(lang, route), build_info_page(lang, pkey, route, i18n, css_v, js_v, extra))
-            sitemap_entries.append((f"{SITE_ORIGIN}{lang_url(lang, route)}", latest_pub))
+            write_page(out_dir, lang_url(lang, route), build_info_page(lang, pkey, route, i18n, css_v, js_v, extra, date_published=latest_pub, date_modified=INFO_PAGE_LASTMOD))
+            sitemap_entries.append((f"{SITE_ORIGIN}{lang_url(lang, route)}", INFO_PAGE_LASTMOD))
 
         # 4. Language RSS feed
         rss_dest = out_dir / (f"{lang}/rss.xml" if lang != "en" else "rss.xml")
