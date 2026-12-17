@@ -204,6 +204,14 @@ class TestSiteBuildContract(unittest.TestCase):
         self.assertIn('"bgm_filter_select"', js)
         self.assertIn('"bgm_search_used"', js)
 
+    def test_pages_dev_redirect_middleware(self) -> None:
+        mw_path = REPO_ROOT / "functions" / "_middleware.js"
+        self.assertTrue(mw_path.is_file(), "Missing functions/_middleware.js for *.pages.dev 301 redirect")
+        mw = mw_path.read_text(encoding="utf-8")
+        self.assertIn(".pages.dev", mw)
+        self.assertIn("bgm.ai-purplemaple.com", mw)
+        self.assertIn("301", mw)
+
 
 if __name__ == "__main__":
     unittest.main()
