@@ -10,7 +10,7 @@ from pathlib import Path
 
 import numpy as np
 
-from .analysis import decode_pcm_f32, require_ffmpeg
+from .analysis import decode_pcm_f32, loop_beat_error, require_ffmpeg
 from .render import measure_ebur128
 
 
@@ -24,6 +24,7 @@ class SeamQAReport:
     tags_verified: bool
     decode_clean: bool
     failures: list[str]
+    beat_error: float | None = None
 
 
 def _require_ffprobe() -> str:
@@ -106,6 +107,9 @@ def verify_loop_seam_qa(
     max_true_peak_dbtp: float = -0.95,
     max_seam_step_dbfs: float = -24.0,
     max_seam_hf_excess_db: float = 6.0,
+    expected_beats: int | None = None,
+    beats_per_bar: int = 4,
+    max_beat_error: float = 0.25,
 ) -> SeamQAReport:
     """Run full mathematical & metadata verification on rendered OGG assets."""
     failures: list[str] = []
@@ -168,6 +172,14 @@ def verify_loop_seam_qa(
     if seam_hf_excess_db > max_seam_hf_excess_db:
         failures.append(f"Seam >4kHz click spike too high: +{seam_hf_excess_db} dB > +{max_seam_hf_excess_db}")
 
+    # Verify the loop lasts a whole number of beats (a clean seam can still trip the groove)
+    beat_error = None
+    if expected_beats:
+        mono_loop = decode_pcm_f32(loop_ogg, sr=22050, channels=1)
+        beat_error = loop_beat_error(mono_loop, 22050, expected_beats, beats_per_bar)
+        if beat_error is not None and abs(beat_error) > max_beat_error:
+            failures.append(f"Loop length off the beat grid: {beat_error:+.2f} beats from {expected_beats}")
+
     # Verify Integrated Loudness & True Peak
     lufs, peak = measure_ebur128(loop_ogg)
     if not (lufs_min <= lufs <= lufs_max):
@@ -184,4 +196,5 @@ def verify_loop_seam_qa(
         tags_verified=tags_verified,
         decode_clean=decode_clean,
         failures=failures,
+        beat_error=beat_error,
     )

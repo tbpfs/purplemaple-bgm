@@ -92,6 +92,70 @@ class TestMapleLooper(unittest.TestCase):
             peaks = json.loads((tmp / "out" / "peaks" / "test-01-synth-loop.json").read_text(encoding="utf-8"))
             self.assertEqual(len(peaks["peaks"]), 120)
 
+    @staticmethod
+    def _drum_track(bpm: float, duration_sec: float = 45.0, sr: int = 22050) -> "np.ndarray":
+        """Kick / snare / hi-hat pattern in 4/4 at an exactly known tempo."""
+        rng = np.random.default_rng(7)
+        out = rng.normal(0.0, 0.003, int(duration_sec * sr)).astype(np.float32)
+        n = int(0.12 * sr)
+        t = np.arange(n) / float(sr)
+        kick = np.sin(2.0 * np.pi * 60.0 * t) * np.exp(-t * 40.0)
+        snare = rng.normal(0.0, 0.5, n) * np.exp(-t * 40.0)
+        hat = rng.normal(0.0, 0.12, n) * np.exp(-t * 90.0)
+        for i in range(int(duration_sec * bpm / 30.0)):
+            pos = int(round(i * 30.0 / bpm * sr))
+            hit = (kick, hat, snare, hat)[i % 4]
+            seg = out[pos : pos + n]
+            seg += 0.5 * hit[: len(seg)]
+        return out
+
+    def test_tempo_is_exact_enough_for_long_loops(self) -> None:
+        from maple_looper.analysis import estimate_bpm_and_beats, find_best_loop_candidates
+
+        # (true BPM, requested BPM): generated tracks often miss the tempo they were asked for
+        for true_bpm, hint in ((82.0, 87.0), (140.0, 140.0), (150.0, 156.0), (156.0, 156.0), (158.0, 158.0)):
+            with self.subTest(true_bpm=true_bpm, hint=hint):
+                mono = self._drum_track(true_bpm)
+                bpm, phase = estimate_bpm_and_beats(mono, sr=22050, hint_bpm=hint)
+                self.assertLess(abs(64.0 * true_bpm / bpm - 64.0), 0.05, f"measured {bpm} BPM")
+                cand = find_best_loop_candidates(mono, sr=22050, bpm=bpm, phase_sec=phase)[0]
+                beats = cand.loop_duration_sec() * true_bpm / 60.0
+                self.assertLess(abs(beats - cand.loop_bars * 4), 0.05)
+
+    def test_loop_beat_error_measures_misaligned_loops(self) -> None:
+        from maple_looper.analysis import loop_beat_error
+
+        sr = 22050
+        mono = self._drum_track(158.0)
+        good = mono[2 * sr :][: int(round(64 * 60.0 / 158.0 * sr))]
+        short = mono[2 * sr :][: int(round(64 * 60.0 / 161.5 * sr))]
+        self.assertLess(abs(loop_beat_error(good, sr, 64)), 0.05)
+        self.assertAlmostEqual(loop_beat_error(short, sr, 64), 64 * 158.0 / 161.5 - 64, delta=0.05)
+
+        # Without a pulse there is no beat grid to miss, so the gate must stay out of the way
+        noise = np.random.default_rng(3).normal(0.0, 0.1, 30 * sr).astype(np.float32)
+        self.assertIsNone(loop_beat_error(noise, sr, 64))
+
+    def test_qa_rejects_clean_seam_off_the_beat_grid(self) -> None:
+        from maple_looper.analysis import LoopCandidate
+        from maple_looper.qa import verify_loop_seam_qa
+        from maple_looper.render import TrackMetadata, _encode_pcm_to_file, render_game_ready_assets
+
+        sr = 48000
+        with tempfile.TemporaryDirectory() as tmpd:
+            tmp = Path(tmpd)
+            mono = self._drum_track(158.0, duration_sec=30.0, sr=sr)
+            wav = tmp / "drums.wav"
+            _encode_pcm_to_file(np.stack([mono, mono], axis=1), wav, sr, ["-c:a", "pcm_s16le"])
+            meta = TrackMetadata(track_id="grid", title="Grid", license_id="CC0-1.0", bpm=158)
+            for claimed_bpm, on_grid in ((158.0, True), (161.5, False)):
+                with self.subTest(claimed_bpm=claimed_bpm):
+                    length = int(round(64 * 60.0 / claimed_bpm * sr))
+                    cand = LoopCandidate(claimed_bpm, 4, 16, 2 * sr, length, 0.0, 1)
+                    out = render_game_ready_assets(wav, cand, tmp / str(claimed_bpm), meta)
+                    rep = verify_loop_seam_qa(out.full_ogg, out.loop_ogg, 2 * sr, length, "CC0-1.0", expected_beats=64)
+                    self.assertEqual(any("beat grid" in f for f in rep.failures), not on_grid, rep)
+
     def test_qa_catches_injected_seam_click(self) -> None:
         from maple_looper.qa import verify_loop_seam_qa
         from maple_looper.render import _encode_pcm_to_file

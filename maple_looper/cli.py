@@ -7,6 +7,7 @@ import datetime as dt
 import hashlib
 import json
 import sys
+from dataclasses import replace
 from pathlib import Path
 from typing import Any
 
@@ -43,6 +44,8 @@ def process_single_track(
     """Run analysis -> render -> QA with automatic fallback across top_k loop candidates."""
     mono = decode_pcm_f32(input_wav, sr=22050, channels=1)
     bpm, phase = estimate_bpm_and_beats(mono, sr=22050, hint_bpm=hint_bpm, beats_per_bar=beats_per_bar)
+    # Tag the measured tempo: generated audio can miss the requested one by several BPM
+    meta = replace(meta, bpm=int(round(bpm)))
     candidates = find_best_loop_candidates(
         mono,
         sr=22050,
@@ -72,6 +75,8 @@ def process_single_track(
                 expected_start=bundle.loop_start_sample,
                 expected_len=bundle.loop_length_sample,
                 expected_license=meta.license_id,
+                expected_beats=cand.loop_bars * beats_per_bar,
+                beats_per_bar=beats_per_bar,
             )
         except Exception as exc:
             last_report = {"passed": False, "failures": [str(exc)]}
@@ -177,6 +182,8 @@ def _cmd_qa(args: argparse.Namespace) -> int:
                 expected_start=int(tr["loop_start_sample"]),
                 expected_len=int(tr["loop_length_sample"]),
                 expected_license=str(tr["license"]),
+                expected_beats=int(tr.get("loop_bars", 0)) * int(tr.get("beats_per_bar", 4)) or None,
+                beats_per_bar=int(tr.get("beats_per_bar", 4)),
             )
             status = "PASS" if rep.passed else "FAIL"
             print(f"[{status}] {tid}: {rep.integrated_lufs} LUFS, peak {rep.true_peak_dbtp} dBTP, step {rep.seam_step_dbfs} dBFS, hf +{rep.seam_hf_excess_db} dB")

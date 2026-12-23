@@ -14,6 +14,10 @@ from typing import Sequence
 import numpy as np
 
 
+# Frame step for rhythm analysis (5.8 ms at 22.05 kHz)
+ONSET_HOP = 128
+
+
 @dataclass(frozen=True)
 class LoopCandidate:
     bpm: float
@@ -125,51 +129,72 @@ def compute_stft_features(
     return chroma, log_bands, onset_env, rms_env
 
 
+def _onset_autocorrelation(onset_env: np.ndarray, fps: float) -> np.ndarray:
+    """Unbiased autocorrelation of the onset envelope, normalized to 1.0 at lag 0."""
+    n = len(onset_env)
+    # Remove the slow loudness contour (~1 s) so only the rhythm correlates
+    width = max(1, min(n, int(round(fps))))
+    centered = onset_env - np.convolve(onset_env, np.ones(width) / width, mode="same")
+    spec = np.fft.rfft(centered, 2 * n)
+    ac = np.fft.irfft(spec * np.conj(spec))[:n] / np.arange(n, 0, -1)
+    return ac / max(float(ac[0]), 1e-12)
+
+
+def _measure_tempo(
+    onset_env: np.ndarray,
+    fps: float,
+    hint_bpm: float | None,
+    beats_per_bar: int,
+) -> tuple[float, float]:
+    """Return (bpm, confidence) from onset self-similarity over many bars.
+
+    One beat is only a few analysis frames long, so its lag alone cannot resolve the
+    tempo: at 156 BPM a 23 ms frame is a 6 % step, which moved 16-bar loops by over a
+    beat. The same rounding spread over 16 bars is well below 0.1 %.
+    """
+    n = len(onset_env)
+    ac = _onset_autocorrelation(onset_env, fps)
+    if hint_bpm and hint_bpm > 30:
+        # Generated tracks drift up to ~8 % from the tempo they were asked for
+        center, span = float(hint_bpm), 0.10
+    else:
+        min_lag = max(1, int(round(fps * 60.0 / 185.0)))
+        max_lag = min(n - 1, int(round(fps * 60.0 / 72.0)))
+        if max_lag <= min_lag:
+            return 120.0, 0.0
+        center = 60.0 * fps / float(min_lag + int(np.argmax(ac[min_lag : max_lag + 1])))
+        span = 0.04
+
+    # Lags past 60 % of the audio average too little overlap to be trusted
+    max_beats = 0.6 * n / fps * center / 60.0
+    lag_beats = [bars * beats_per_bar for bars in (1, 2, 4, 8, 12, 16) if bars * beats_per_bar <= max_beats]
+    if not lag_beats:
+        return center, 0.0
+    beats = np.asarray(lag_beats, dtype=np.float64)
+
+    # Step the search so the longest lag moves by half a frame, or sharp onsets are skipped over
+    step = 0.5 / (beats[-1] * 60.0 * fps / center)
+    grid = center * np.arange(1.0 - span, 1.0 + span, step)
+    lags = beats[None, :] * 60.0 * fps / grid[:, None]
+    scores = np.interp(lags, np.arange(n), ac).mean(axis=1)
+    top = int(np.argmax(scores))
+    return round(float(grid[top]), 3), float(scores[top])
+
+
 def estimate_bpm_and_beats(
     mono: np.ndarray,
     sr: int = 22050,
     hint_bpm: float | None = None,
     beats_per_bar: int = 4,
-    hop: int = 512,
+    hop: int = ONSET_HOP,
 ) -> tuple[float, float]:
-    """Refine BPM and beat-grid phase offset (in seconds) via onset autocorrelation."""
+    """Measure BPM and beat-grid phase offset (in seconds) via long-lag onset autocorrelation."""
     _, _, onset_env, _ = compute_stft_features(mono, sr=sr, hop=hop)
     fps = sr / float(hop)
     n = len(onset_env)
     if n < 32:
         return (float(hint_bpm) if hint_bpm else 120.0, 0.0)
-
-    centered = onset_env - float(np.mean(onset_env))
-    ac = np.correlate(centered, centered, mode="full")[n - 1 :]
-
-    if hint_bpm and hint_bpm > 30:
-        min_bpm = max(45.0, hint_bpm * 0.95)
-        max_bpm = min(240.0, hint_bpm * 1.05)
-    else:
-        min_bpm, max_bpm = 72.0, 185.0
-
-    min_lag = max(1, int(round(fps * 60.0 / max_bpm)))
-    max_lag = min(len(ac) - 1, int(round(fps * 60.0 / min_bpm)))
-    if max_lag <= min_lag:
-        refined_bpm = float(hint_bpm) if hint_bpm else 120.0
-    else:
-        seg = ac[min_lag : max_lag + 1]
-        best_idx = int(np.argmax(seg))
-        best_lag = float(min_lag + best_idx)
-        # Parabolic sub-frame interpolation for sharper BPM precision
-        if 0 < best_idx < len(seg) - 1:
-            y0, y1, y2 = float(seg[best_idx - 1]), float(seg[best_idx]), float(seg[best_idx + 1])
-            denom = y0 - 2.0 * y1 + y2
-            if abs(denom) > 1e-9:
-                delta = 0.5 * (y0 - y2) / denom
-                if -0.5 <= delta <= 0.5:
-                    best_lag += delta
-        est_bpm = 60.0 * fps / max(best_lag, 1.0)
-        # If hint_bpm is provided and strong, blend softly to avoid octave errors
-        if hint_bpm and abs(est_bpm - hint_bpm) / hint_bpm > 0.04:
-            refined_bpm = float(hint_bpm)
-        else:
-            refined_bpm = round(est_bpm, 2)
+    refined_bpm, _ = _measure_tempo(onset_env, fps, hint_bpm, beats_per_bar)
 
     # Estimate beat-grid phase maximizing onset energy on beat boundaries
     beat_frames = fps * 60.0 / refined_bpm
@@ -187,6 +212,37 @@ def estimate_bpm_and_beats(
 
     phase_sec = best_phase_frame / fps
     return refined_bpm, phase_sec
+
+
+def loop_beat_error(
+    mono_loop: np.ndarray,
+    sr: int,
+    expected_beats: int,
+    beats_per_bar: int = 4,
+    min_confidence: float = 0.2,
+) -> float | None:
+    """Beats by which a loop misses its expected whole-bar length, or None without a clear pulse."""
+    _, _, onset_env, _ = compute_stft_features(mono_loop, sr=sr, hop=ONSET_HOP)
+    duration = len(mono_loop) / float(sr)
+    if duration <= 0.0 or expected_beats <= 0 or len(onset_env) < 32:
+        return None
+    claimed_bpm = expected_beats * 60.0 / duration
+    bpm, confidence = _measure_tempo(onset_env, sr / float(ONSET_HOP), claimed_bpm, beats_per_bar)
+    if confidence < min_confidence:
+        return None
+    return round(duration * bpm / 60.0 - expected_beats, 3)
+
+
+def _rhythm_match(onset_env: np.ndarray, start: int, end: int, width: int) -> float:
+    """Correlation of the onsets that follow loop_start with those that follow loop_end."""
+    width = min(width, len(onset_env) - end)
+    if width < 16 or start < 0:
+        return 0.0
+    a = onset_env[start : start + width]
+    b = onset_env[end : end + width]
+    a = a - a.mean()
+    b = b - b.mean()
+    return float(np.dot(a, b) / (np.linalg.norm(a) * np.linalg.norm(b) + 1e-12))
 
 
 def _slice_mean(arr: np.ndarray, center: int, half_w: int) -> np.ndarray:
@@ -210,18 +266,22 @@ def find_best_loop_candidates(
     hop: int = 512,
     phase_sec: float | None = None,
 ) -> list[LoopCandidate]:
-    """Search bar-aligned seamless loop windows minimizing chroma + spectral seam cost."""
+    """Search bar-aligned seamless loop windows minimizing chroma + spectral + rhythm seam cost."""
     total_dur = len(mono) / float(sr)
     if total_dur < 6.0:
         raise ValueError(f"Audio too short ({total_dur:.2f}s) to extract seamless loop.")
 
     if phase_sec is None:
-        bpm, phase_sec = estimate_bpm_and_beats(mono, sr=sr, hint_bpm=bpm, beats_per_bar=beats_per_bar, hop=hop)
+        bpm, phase_sec = estimate_bpm_and_beats(mono, sr=sr, hint_bpm=bpm, beats_per_bar=beats_per_bar)
 
     chroma, log_bands, _, rms_env = compute_stft_features(mono, sr=sr, hop=hop)
     # Normalize log_bands per feature dimension for balanced Euclidean distance
     lb_std = log_bands.std(axis=0, keepdims=True) + 1e-6
     lb_norm = (log_bands - log_bands.mean(axis=0, keepdims=True)) / lb_std
+
+    _, _, onset_env, _ = compute_stft_features(mono, sr=sr, hop=ONSET_HOP)
+    onset_fps = sr / float(ONSET_HOP)
+    rhythm_width = int(round(4.0 * onset_fps))
 
     fps = sr / float(hop)
     beat_sec = 60.0 / bpm
@@ -293,7 +353,17 @@ def find_best_loop_candidates(
             # Mild preference for richer 24/32-bar loops when seam quality is comparable
             length_bonus = -0.04 if bars >= 24 else (-0.02 if bars >= 16 else 0.05)
 
-            cost = 0.45 * (cos_pre + cos_post) + 0.35 * spec_dist + 0.20 * rms_ratio + length_bonus
+            # The groove must carry on across the seam, not only the harmony
+            o_start = int(round(t_start * onset_fps))
+            rhythm = _rhythm_match(onset_env, o_start, int(round(t_end * onset_fps)), rhythm_width)
+
+            cost = (
+                0.45 * (cos_pre + cos_post)
+                + 0.35 * spec_dist
+                + 0.20 * rms_ratio
+                + 0.30 * (1.0 - rhythm)
+                + length_bonus
+            )
             raw_candidates.append((cost, bars, t_start, loop_dur))
 
     # Fallback if track is unusually short or quiet at margins
