@@ -407,7 +407,7 @@ def render_track_row(lang: str, tr: dict[str, Any], i18n: dict[str, dict[str, An
             <dt>{esc(ui['label_key'])}</dt><dd class="mono">{esc(tr['musical_key'])}</dd>
             <dt>{esc(ui['label_loop'])}</dt><dd class="mono">LOOPSTART={esc(tr['loop_start_sample'])} / LOOPLENGTH={esc(tr['loop_length_sample'])} ({esc(tr['loop_bars'])} bars)</dd>
             <dt>{esc(ui['label_lufs'])}</dt><dd class="mono">{esc(tr['integrated_lufs'])} LUFS / {esc(tr['true_peak_dbtp'])} dBTP</dd>
-            <dt>{esc(ui['label_license'])}</dt><dd><a href="{esc(LICENSE_URLS[lic])}" target="_blank" rel="noopener noreferrer">{esc(lic)}</a></dd>
+            <dt>{esc(ui['label_license'])}</dt><dd><span class="license-badge">{esc(lic)}</span></dd>
             <dt>{esc(ui['label_engines'])}</dt><dd>{esc(engines_str)}</dd>
             <dt>{esc(ui['label_provenance'])}</dt><dd><span translate="no">{esc(tr['provenance']['model'])}</span> (MIT) · Seed <span class="mono">{esc(tr['provenance']['seed'])}</span></dd>
           </dl>
